@@ -1,6 +1,6 @@
 # MY CPG – content and source
 
-Revision app for Malaysian Clinical Practice Guidelines (MINTFM entrance test prep).
+Revision app for Malaysian Clinical Practice Guidelines (family medicine exam preparation).
 
 * `cpgs.json` – **the live content file.** The Android app downloads it from
   `https://raw.githubusercontent.com/n8chdp6n8m-cpu/mycpg-content/main/cpgs.json` each time it opens and

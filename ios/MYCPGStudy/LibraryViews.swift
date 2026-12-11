@@ -226,7 +226,7 @@ struct AboutView: View {
                     LabeledContent("Content version", value: "\(store.library.version) (\(store.library.generated))")
                 }
                 Section("Important") {
-                    Text("Summaries and MCQs were written as revision aids for the MINTFM entrance test, based on the Malaysian Clinical Practice Guidelines published by MOH Malaysia, the Academy of Medicine of Malaysia and MaHTAS. They are not a substitute for the official guidelines. Check the latest edition before applying anything clinically.")
+                    Text("Summaries and MCQs were written as revision aids for family medicine exam preparation, based on the Malaysian Clinical Practice Guidelines published by MOH Malaysia, the Academy of Medicine of Malaysia and MaHTAS. They are not a substitute for the official guidelines. Check the latest edition before applying anything clinically.")
                     Text("Guideline texts are not copied into this app. Use the links to read the full official documents.")
                 }
                 Section("Official sources") {
