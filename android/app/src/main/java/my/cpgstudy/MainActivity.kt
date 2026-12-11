@@ -74,7 +74,7 @@ sealed interface Screen {
     data class Home(val tab: Tab) : Screen
     data class SpecialtyList(val id: String) : Screen
     data class Detail(val cpgId: String) : Screen
-    data class Quiz(val title: String, val items: List<QuizItem>) : Screen
+    data class Quiz(val title: String, val items: List<QuizItem>, val session: QuizSession = QuizSession(items)) : Screen
 }
 
 val LocalLibrary = staticCompositionLocalOf<Library> { error("no library") }
@@ -168,7 +168,7 @@ private fun ScreenBody(screen: Screen, push: (Screen) -> Unit, pop: () -> Unit, 
         }
         is Screen.SpecialtyList -> SpecialtyScreen(screen.id, push, pop, selectedId)
         is Screen.Detail -> DetailScreen(screen.cpgId, push, pop, showBack)
-        is Screen.Quiz -> key(screen) { QuizScreen(screen.title, screen.items, pop) }
+        is Screen.Quiz -> key(screen) { QuizScreen(screen.title, screen.session, pop, push) }
     }
 }
 
@@ -514,20 +514,21 @@ fun QuizStartRow(title: String, specialtyId: String, onClick: () -> Unit) {
 }
 
 @Composable
-fun QuizScreen(title: String, initialItems: List<QuizItem>, pop: () -> Unit) {
+fun QuizScreen(title: String, session: QuizSession, pop: () -> Unit, push: (Screen) -> Unit = {}) {
     val lib = LocalLibrary.current
-    var items by remember { mutableStateOf(initialItems) }
-    var index by remember { mutableIntStateOf(0) }
-    var selected by remember { mutableStateOf<Int?>(null) }
-    var score by remember { mutableIntStateOf(0) }
-    val answers = remember { mutableStateMapOf<String, Int>() }
-    var finished by remember { mutableStateOf(false) }
+    // State lives in the session so it survives opening a guideline and coming back.
+    var items by session.items
+    var index by session.index
+    var selected by session.selected
+    var score by session.score
+    val answers = session.answers
+    var finished by session.finished
 
     Column(Modifier.fillMaxSize()) {
         Bar(title, pop)
         when {
             items.isEmpty() -> Text("No questions here yet. Try another set.", Modifier.padding(24.dp))
-            finished -> ResultScreen(items, answers, score,
+            finished -> ResultScreen(items, answers, score, onOpen = { push(Screen.Detail(it)) },
                 onRestart = {
                     items = items.map { QuizItem.of(it.mcq, it.cpg) }.shuffled()
                     index = 0; score = 0; answers.clear(); selected = null; finished = false
@@ -568,16 +569,7 @@ fun QuizScreen(title: String, initialItems: List<QuizItem>, pop: () -> Unit) {
                         }
                     }
                     selected?.let { sel ->
-                        val ok = sel == item.correctIndex
-                        Card(Modifier.fillMaxWidth()) {
-                            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                Text(if (ok) "Correct" else "Incorrect", fontWeight = FontWeight.Bold,
-                                    color = if (ok) GoodGreen else BadRed, fontSize = 18.sp)
-                                Text(item.mcq.explanation)
-                                Text("Source: ${item.cpg.title} (${item.cpg.editionLabel})",
-                                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            }
-                        }
+                        AnswerFeedback(item, sel) { push(Screen.Detail(item.cpg.id)) }
                         Button(onClick = {
                             selected = null
                             if (index + 1 < items.size) index++ else finished = true
@@ -590,6 +582,15 @@ fun QuizScreen(title: String, initialItems: List<QuizItem>, pop: () -> Unit) {
             }
         }
     }
+}
+
+class QuizSession(initial: List<QuizItem>) {
+    val items = mutableStateOf(initial)
+    val index = mutableIntStateOf(0)
+    val selected = mutableStateOf<Int?>(null)
+    val score = mutableIntStateOf(0)
+    val answers = mutableStateMapOf<String, Int>()
+    val finished = mutableStateOf(false)
 }
 
 val GoodGreen = Color(0xFF2E7D32)
@@ -633,7 +634,7 @@ fun OptionCard(letter: String, text: String, state: OptState, onClick: () -> Uni
 }
 
 @Composable
-fun ResultScreen(items: List<QuizItem>, answers: Map<String, Int>, score: Int, onRestart: () -> Unit, onDone: () -> Unit) {
+fun ResultScreen(items: List<QuizItem>, answers: Map<String, Int>, score: Int, onOpen: (String) -> Unit, onRestart: () -> Unit, onDone: () -> Unit) {
     var expanded by remember { mutableStateOf(setOf<String>()) }
     LazyColumn(Modifier.fillMaxSize()) {
         item {
@@ -662,11 +663,7 @@ fun ResultScreen(items: List<QuizItem>, answers: Map<String, Int>, score: Int, o
                 }
                 if (open) {
                     Spacer(Modifier.height(8.dp))
-                    if (chosen != null && !right) Text("Your answer: ${item.options[chosen]}", color = BadRed)
-                    Text("Answer: ${item.options[item.correctIndex]}", color = GoodGreen)
-                    Text(item.mcq.explanation, Modifier.padding(top = 4.dp))
-                    Text("${item.cpg.title} (${item.cpg.editionLabel})", style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    AnswerFeedback(item, chosen) { onOpen(item.cpg.id) }
                 }
             }
             HorizontalDivider()

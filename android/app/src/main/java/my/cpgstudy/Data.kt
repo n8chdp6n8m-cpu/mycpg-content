@@ -16,6 +16,10 @@ data class Mcq(
     val options: List<String>,
     val answer: Int,
     val explanation: String,
+    /** Heading of the summary section this question tests (may be blank). */
+    val section: String = "",
+    /** Why each option is wrong, same order as [options]; blank for the correct one. */
+    val why: List<String> = emptyList(),
 )
 
 data class Cpg(
@@ -34,11 +38,12 @@ data class Cpg(
 }
 
 /** A question in a quiz session with shuffled options. */
-data class QuizItem(val mcq: Mcq, val cpg: Cpg, val options: List<String>, val correctIndex: Int) {
+data class QuizItem(val mcq: Mcq, val cpg: Cpg, val options: List<String>, val correctIndex: Int, val why: List<String>) {
     companion object {
         fun of(mcq: Mcq, cpg: Cpg): QuizItem {
             val order = mcq.options.indices.shuffled()
-            return QuizItem(mcq, cpg, order.map { mcq.options[it] }, order.indexOf(mcq.answer))
+            return QuizItem(mcq, cpg, order.map { mcq.options[it] }, order.indexOf(mcq.answer),
+                order.map { mcq.why.getOrNull(it).orEmpty() })
         }
     }
 }
@@ -79,7 +84,8 @@ class Content(val contentVersion: Long, val version: String, val generated: Stri
                         },
                         mcqs = c.getJSONArray("mcqs").objects { m ->
                             Mcq(m.getString("id"), m.getString("stem"), m.getJSONArray("options").strings(),
-                                m.getInt("answer"), m.getString("explanation"))
+                                m.getInt("answer"), m.getString("explanation"), m.optString("section", ""),
+                                m.optJSONArray("why")?.strings() ?: emptyList())
                         },
                     )
                 },

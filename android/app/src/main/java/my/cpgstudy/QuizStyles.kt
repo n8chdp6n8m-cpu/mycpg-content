@@ -202,3 +202,86 @@ fun QuestionSpecialtyChip(cpg: Cpg) {
             style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
+
+/**
+ * Full explanation after answering: your answer and why it is wrong, the correct answer and why,
+ * why the other options are wrong, and the key points of the guideline section the question tests.
+ */
+@Composable
+fun AnswerFeedback(item: QuizItem, chosen: Int?, onOpenGuideline: (() -> Unit)?) {
+    val ok = chosen == item.correctIndex
+    val green = Color(0xFF2E7D32)
+    val red = Color(0xFFC62828)
+    var showOthers by remember(item.mcq.id) { mutableStateOf(false) }
+    val letter = { i: Int -> ('A' + i).toString() }
+
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text(if (ok) "Correct" else "Incorrect", fontWeight = FontWeight.Bold, color = if (ok) green else red, fontSize = 20.sp)
+
+        if (chosen != null && !ok) {
+            ExplainBox(red, "Your answer: ${letter(chosen)}. ${item.options[chosen]}", "Why it's wrong",
+                item.why.getOrNull(chosen).orEmpty().ifBlank { "This option doesn't match the guideline recommendation." })
+        }
+        ExplainBox(green, "Correct answer: ${letter(item.correctIndex)}. ${item.options[item.correctIndex]}", "Explanation",
+            item.mcq.explanation)
+
+        val others = item.options.indices.filter { it != item.correctIndex && it != chosen && item.why.getOrNull(it).orEmpty().isNotBlank() }
+        if (others.isNotEmpty()) {
+            Surface(onClick = { showOthers = !showOthers }, shape = RoundedCornerShape(14.dp),
+                color = MaterialTheme.colorScheme.surfaceContainerLow) {
+                Column(Modifier.padding(14.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text((if (showOthers) "▾ " else "▸ ") + "Why the other options are wrong", fontWeight = FontWeight.SemiBold)
+                    if (showOthers) others.forEach { i ->
+                        Column {
+                            Text("${letter(i)}. ${item.options[i]}", fontWeight = FontWeight.Medium)
+                            Text(item.why[i], style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                }
+            }
+        }
+
+        val section = item.cpg.sections.firstOrNull { it.heading == item.mcq.section }
+        val c = specialtyColor(item.cpg.specialty)
+        Surface(shape = RoundedCornerShape(14.dp), color = c.copy(alpha = 0.08f),
+            border = androidx.compose.foundation.BorderStroke(1.dp, c.copy(alpha = 0.3f))) {
+            Column(Modifier.padding(14.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    SpecialtyBadge(item.cpg.specialty, 28)
+                    Spacer(Modifier.width(8.dp))
+                    Column {
+                        Text("From the guideline", style = MaterialTheme.typography.labelMedium, color = c)
+                        Text("${item.cpg.title} (${item.cpg.editionLabel})", fontWeight = FontWeight.SemiBold,
+                            style = MaterialTheme.typography.bodyMedium)
+                    }
+                }
+                if (section != null) {
+                    Text(section.heading, fontWeight = FontWeight.Bold, color = c, modifier = Modifier.padding(top = 4.dp))
+                    section.points.forEach { p ->
+                        Row {
+                            Text("•  ", color = c, fontWeight = FontWeight.Bold)
+                            Text(p, style = MaterialTheme.typography.bodyMedium)
+                        }
+                    }
+                }
+                if (onOpenGuideline != null) {
+                    TextButton(onClick = onOpenGuideline, contentPadding = PaddingValues(0.dp)) {
+                        Text("Open full key points for this CPG", color = c, fontWeight = FontWeight.SemiBold)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ExplainBox(color: Color, title: String, label: String, body: String) {
+    Surface(shape = RoundedCornerShape(14.dp), color = color.copy(alpha = 0.08f),
+        border = androidx.compose.foundation.BorderStroke(1.5.dp, color.copy(alpha = 0.6f))) {
+        Column(Modifier.padding(14.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text(title, fontWeight = FontWeight.Bold, color = color)
+            Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(body, style = MaterialTheme.typography.bodyLarge)
+        }
+    }
+}

@@ -1,5 +1,6 @@
 import json, sys, datetime, argparse
-import c_cardio, c_endo, c_resp_inf, c_psych_rheum, c_other, c_catalogue
+import c_cardio, c_endo, c_resp_inf, c_psych_rheum, c_other, c_catalogue, r_part1, r_part2
+RATIONALES = {**r_part1.R, **r_part2.R}
 SPECIALTIES = [
  ("cardio","Cardiovascular","heart.fill"),("endo","Endocrine & Metabolic","drop.fill"),
  ("resp","Respiratory","lungs.fill"),("infect","Infectious Diseases","cross.case.fill"),
@@ -21,6 +22,13 @@ for c in cpgs:
         assert 0 <= m["answer"] < len(m["options"]), m["id"]
         assert len(set(m["options"])) == len(m["options"]), m["id"]
         assert m["id"] not in qids; qids.add(m["id"]); nq+=1
+        assert m["id"] in RATIONALES, "missing rationale: " + m["id"]
+        sec, why = RATIONALES[m["id"]]
+        assert sec in [x["heading"] for x in c["sections"]], (m["id"], sec)
+        wrong = {"ABCDE"[i] for i in range(len(m["options"])) if i != m["answer"]}
+        assert set(why) == wrong, (m["id"], sorted(why), sorted(wrong))
+        m["section"] = sec
+        m["why"] = ["" if i == m["answer"] else why["ABCDE"[i]] for i in range(len(m["options"]))]
 ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("--rev", type=int, default=0)
 args = ap.parse_args()
 today = datetime.date.today()

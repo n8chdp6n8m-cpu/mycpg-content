@@ -1,5 +1,5 @@
 {
- "contentVersion": 2026121101,
+ "contentVersion": 2026121102,
  "version": "1.0",
  "generated": "2026-12-11",
  "specialties": [
@@ -160,7 +160,15 @@
      ],
      "answer": 1,
      "explanation": "Clinic BP is raised but home BP is below 135/85 mmHg, which is white-coat hypertension. Masked hypertension is the opposite: normal clinic BP with raised out-of-clinic BP.",
-     "id": "htn-1"
+     "id": "htn-1",
+     "section": "Diagnosis",
+     "why": [
+      "Stage 1 needs raised BP outside the clinic too; home BP here is normal (below 135/85).",
+      "",
+      "Masked hypertension is the reverse: normal clinic BP but raised home or ambulatory BP.",
+      "Isolated systolic hypertension means SBP ≥140 with DBP <90; his DBP is also raised in clinic, and home BP is normal.",
+      "Stage 2 starts at 160/100 mmHg, and home readings are normal anyway."
+     ]
     },
     {
      "stem": "Which drug class is NOT recommended as first-line treatment for uncomplicated hypertension in the Malaysian CPG?",
@@ -173,7 +181,15 @@
      ],
      "answer": 4,
      "explanation": "Beta-blockers are reserved for compelling indications such as angina, post-MI, heart failure or tachyarrhythmia.",
-     "id": "htn-2"
+     "id": "htn-2",
+     "section": "Drug treatment",
+     "why": [
+      "ACE inhibitors are a first-line class.",
+      "ARBs are a first-line class, especially if ACE inhibitors cause cough.",
+      "Dihydropyridine CCBs such as amlodipine are first-line.",
+      "Thiazide-like diuretics such as indapamide are first-line.",
+      ""
+     ]
     },
     {
      "stem": "A 58-year-old woman with type 2 diabetes and urine ACR of 12 mg/mmol has BP 142/88 mmHg. Which agent is most appropriate to start?",
@@ -186,7 +202,15 @@
      ],
      "answer": 1,
      "explanation": "ACE inhibitors (or ARBs) are preferred in diabetes with albuminuria because they reduce proteinuria and slow progression of kidney disease.",
-     "id": "htn-3"
+     "id": "htn-3",
+     "section": "Drug treatment",
+     "why": [
+      "Amlodipine lowers BP but does not reduce albuminuria; ACEi/ARB are preferred here.",
+      "",
+      "Beta-blockers are not first-line and have no renal protective benefit.",
+      "A thiazide is reasonable as add-on, but ACEi/ARB are preferred with albuminuria.",
+      "Alpha-blockers are not first-line antihypertensives."
+     ]
     },
     {
      "stem": "A patient's BP is 190/120 mmHg. He is asymptomatic with a normal examination, ECG and urine dipstick. What is the best management?",
@@ -199,7 +223,15 @@
      ],
      "answer": 2,
      "explanation": "This is hypertensive urgency (no acute target organ damage). BP should be lowered gradually with oral agents. Rapid reduction, such as with sublingual nifedipine, is dangerous.",
-     "id": "htn-4"
+     "id": "htn-4",
+     "section": "Hypertensive crisis",
+     "why": [
+      "Sublingual nifedipine causes abrupt, unpredictable falls in BP and can cause stroke or MI.",
+      "IV therapy in ICU is for hypertensive emergency, which needs acute target organ damage.",
+      "",
+      "BP of 190/120 needs treatment now; waiting 3 months is unsafe.",
+      "IV GTN is used for emergencies such as acute pulmonary oedema or ACS, not asymptomatic urgency."
+     ]
     },
     {
      "stem": "Resistant hypertension is defined as BP above target despite:",
@@ -212,7 +244,15 @@
      ],
      "answer": 1,
      "explanation": "Before labelling resistance, confirm adherence, correct technique and exclude white-coat effect. Spironolactone is a common fourth-line add-on.",
-     "id": "htn-5"
+     "id": "htn-5",
+     "section": "Drug treatment",
+     "why": [
+      "Two drugs at any dose is not enough; doses must be optimal and include a diuretic.",
+      "",
+      "The definition requires a diuretic, not a beta-blocker.",
+      "Spironolactone is the usual fourth drug used to treat resistant hypertension, not part of its definition.",
+      "Lifestyle failure alone just means drug treatment is needed."
+     ]
     },
     {
      "stem": "Which combination should be avoided?",
@@ -225,7 +265,15 @@
      ],
      "answer": 2,
      "explanation": "Dual RAS blockade (ACEi + ARB) increases hyperkalaemia, hypotension and acute kidney injury without cardiovascular benefit.",
-     "id": "htn-6"
+     "id": "htn-6",
+     "section": "Drug treatment",
+     "why": [
+      "ACEi + CCB is a recommended combination, often as a single pill.",
+      "ACEi + thiazide is a recommended combination.",
+      "",
+      "ARB + CCB is a recommended combination.",
+      "CCB + thiazide is acceptable, for example in older patients."
+     ]
     }
    ]
   },
@@ -273,7 +321,15 @@
      ],
      "answer": 2,
      "explanation": "The Framingham General CVD Risk Score has been validated and recommended for Malaysians.",
-     "id": "cvdprev-1"
+     "id": "cvdprev-1",
+     "section": "Risk assessment",
+     "why": [
+      "QRISK3 is derived from UK data and is not the score recommended in the Malaysian CPG.",
+      "SCORE2 is calibrated for European populations.",
+      "",
+      "Pooled Cohort Equations are US-derived and not the Malaysian recommendation.",
+      "WHO/ISH charts are an option where tests are limited, but the CPG recommends Framingham."
+     ]
     },
     {
      "stem": "A 50-year-old man with no CVD has a 10-year Framingham risk of 8%. He asks about daily aspirin. What is the best advice?",
@@ -286,7 +342,15 @@
      ],
      "answer": 2,
      "explanation": "For primary prevention, the bleeding risk of aspirin often outweighs the benefit, especially at low risk.",
-     "id": "cvdprev-2"
+     "id": "cvdprev-2",
+     "section": "Drug therapy",
+     "why": [
+      "At 8% risk the bleeding risk from aspirin outweighs the small benefit in primary prevention.",
+      "300 mg is a loading dose for acute events, never for primary prevention.",
+      "",
+      "Clopidogrel has no role in primary prevention.",
+      "LDL-C level is managed with statins, not aspirin."
+     ]
     },
     {
      "stem": "A 10-year Framingham CVD risk of 15% places a patient in which category?",
@@ -299,7 +363,15 @@
      ],
      "answer": 1,
      "explanation": "Low <10%, intermediate 10–20%, high >20%.",
-     "id": "cvdprev-3"
+     "id": "cvdprev-3",
+     "section": "Risk assessment",
+     "why": [
+      "Low risk is <10%.",
+      "",
+      "High risk is >20%.",
+      "Very high risk applies to established CVD or equivalent, not a calculated 15%.",
+      "It can be classified: 10–20% is intermediate."
+     ]
     }
    ]
   },
@@ -355,7 +427,15 @@
      ],
      "answer": 1,
      "explanation": "Established CVD is very high risk. The target is LDL-C ≤1.8 mmol/L with at least 50% reduction, usually with a high-intensity statin.",
-     "id": "lipid-1"
+     "id": "lipid-1",
+     "section": "Risk categories and LDL-C targets",
+     "why": [
+      "After MI he is very high risk; target is ≤1.8 mmol/L, so 2.4 is not at target.",
+      "",
+      "Fibrates mainly lower triglycerides and do not replace statins for LDL-C lowering.",
+      "Omega-3 does not lower LDL-C meaningfully.",
+      "Ezetimibe is an add-on to a statin, not a replacement, unless the statin is not tolerated."
+     ]
     },
     {
      "stem": "What is the LDL-C target for a patient with type 2 diabetes without target organ damage?",
@@ -368,7 +448,15 @@
      ],
      "answer": 2,
      "explanation": "Diabetes without target organ damage is classed as high risk, with an LDL-C target of ≤2.6 mmol/L.",
-     "id": "lipid-2"
+     "id": "lipid-2",
+     "section": "Risk categories and LDL-C targets",
+     "why": [
+      "≤1.4 is not the Malaysian 2017 target for this group.",
+      "≤1.8 is for very high risk, such as diabetes with target organ damage or established CVD.",
+      "",
+      "≤3.4 is too lenient for diabetes.",
+      "≤4.1 is far above any recommended target."
+     ]
     },
     {
      "stem": "Which secondary cause of dyslipidaemia should be excluded before starting a statin in a patient with fatigue and weight gain?",
@@ -381,7 +469,15 @@
      ],
      "answer": 1,
      "explanation": "Hypothyroidism raises LDL-C and increases the risk of statin myopathy. Check TSH.",
-     "id": "lipid-3"
+     "id": "lipid-3",
+     "section": "Triglycerides",
+     "why": [
+      "Hyperthyroidism tends to lower cholesterol and causes weight loss.",
+      "",
+      "Addison's disease causes weight loss and is not a typical cause of dyslipidaemia.",
+      "Iron deficiency does not cause dyslipidaemia.",
+      "Vitamin D deficiency is not a recognised secondary cause of dyslipidaemia."
+     ]
     },
     {
      "stem": "A patient on a statin develops muscle aches. What is the most appropriate investigation?",
@@ -394,7 +490,15 @@
      ],
      "answer": 1,
      "explanation": "CK is not checked routinely but should be checked when muscle symptoms appear.",
-     "id": "lipid-4"
+     "id": "lipid-4",
+     "section": "Treatment",
+     "why": [
+      "Routine CK monitoring is not recommended in asymptomatic patients.",
+      "",
+      "Muscle biopsy is not a first step; check CK first.",
+      "Liver biopsy has no role in statin muscle symptoms.",
+      "Most patients can continue a statin, perhaps at a lower dose or a different agent, after assessment."
+     ]
     }
    ]
   },
@@ -457,7 +561,15 @@
      ],
      "answer": 3,
      "explanation": "Loop diuretics relieve congestion but do not reduce mortality.",
-     "id": "hf-1"
+     "id": "hf-1",
+     "section": "HFrEF treatment",
+     "why": [
+      "Bisoprolol is an evidence-based beta-blocker that reduces mortality.",
+      "Spironolactone (MRA) reduces mortality in HFrEF.",
+      "ACE inhibitors such as enalapril reduce mortality.",
+      "",
+      "Sacubitril/valsartan reduces mortality compared with enalapril."
+     ]
     },
     {
      "stem": "A patient with HFrEF (EF 30%) has new-onset hypertension and atrial fibrillation with fast ventricular response. Which drug should be avoided?",
@@ -470,7 +582,15 @@
      ],
      "answer": 1,
      "explanation": "Non-dihydropyridine calcium channel blockers have negative inotropic effects and should be avoided in HFrEF.",
-     "id": "hf-2"
+     "id": "hf-2",
+     "section": "Drugs to avoid",
+     "why": [
+      "Bisoprolol is recommended in HFrEF and helps rate control in AF.",
+      "",
+      "Digoxin is acceptable for rate control in HFrEF.",
+      "Amlodipine is neutral in HFrEF and can be used for BP.",
+      "Perindopril is a prognostic drug in HFrEF and treats hypertension."
+     ]
     },
     {
      "stem": "A patient with heart failure should seek medical advice if their weight increases by more than:",
@@ -483,7 +603,15 @@
      ],
      "answer": 1,
      "explanation": "Rapid weight gain suggests fluid retention and early decompensation.",
-     "id": "hf-3"
+     "id": "hf-3",
+     "section": "Self-care",
+     "why": [
+      "0.5 kg a week is within normal variation.",
+      "",
+      "Waiting for 5 kg in a month is too late; decompensation is often already established.",
+      "10% in a year is a slow trend, not an acute warning sign.",
+      "Small day-to-day fluctuations are normal; the threshold is about 2 kg in 3 days."
+     ]
     },
     {
      "stem": "An LVEF of 45% with symptoms of heart failure is classified as:",
@@ -496,7 +624,15 @@
      ],
      "answer": 1,
      "explanation": "HFrEF <40%, mid-range 40–49%, HFpEF ≥50%.",
-     "id": "hf-4"
+     "id": "hf-4",
+     "section": "Classification",
+     "why": [
+      "HFrEF is LVEF <40%.",
+      "",
+      "HFpEF is LVEF ≥50%.",
+      "A reduced EF of 45% with symptoms is not normal.",
+      "Restrictive cardiomyopathy is a specific diagnosis, not an EF category."
+     ]
     }
    ]
   },
@@ -538,7 +674,15 @@
      ],
      "answer": 1,
      "explanation": "Persisting pain despite GTN suggests acute coronary syndrome.",
-     "id": "scad-1"
+     "id": "scad-1",
+     "section": "Management",
+     "why": [
+      "One dose is not enough; give up to 3 doses 5 minutes apart before calling for help.",
+      "",
+      "Waiting for 6 doses delays treatment of a possible ACS.",
+      "Rest alone for 30 minutes delays care; persistent pain needs GTN then emergency help.",
+      "Persistent angina may be ACS and does need an ambulance."
+     ]
     },
     {
      "stem": "Which of the following is a first-line anti-anginal drug in stable CAD?",
@@ -551,7 +695,15 @@
      ],
      "answer": 2,
      "explanation": "Beta-blockers or calcium channel blockers are first-line anti-anginal agents.",
-     "id": "scad-2"
+     "id": "scad-2",
+     "section": "Management",
+     "why": [
+      "Ivabradine is a second-line option.",
+      "Nicorandil is a second-line option.",
+      "",
+      "Ranolazine is a second-line option.",
+      "Long-acting nitrates are second-line."
+     ]
     }
    ]
   },
@@ -608,7 +760,15 @@
      ],
      "answer": 2,
      "explanation": "Eligible patients can receive IV alteplase within 4.5 hours of symptom onset.",
-     "id": "stroke-1"
+     "id": "stroke-1",
+     "section": "Acute treatment",
+     "why": [
+      "1.5 hours is not the cut-off; earlier treatment is better but the window is 4.5 hours.",
+      "3 hours was the older window; it has been extended to 4.5 hours for eligible patients.",
+      "",
+      "12 hours is beyond the IV thrombolysis window (selected thrombectomy cases can be later).",
+      "24 hours applies only to selected thrombectomy candidates, not IV thrombolysis."
+     ]
     },
     {
      "stem": "A patient has a TIA with an ABCD2 score of 5. CT brain is normal and ECG shows sinus rhythm. What is the best antiplatelet regimen?",
@@ -621,7 +781,15 @@
      ],
      "answer": 1,
      "explanation": "Short-term dual antiplatelet therapy reduces early recurrence after minor stroke or high-risk TIA.",
-     "id": "stroke-2"
+     "id": "stroke-2",
+     "section": "TIA and minor stroke",
+     "why": [
+      "A high-risk TIA needs antiplatelet therapy urgently.",
+      "",
+      "Warfarin is for cardioembolic causes such as AF, not a TIA in sinus rhythm.",
+      "Long-term DAPT increases bleeding without extra benefit; it is limited to about 21 days.",
+      "Ticagrelor + aspirin for 12 months is an ACS regimen, not standard after TIA."
+     ]
     },
     {
      "stem": "A patient with ischaemic stroke has atrial fibrillation. What is the best long-term secondary prevention?",
@@ -634,7 +802,15 @@
      ],
      "answer": 2,
      "explanation": "Cardioembolic stroke from AF needs anticoagulation.",
-     "id": "stroke-3"
+     "id": "stroke-3",
+     "section": "Secondary prevention",
+     "why": [
+      "Aspirin is much less effective than anticoagulation for AF-related stroke.",
+      "Clopidogrel does not prevent cardioembolic stroke adequately.",
+      "",
+      "DAPT is inferior to anticoagulation in AF and still causes bleeding.",
+      "Leaving AF untreated after stroke carries a high recurrence risk."
+     ]
     }
    ]
   },
@@ -677,7 +853,15 @@
      ],
      "answer": 2,
      "explanation": "Age 65–74 (1) + female sex (1) + hypertension (1) = 3, so she should be anticoagulated.",
-     "id": "af-1"
+     "id": "af-1",
+     "section": "Stroke prevention",
+     "why": [
+      "Female sex alone scores 1, but she also scores for age and hypertension.",
+      "This misses one item: age 65–74, female sex and hypertension each score 1.",
+      "",
+      "4 would need another factor, such as age ≥75 (2 points) or diabetes.",
+      "5 is too high for her risk factors."
+     ]
     },
     {
      "stem": "What is the target INR for warfarin in non-valvular AF?",
@@ -690,7 +874,15 @@
      ],
      "answer": 1,
      "explanation": "INR 2.0–3.0 balances stroke prevention and bleeding.",
-     "id": "af-2"
+     "id": "af-2",
+     "section": "Stroke prevention",
+     "why": [
+      "INR below 2 gives inadequate stroke protection.",
+      "",
+      "2.5–3.5 is for some mechanical valves, not non-valvular AF.",
+      "3.0–4.0 increases bleeding risk.",
+      "INR above 4 is dangerous."
+     ]
     },
     {
      "stem": "A patient with new AF has a HAS-BLED score of 3 and a CHA2DS2-VASc score of 4. What is the best approach?",
@@ -703,7 +895,15 @@
      ],
      "answer": 2,
      "explanation": "A high bleeding score calls for closer monitoring and fixing reversible factors, not withholding anticoagulation.",
-     "id": "af-3"
+     "id": "af-3",
+     "section": "Stroke prevention",
+     "why": [
+      "A high HAS-BLED score is not a reason to withhold anticoagulation.",
+      "Aspirin is ineffective for stroke prevention in AF and still causes bleeding.",
+      "",
+      "Clopidogrel alone is not effective stroke prevention in AF.",
+      "Delaying leaves him exposed to stroke; fix bleeding risks while anticoagulating."
+     ]
     }
    ]
   },
@@ -779,7 +979,15 @@
      ],
      "answer": 2,
      "explanation": "Malaysia uses an HbA1c cut-off of 6.3% (45 mmol/mol), based on local data.",
-     "id": "t2dm-1"
+     "id": "t2dm-1",
+     "section": "Diagnostic criteria (venous plasma)",
+     "why": [
+      "5.7% is the lower limit of prediabetes.",
+      "6.0% falls in the prediabetes range (5.7–6.2%).",
+      "",
+      "6.5% is used internationally, but Malaysia uses 6.3%.",
+      "7.0% is a common treatment target, not the diagnostic cut-off."
+     ]
     },
     {
      "stem": "A 42-year-old asymptomatic woman has a fasting plasma glucose of 6.5 mmol/L. What is her status?",
@@ -792,7 +1000,15 @@
      ],
      "answer": 1,
      "explanation": "IFG is defined as FPG 6.1–6.9 mmol/L. An OGTT is helpful to look for IGT or diabetes.",
-     "id": "t2dm-2"
+     "id": "t2dm-2",
+     "section": "Diagnostic criteria (venous plasma)",
+     "why": [
+      "Normal fasting glucose is below 6.1 mmol/L.",
+      "",
+      "IGT is defined by the 2-hour OGTT value (7.8–11.0), not fasting glucose.",
+      "Diabetes needs FPG ≥7.0 mmol/L.",
+      "She is not pregnant."
+     ]
     },
     {
      "stem": "A newly diagnosed 50-year-old with T2DM has HbA1c 11.5% and FPG 15 mmol/L, with weight loss and polyuria. What is the most appropriate initial treatment?",
@@ -805,7 +1021,15 @@
      ],
      "answer": 2,
      "explanation": "HbA1c >10% or FPG >13 mmol/L with symptoms suggests significant insulin deficiency; consider insulin, which can be stepped down later.",
-     "id": "t2dm-3"
+     "id": "t2dm-3",
+     "section": "Pharmacotherapy",
+     "why": [
+      "Diet alone is inadequate with HbA1c 11.5% and catabolic symptoms.",
+      "Metformin alone is unlikely to control such high glucose with symptoms.",
+      "",
+      "Acarbose is a weak agent and unsuitable here.",
+      "Delaying treatment with this degree of hyperglycaemia is unsafe."
+     ]
     },
     {
      "stem": "At what eGFR should metformin be stopped?",
@@ -818,7 +1042,15 @@
      ],
      "answer": 2,
      "explanation": "Reduce the dose at eGFR 30–45 and stop below 30 mL/min/1.73m² because of the risk of lactic acidosis.",
-     "id": "t2dm-4"
+     "id": "t2dm-4",
+     "section": "Pharmacotherapy",
+     "why": [
+      "At eGFR <60 metformin can continue with monitoring.",
+      "At eGFR 30–45 the dose is reduced, not stopped.",
+      "",
+      "Waiting until eGFR <15 is too late; stop below 30.",
+      "It must be stopped in severe renal impairment because of lactic acidosis risk."
+     ]
     },
     {
      "stem": "A 60-year-old with T2DM and heart failure with reduced EF needs an additional glucose-lowering drug. Which class is preferred?",
@@ -831,7 +1063,15 @@
      ],
      "answer": 1,
      "explanation": "SGLT2 inhibitors reduce heart failure hospitalisation. Thiazolidinediones and saxagliptin worsen heart failure.",
-     "id": "t2dm-5"
+     "id": "t2dm-5",
+     "section": "Pharmacotherapy",
+     "why": [
+      "Thiazolidinediones cause fluid retention and worsen heart failure.",
+      "",
+      "Sulphonylureas have no heart failure benefit and cause hypoglycaemia.",
+      "Saxagliptin increased heart failure hospitalisation in trials.",
+      "Alpha-glucosidase inhibitors have no heart failure benefit."
+     ]
     },
     {
      "stem": "How often should a patient with T2DM have a retinal examination if the previous one was normal?",
@@ -844,7 +1084,15 @@
      ],
      "answer": 2,
      "explanation": "Retinal screening is done at diagnosis and then annually.",
-     "id": "t2dm-6"
+     "id": "t2dm-6",
+     "section": "Complication screening",
+     "why": [
+      "Monthly checks are unnecessary.",
+      "Six-monthly screening is not routine unless retinopathy is present.",
+      "",
+      "Five-yearly is too infrequent.",
+      "Waiting for symptoms misses treatable retinopathy."
+     ]
     },
     {
      "stem": "A patient with T2DM on gliclazide is found sweaty and confused, with a capillary glucose of 2.8 mmol/L. He can swallow. What is the first step?",
@@ -857,7 +1105,15 @@
      ],
      "answer": 1,
      "explanation": "Conscious patients who can swallow should get oral fast-acting glucose first, followed by a longer-acting carbohydrate once recovered.",
-     "id": "t2dm-7"
+     "id": "t2dm-7",
+     "section": "Hypoglycaemia and Ramadan",
+     "why": [
+      "IM glucagon is for patients who cannot swallow safely.",
+      "",
+      "IV dextrose is for unconscious patients or those unable to take oral glucose.",
+      "Complex carbohydrate is too slow; give fast-acting glucose first, then a longer-acting snack.",
+      "Sulphonylurea hypoglycaemia can recur; he needs treatment, observation and medication review."
+     ]
     }
    ]
   },
@@ -918,7 +1174,15 @@
      ],
      "answer": 1,
      "explanation": "FPG ≥5.1 or 2-hour ≥7.8 mmol/L diagnoses GDM. Only option B meets a criterion (FPG 5.2).",
-     "id": "dip-1"
+     "id": "dip-1",
+     "section": "Diagnostic criteria (75 g OGTT)",
+     "why": [
+      "FPG 4.9 (<5.1) and 2-hour 7.5 (<7.8) are both normal.",
+      "",
+      "Both values are normal.",
+      "FPG 5.0 is just below 5.1 and 2-hour 7.6 is below 7.8, so neither criterion is met.",
+      "Both values are just below the cut-offs."
+     ]
     },
     {
      "stem": "A woman had GDM treated with diet. When should she have a postnatal OGTT?",
@@ -931,7 +1195,15 @@
      ],
      "answer": 1,
      "explanation": "All women with GDM need a postnatal OGTT at 6–12 weeks, then yearly screening.",
-     "id": "dip-2"
+     "id": "dip-2",
+     "section": "Postpartum",
+     "why": [
+      "Testing before discharge is too early; glucose may still be settling.",
+      "",
+      "Six months is later than recommended.",
+      "She needs testing now because of her high future risk of T2DM.",
+      "Diet-controlled GDM still carries a high risk of later T2DM."
+     ]
     },
     {
      "stem": "A woman with T2DM on metformin and perindopril plans pregnancy. Which advice is correct?",
@@ -944,7 +1216,15 @@
      ],
      "answer": 1,
      "explanation": "ACE inhibitors are teratogenic. Women with diabetes need higher-dose folic acid (5 mg).",
-     "id": "dip-3"
+     "id": "dip-3",
+     "section": "Management",
+     "why": [
+      "Perindopril is teratogenic, and women with diabetes need 5 mg folic acid.",
+      "",
+      "Metformin is safe to continue in pregnancy planning.",
+      "Statins should be stopped before conception.",
+      "Poor control at conception increases miscarriage and malformation risk."
+     ]
     },
     {
      "stem": "What is the 1-hour post-meal glucose target in pregnancy?",
@@ -957,7 +1237,15 @@
      ],
      "answer": 1,
      "explanation": "Targets: pre-meal ≤5.3, 1-hour ≤7.8, 2-hour ≤6.7 mmol/L.",
-     "id": "dip-4"
+     "id": "dip-4",
+     "section": "Glycaemic targets in pregnancy",
+     "why": [
+      "≤6.7 is the 2-hour post-meal target.",
+      "",
+      "≤8.5 is a non-pregnant post-meal target.",
+      "≤10.0 is too high in pregnancy.",
+      "11.1 is a diagnostic threshold for diabetes, not a target."
+     ]
     }
    ]
   },
@@ -1006,7 +1294,15 @@
      ],
      "answer": 2,
      "explanation": "Malaysian (Asian) cut-off for obesity is BMI ≥27.5.",
-     "id": "obesity-1"
+     "id": "obesity-1",
+     "section": "Definitions (Asian cut-offs)",
+     "why": [
+      "Normal is 18.5–22.9.",
+      "Overweight is 23.0–27.4.",
+      "",
+      "28 is not morbid obesity.",
+      "'Pre-obese' is not the Malaysian category used; 28 is obese."
+     ]
     },
     {
      "stem": "What waist circumference indicates central obesity in a Malaysian woman?",
@@ -1019,7 +1315,15 @@
      ],
      "answer": 1,
      "explanation": "Central obesity: ≥90 cm in men and ≥80 cm in women.",
-     "id": "obesity-2"
+     "id": "obesity-2",
+     "section": "Definitions (Asian cut-offs)",
+     "why": [
+      "70 cm is below the cut-off.",
+      "",
+      "88 cm is a Western cut-off for women.",
+      "94 cm is a European cut-off for men.",
+      "102 cm is a Western cut-off for men."
+     ]
     },
     {
      "stem": "What is a realistic initial weight loss target for an obese adult?",
@@ -1032,7 +1336,15 @@
      ],
      "answer": 1,
      "explanation": "Modest weight loss of 5–10% gives meaningful improvements in BP, glucose and lipids.",
-     "id": "obesity-3"
+     "id": "obesity-3",
+     "section": "Management",
+     "why": [
+      "1–2% a year is too little to give meaningful health benefit.",
+      "",
+      "20% in 3 months is unrealistic and unsafe without surgery.",
+      "Reaching normal BMI quickly is unrealistic and not necessary for benefit.",
+      "30% a year is usually only achievable with bariatric surgery."
+     ]
     }
    ]
   },
@@ -1089,7 +1401,15 @@
      ],
      "answer": 1,
      "explanation": "This may be agranulocytosis, a rare but serious side effect.",
-     "id": "thyroid-1"
+     "id": "thyroid-1",
+     "section": "Hyperthyroidism",
+     "why": [
+      "Continuing carbimazole risks fatal agranulocytosis.",
+      "",
+      "Increasing the dose worsens the risk.",
+      "TSH does not assess neutrophils; an FBC is needed.",
+      "Levothyroxine is for hypothyroidism."
+     ]
     },
     {
      "stem": "Which antithyroid drug is preferred in the first trimester of pregnancy?",
@@ -1102,7 +1422,15 @@
      ],
      "answer": 2,
      "explanation": "Carbimazole/methimazole carry a risk of embryopathy in the first trimester.",
-     "id": "thyroid-2"
+     "id": "thyroid-2",
+     "section": "Hyperthyroidism",
+     "why": [
+      "Carbimazole carries a risk of embryopathy in the first trimester.",
+      "Methimazole carries the same first-trimester risk as carbimazole.",
+      "",
+      "Radioactive iodine is contraindicated in pregnancy.",
+      "Lugol's iodine is only used short term before surgery."
+     ]
     },
     {
      "stem": "A 50-year-old woman has TSH 6.2 mIU/L with normal free T4 and no symptoms. She is not planning pregnancy. What is the best management?",
@@ -1115,7 +1443,15 @@
      ],
      "answer": 1,
      "explanation": "Mild subclinical hypothyroidism (TSH <10) in a non-pregnant patient is usually monitored.",
-     "id": "thyroid-3"
+     "id": "thyroid-3",
+     "section": "Hypothyroidism",
+     "why": [
+      "Treatment is usually reserved for TSH >10, pregnancy or planned pregnancy.",
+      "",
+      "Carbimazole treats hyperthyroidism.",
+      "Ultrasound and FNAC are for thyroid nodules.",
+      "Radioactive iodine treats hyperthyroidism."
+     ]
     },
     {
      "stem": "How soon after a levothyroxine dose change should TSH be rechecked?",
@@ -1128,7 +1464,15 @@
      ],
      "answer": 2,
      "explanation": "TSH takes about 6–8 weeks to reach a new steady state.",
-     "id": "thyroid-4"
+     "id": "thyroid-4",
+     "section": "Hypothyroidism",
+     "why": [
+      "One week is too soon for TSH to reach a new steady state.",
+      "Two weeks is too soon.",
+      "",
+      "Six months is unnecessarily long after a dose change.",
+      "Twelve months is too long after a change."
+     ]
     }
    ]
   },
@@ -1188,7 +1532,15 @@
      ],
      "answer": 1,
      "explanation": "SABA-only treatment is not recommended. An ICS-containing regimen, preferably ICS-formoterol, reduces severe exacerbations.",
-     "id": "asthma-1"
+     "id": "asthma-1",
+     "section": "Treatment principles",
+     "why": [
+      "SABA-only treatment increases the risk of severe attacks and death.",
+      "",
+      "Montelukast alone is less effective than ICS.",
+      "LABA without ICS is dangerous in asthma.",
+      "Theophylline is not first-line and has a narrow therapeutic range."
+     ]
     },
     {
      "stem": "Which spirometry finding supports a diagnosis of asthma?",
@@ -1201,7 +1553,15 @@
      ],
      "answer": 1,
      "explanation": "A bronchodilator response of >12% and >200 mL in FEV1 shows reversible airflow limitation.",
-     "id": "asthma-2"
+     "id": "asthma-2",
+     "section": "Diagnosis",
+     "why": [
+      "A normal ratio with no reversibility does not support asthma.",
+      "",
+      "This suggests a restrictive pattern.",
+      "Reduced DLCO suggests parenchymal or vascular disease, not asthma.",
+      "A 5% change is below the significant threshold."
+     ]
     },
     {
      "stem": "Which finding indicates a life-threatening asthma attack?",
@@ -1214,7 +1574,15 @@
      ],
      "answer": 2,
      "explanation": "Silent chest, cyanosis, exhaustion, confusion or poor respiratory effort indicate life-threatening asthma.",
-     "id": "asthma-3"
+     "id": "asthma-3",
+     "section": "Acute exacerbation",
+     "why": [
+      "RR 26 is not severe (severe is >30).",
+      "Speaking in sentences suggests a mild to moderate attack.",
+      "",
+      "PEF 70% suggests a mild to moderate attack.",
+      "HR 105 is below the severe threshold of 120."
+     ]
     },
     {
      "stem": "A patient's asthma has been well controlled on medium-dose ICS-LABA for 3 months. What is the next step?",
@@ -1227,7 +1595,15 @@
      ],
      "answer": 1,
      "explanation": "After about 3 months of good control, step down to the lowest effective dose. Do not stop ICS completely.",
-     "id": "asthma-4"
+     "id": "asthma-4",
+     "section": "Treatment principles",
+     "why": [
+      "Stopping ICS completely risks exacerbations.",
+      "",
+      "Adding drugs is not needed when asthma is controlled.",
+      "Stepping up is for poor control.",
+      "Oral steroids are for exacerbations or severe asthma."
+     ]
     }
    ]
   },
@@ -1284,7 +1660,15 @@
      ],
      "answer": 1,
      "explanation": "Persistent airflow limitation is shown by a post-bronchodilator FEV1/FVC below 0.70.",
-     "id": "copd-1"
+     "id": "copd-1",
+     "section": "Diagnosis",
+     "why": [
+      "Diagnosis uses the post-bronchodilator ratio, and 0.75 is above 0.70.",
+      "",
+      "A normal FEV1 does not show airflow limitation.",
+      "This is a restrictive pattern.",
+      "PEF variability supports asthma, not COPD."
+     ]
     },
     {
      "stem": "Which intervention most effectively slows the decline in lung function in COPD?",
@@ -1297,7 +1681,15 @@
      ],
      "answer": 2,
      "explanation": "Stopping smoking is the only intervention proven to slow FEV1 decline (along with LTOT improving survival in hypoxaemia).",
-     "id": "copd-2"
+     "id": "copd-2",
+     "section": "Management",
+     "why": [
+      "ICS reduces exacerbations in selected patients but does not slow FEV1 decline.",
+      "Long-acting bronchodilators improve symptoms but do not slow decline.",
+      "",
+      "Long-term antibiotics are for selected frequent exacerbators only.",
+      "Mucolytics may reduce exacerbations in some patients but do not slow decline."
+     ]
     },
     {
      "stem": "What is the target oxygen saturation in an acute exacerbation of COPD?",
@@ -1310,7 +1702,15 @@
      ],
      "answer": 1,
      "explanation": "Controlled oxygen avoids worsening hypercapnic respiratory failure.",
-     "id": "copd-3"
+     "id": "copd-3",
+     "section": "Exacerbations",
+     "why": [
+      "94–98% is the usual target for others; it risks hypercapnia in COPD.",
+      "",
+      "80–85% is too low.",
+      "100% risks CO2 retention.",
+      "Above 95% risks CO2 retention."
+     ]
     }
    ]
   },
@@ -1371,7 +1771,15 @@
      ],
      "answer": 0,
      "explanation": "2 months of HRZE followed by 4 months of HR.",
-     "id": "tb-1"
+     "id": "tb-1",
+     "section": "Treatment of drug-susceptible TB",
+     "why": [
+      "",
+      "Six months of all four drugs is unnecessary; Z and E stop after 2 months.",
+      "The phases are in the wrong order.",
+      "9HR is an outdated regimen.",
+      "Streptomycin-based regimens are no longer standard for new patients."
+     ]
     },
     {
      "stem": "A TB patient on treatment complains of blurred vision and difficulty distinguishing red from green. Which drug is responsible?",
@@ -1384,7 +1792,15 @@
      ],
      "answer": 3,
      "explanation": "Ethambutol causes optic neuritis. Stop it and refer to an ophthalmologist.",
-     "id": "tb-2"
+     "id": "tb-2",
+     "section": "Adverse effects",
+     "why": [
+      "Isoniazid causes peripheral neuropathy and hepatitis.",
+      "Rifampicin causes orange secretions, hepatitis and drug interactions.",
+      "Pyrazinamide causes arthralgia, gout and hepatitis.",
+      "",
+      "Streptomycin causes ototoxicity and nephrotoxicity."
+     ]
     },
     {
      "stem": "A woman on the combined oral contraceptive pill starts TB treatment. What advice is most important?",
@@ -1397,7 +1813,15 @@
      ],
      "answer": 1,
      "explanation": "Rifampicin is a potent liver enzyme inducer.",
-     "id": "tb-3"
+     "id": "tb-3",
+     "section": "Adverse effects",
+     "why": [
+      "There is a major interaction: rifampicin induces liver enzymes.",
+      "",
+      "Isoniazid does not increase oestrogen levels.",
+      "TB treatment must not be interrupted.",
+      "Doubling doses is dangerous and doesn't help contraception."
+     ]
     },
     {
      "stem": "Why is pyridoxine given with isoniazid?",
@@ -1410,7 +1834,15 @@
      ],
      "answer": 1,
      "explanation": "Isoniazid causes pyridoxine deficiency and neuropathy, especially in diabetes, alcohol use, HIV, pregnancy and malnutrition.",
-     "id": "tb-4"
+     "id": "tb-4",
+     "section": "Treatment of drug-susceptible TB",
+     "why": [
+      "Pyridoxine does not prevent hepatitis.",
+      "",
+      "Optic neuritis is from ethambutol, and pyridoxine doesn't prevent it.",
+      "Gout is from pyrazinamide.",
+      "Pyridoxine does not affect absorption."
+     ]
     },
     {
      "stem": "When should sputum smear be repeated in a patient with smear-positive pulmonary TB?",
@@ -1423,7 +1855,15 @@
      ],
      "answer": 1,
      "explanation": "Persistent smear positivity at 2 months needs evaluation for adherence or drug resistance (send culture and DST).",
-     "id": "tb-5"
+     "id": "tb-5",
+     "section": "Treatment of drug-susceptible TB",
+     "why": [
+      "One week is too early to assess response.",
+      "",
+      "Waiting until the end misses early treatment failure.",
+      "Monitoring is needed.",
+      "Treatment usually finishes at 6 months."
+     ]
     }
    ]
   },
@@ -1486,7 +1926,15 @@
      ],
      "answer": 2,
      "explanation": "NSAIDs and aspirin increase bleeding risk and can cause gastritis.",
-     "id": "dengue-1"
+     "id": "dengue-1",
+     "section": "Outpatient care",
+     "why": [
+      "Paracetamol is the recommended antipyretic.",
+      "ORS is encouraged.",
+      "",
+      "Domperidone is not contraindicated in dengue.",
+      "Oral fluids are encouraged."
+     ]
     },
     {
      "stem": "A patient with dengue on day 2 of fever has an NS1 antigen test. Which statement is correct?",
@@ -1499,7 +1947,15 @@
      ],
      "answer": 1,
      "explanation": "NS1 is detectable early. IgM is detectable from around day 5. A negative NS1 does not exclude dengue.",
-     "id": "dengue-2"
+     "id": "dengue-2",
+     "section": "Diagnosis",
+     "why": [
+      "NS1 is most useful early (days 1–5) and falls later.",
+      "",
+      "IgM is usually negative before day 5.",
+      "NS1 does not indicate severity.",
+      "A negative NS1 does not exclude dengue."
+     ]
     },
     {
      "stem": "Which of the following is a warning sign in dengue?",
@@ -1512,7 +1968,15 @@
      ],
      "answer": 2,
      "explanation": "Persistent vomiting is a warning sign that requires admission.",
-     "id": "dengue-3"
+     "id": "dengue-3",
+     "section": "Warning signs (need admission)",
+     "why": [
+      "High fever is typical of the febrile phase.",
+      "Rash is a common feature, not a warning sign.",
+      "",
+      "Myalgia is common.",
+      "Retro-orbital pain is common."
+     ]
     },
     {
      "stem": "A dengue patient on day 5 has BP 100/90 mmHg, pulse 120/min and cold peripheries. What is the diagnosis?",
@@ -1525,7 +1989,15 @@
      ],
      "answer": 1,
      "explanation": "A narrow pulse pressure (≤20 mmHg) with tachycardia and normal systolic BP indicates compensated shock.",
-     "id": "dengue-4"
+     "id": "dengue-4",
+     "section": "Shock",
+     "why": [
+      "Recovery is not associated with tachycardia and cold peripheries.",
+      "",
+      "Hypotensive shock means low systolic BP; here systolic is maintained.",
+      "Fluid overload presents with breathlessness and crackles, usually in recovery.",
+      "Day 5 is typically the critical phase, and these are signs of shock."
+     ]
     },
     {
      "stem": "Within what time must a suspected dengue case be notified?",
@@ -1538,7 +2010,15 @@
      ],
      "answer": 1,
      "explanation": "Dengue is notifiable within 24 hours under the Prevention and Control of Infectious Diseases Act 1988.",
-     "id": "dengue-5"
+     "id": "dengue-5",
+     "section": "Diagnosis",
+     "why": [
+      "1 hour is not the legal requirement.",
+      "",
+      "3 days is too late.",
+      "1 week applies to some other diseases, such as TB.",
+      "1 month is far too late."
+     ]
     }
    ]
   },
@@ -1583,7 +2063,15 @@
      ],
      "answer": 1,
      "explanation": "The 5Rs build motivation in smokers who are not yet ready to quit.",
-     "id": "tobacco-1"
+     "id": "tobacco-1",
+     "section": "Approach",
+     "why": [
+      "The 5As are for smokers ready to quit.",
+      "",
+      "Medication without motivation is unlikely to work.",
+      "Psychiatry referral is not routinely needed.",
+      "Brief motivational intervention should always be offered."
+     ]
     },
     {
      "stem": "Which pharmacotherapy is contraindicated in a smoker with epilepsy?",
@@ -1596,7 +2084,15 @@
      ],
      "answer": 3,
      "explanation": "Bupropion lowers the seizure threshold.",
-     "id": "tobacco-2"
+     "id": "tobacco-2",
+     "section": "Treatment",
+     "why": [
+      "NRT is safe in epilepsy.",
+      "NRT is safe in epilepsy.",
+      "Varenicline is not contraindicated in epilepsy (use with caution).",
+      "",
+      "NRT is safe in epilepsy."
+     ]
     },
     {
      "stem": "Which instrument assesses nicotine dependence?",
@@ -1609,7 +2105,15 @@
      ],
      "answer": 1,
      "explanation": "The Fagerström Test for Nicotine Dependence guides the intensity of therapy.",
-     "id": "tobacco-3"
+     "id": "tobacco-3",
+     "section": "Approach",
+     "why": [
+      "AUDIT screens for alcohol use disorders.",
+      "",
+      "PHQ-9 screens for depression.",
+      "CAGE screens for alcohol problems.",
+      "MMSE assesses cognition."
+     ]
     }
    ]
   },
@@ -1660,7 +2164,15 @@
      ],
      "answer": 1,
      "explanation": "SSRIs are effective and better tolerated, and are safer in overdose than TCAs.",
-     "id": "mdd-1"
+     "id": "mdd-1",
+     "section": "Treatment by severity",
+     "why": [
+      "TCAs work but have more side effects and are dangerous in overdose.",
+      "",
+      "MAOIs need dietary restrictions and are not first-line.",
+      "Benzodiazepines do not treat depression and cause dependence.",
+      "Antipsychotics are for psychotic features or augmentation, not first-line."
+     ]
     },
     {
      "stem": "After a first depressive episode responds to an SSRI, how long should treatment continue after remission?",
@@ -1673,7 +2185,15 @@
      ],
      "answer": 2,
      "explanation": "Continuing for at least 6 months reduces the risk of relapse.",
-     "id": "mdd-2"
+     "id": "mdd-2",
+     "section": "Antidepressant use",
+     "why": [
+      "Two weeks is too short; relapse risk is high.",
+      "Six weeks is too short after remission.",
+      "",
+      "Lifelong treatment is for recurrent or chronic depression, not a single first episode.",
+      "Stopping early greatly increases relapse."
+     ]
     },
     {
      "stem": "A 35-year-old with mild depression asks about treatment. What is the most appropriate first approach?",
@@ -1686,7 +2206,15 @@
      ],
      "answer": 1,
      "explanation": "Psychological interventions are first-line for mild depression.",
-     "id": "mdd-3"
+     "id": "mdd-3",
+     "section": "Treatment by severity",
+     "why": [
+      "Antidepressants are not first-line for mild depression, and 40 mg is not a starting dose.",
+      "",
+      "ECT is for severe, treatment-resistant or life-threatening depression.",
+      "Benzodiazepines do not treat depression.",
+      "Admission is for high suicide risk or severe illness."
+     ]
     },
     {
      "stem": "When should a patient be reviewed after starting an antidepressant?",
@@ -1699,7 +2227,15 @@
      ],
      "answer": 1,
      "explanation": "Early review checks for side effects, adherence and suicidal thoughts.",
-     "id": "mdd-4"
+     "id": "mdd-4",
+     "section": "Antidepressant use",
+     "why": [
+      "Three months is too late to check side effects, adherence and suicidal thoughts.",
+      "",
+      "Six months is far too late.",
+      "Review is needed even without side effects, to check response and risk.",
+      "One year is far too late."
+     ]
     }
    ]
   },
@@ -1748,7 +2284,15 @@
      ],
      "answer": 1,
      "explanation": "B12, folate, TFT, calcium, glucose, renal and liver function, FBC and syphilis serology are recommended.",
-     "id": "dementia-1"
+     "id": "dementia-1",
+     "section": "Diagnosis",
+     "why": [
+      "Amylase is for pancreatitis.",
+      "",
+      "Troponin is for myocardial injury.",
+      "CA-125 is an ovarian cancer marker.",
+      "D-dimer is for suspected thrombosis."
+     ]
     },
     {
      "stem": "Which drug is indicated for mild to moderate Alzheimer's dementia?",
@@ -1761,7 +2305,15 @@
      ],
      "answer": 1,
      "explanation": "Acetylcholinesterase inhibitors are used for mild to moderate disease; memantine for moderate to severe.",
-     "id": "dementia-2"
+     "id": "dementia-2",
+     "section": "Treatment",
+     "why": [
+      "Memantine is for moderate to severe Alzheimer's disease.",
+      "",
+      "Haloperidol is an antipsychotic and not a dementia treatment.",
+      "Diazepam worsens confusion and falls.",
+      "Levodopa is for Parkinson's disease."
+     ]
     },
     {
      "stem": "A patient with dementia is agitated in the evenings. What is the first approach?",
@@ -1774,7 +2326,15 @@
      ],
      "answer": 1,
      "explanation": "Address triggers and use non-drug measures before considering medications.",
-     "id": "dementia-3"
+     "id": "dementia-3",
+     "section": "Treatment",
+     "why": [
+      "Antipsychotics increase stroke and death; only for severe BPSD after other measures.",
+      "",
+      "Benzodiazepines worsen confusion and falls.",
+      "Restraint is harmful and a last resort.",
+      "Admission is not the first step for evening agitation."
+     ]
     }
    ]
   },
@@ -1831,7 +2391,15 @@
      ],
      "answer": 1,
      "explanation": "Stopping ULT causes urate fluctuations and prolongs flares.",
-     "id": "gout-1"
+     "id": "gout-1",
+     "section": "Acute flare",
+     "why": [
+      "Stopping causes urate swings and prolongs flares.",
+      "",
+      "Dose changes during a flare can worsen it; titrate once settled.",
+      "There is no reason to switch drugs because of a flare.",
+      "Reducing the dose raises urate and delays control."
+     ]
     },
     {
      "stem": "What is the target serum urate in a patient with tophaceous gout?",
@@ -1844,7 +2412,15 @@
      ],
      "answer": 2,
      "explanation": "<360 µmol/L generally and <300 µmol/L with tophi.",
-     "id": "gout-2"
+     "id": "gout-2",
+     "section": "Urate-lowering therapy",
+     "why": [
+      "<420 is roughly the saturation point, not the treatment target.",
+      "<360 is the general target; tophi need the lower <300.",
+      "",
+      "<200 is not a recommended target.",
+      "A treat-to-target approach is recommended."
+     ]
     },
     {
      "stem": "Which test reduces the risk of allopurinol-induced severe cutaneous reactions in high-risk patients?",
@@ -1857,7 +2433,15 @@
      ],
      "answer": 1,
      "explanation": "HLA-B*58:01 is associated with allopurinol SJS/TEN.",
-     "id": "gout-3"
+     "id": "gout-3",
+     "section": "Urate-lowering therapy",
+     "why": [
+      "HLA-B27 is linked to spondyloarthritis.",
+      "",
+      "HLA-B*57:01 predicts abacavir hypersensitivity.",
+      "TPMT is tested before azathioprine.",
+      "G6PD is tested before drugs such as primaquine or rasburicase."
+     ]
     },
     {
      "stem": "Which is an indication to start urate-lowering therapy?",
@@ -1870,7 +2454,15 @@
      ],
      "answer": 1,
      "explanation": "Recurrent flares, tophi, erosions, stones or CKD are indications.",
-     "id": "gout-4"
+     "id": "gout-4",
+     "section": "Indications for urate-lowering therapy",
+     "why": [
+      "A single first flare without other features does not usually need ULT.",
+      "",
+      "Asymptomatic hyperuricaemia is not treated with ULT.",
+      "Pseudogout is calcium pyrophosphate disease; ULT does not help.",
+      "350 µmol/L is already below the target."
+     ]
     }
    ]
   },
@@ -1915,7 +2507,15 @@
      ],
      "answer": 2,
      "explanation": "T-score ≤ -2.5 is osteoporosis. Severe osteoporosis means that plus a fragility fracture.",
-     "id": "osteoporosis-1"
+     "id": "osteoporosis-1",
+     "section": "Diagnosis",
+     "why": [
+      "Normal is a T-score of -1.0 or above.",
+      "Osteopenia is between -1.0 and -2.5.",
+      "",
+      "Severe osteoporosis also needs a fragility fracture.",
+      "Osteomalacia is a mineralisation defect, not diagnosed by T-score."
+     ]
     },
     {
      "stem": "How should alendronate be taken?",
@@ -1928,7 +2528,15 @@
      ],
      "answer": 1,
      "explanation": "This maximises absorption and reduces oesophagitis.",
-     "id": "osteoporosis-2"
+     "id": "osteoporosis-2",
+     "section": "Treatment",
+     "why": [
+      "Food blocks absorption.",
+      "",
+      "Milk and calcium block absorption.",
+      "Lying down causes oesophagitis.",
+      "Calcium blocks absorption; take it at a different time."
+     ]
     },
     {
      "stem": "Which therapy should not be stopped abruptly without follow-on treatment?",
@@ -1941,7 +2549,15 @@
      ],
      "answer": 2,
      "explanation": "Stopping denosumab causes rapid bone loss and multiple vertebral fractures.",
-     "id": "osteoporosis-3"
+     "id": "osteoporosis-3",
+     "section": "Treatment",
+     "why": [
+      "Bisphosphonates stay in bone, so stopping causes slow, not rebound, bone loss.",
+      "Risedronate behaves like other bisphosphonates.",
+      "",
+      "Calcium can be stopped without a rebound.",
+      "Vitamin D can be stopped without a rebound."
+     ]
     }
    ]
   },
@@ -1983,7 +2599,15 @@
      ],
      "answer": 1,
      "explanation": "Education, exercise and weight loss are core treatments.",
-     "id": "oa-1"
+     "id": "oa-1",
+     "section": "Management",
+     "why": [
+      "Steroid injections help flares but are not core for everyone.",
+      "",
+      "Opioids are not recommended routinely.",
+      "Arthroscopic washout is not recommended.",
+      "Glucosamine has little evidence of benefit."
+     ]
     },
     {
      "stem": "Morning stiffness in osteoarthritis typically lasts:",
@@ -1996,7 +2620,15 @@
      ],
      "answer": 0,
      "explanation": "Prolonged morning stiffness (over 1 hour) suggests inflammatory arthritis.",
-     "id": "oa-2"
+     "id": "oa-2",
+     "section": "Diagnosis",
+     "why": [
+      "",
+      "Stiffness over 1 hour suggests inflammatory arthritis.",
+      "All-day stiffness suggests inflammatory disease.",
+      "OA stiffness is typically after rest and in the morning, not only at night.",
+      "Days-long stiffness is not typical of OA."
+     ]
     }
    ]
   },
@@ -2039,7 +2671,15 @@
      ],
      "answer": 1,
      "explanation": "Methotrexate is first-line, given weekly with folic acid.",
-     "id": "ra-1"
+     "id": "ra-1",
+     "section": "Treatment",
+     "why": [
+      "Hydroxychloroquine is used for mild disease or in combination.",
+      "",
+      "Sulfasalazine is an alternative or combination DMARD.",
+      "Steroids are a short-term bridge, not a DMARD.",
+      "Leflunomide is an alternative if methotrexate is unsuitable."
+     ]
     },
     {
      "stem": "A 40-year-old woman has 8 weeks of swollen MCP joints and morning stiffness of 2 hours. RF is pending. What is the best action?",
@@ -2052,7 +2692,15 @@
      ],
      "answer": 1,
      "explanation": "Early DMARD therapy within the window of opportunity improves outcomes.",
-     "id": "ra-2"
+     "id": "ra-2",
+     "section": "Early recognition",
+     "why": [
+      "Seronegative RA exists; do not delay referral for RF.",
+      "",
+      "Six months of NSAIDs delays DMARDs and allows joint damage.",
+      "X-rays are often normal early; referral is still needed.",
+      "Persistent synovitis needs specialist assessment."
+     ]
     }
    ]
   },
@@ -2107,7 +2755,15 @@
      ],
      "answer": 1,
      "explanation": "Abnormality must persist for more than 3 months.",
-     "id": "ckd-1"
+     "id": "ckd-1",
+     "section": "Definition",
+     "why": [
+      "A single test cannot define a chronic condition, and eGFR <90 alone is not CKD.",
+      "",
+      "One raised creatinine may be acute kidney injury.",
+      "Dipstick proteinuria must be confirmed and persist for over 3 months.",
+      "The duration must be over 3 months, and eGFR <60 already qualifies."
+     ]
     },
     {
      "stem": "A patient with diabetes has ACR 40 mg/mmol and eGFR 55. Which drug is most appropriate?",
@@ -2120,7 +2776,15 @@
      ],
      "answer": 1,
      "explanation": "ACEi/ARB reduce albuminuria and slow CKD progression.",
-     "id": "ckd-2"
+     "id": "ckd-2",
+     "section": "Management",
+     "why": [
+      "Amlodipine does not reduce albuminuria.",
+      "",
+      "Atenolol gives no renal protection.",
+      "NSAIDs are nephrotoxic.",
+      "Hydralazine is not first-line and does not reduce albuminuria."
+     ]
     },
     {
      "stem": "Which eGFR threshold warrants referral to a nephrologist?",
@@ -2133,7 +2797,15 @@
      ],
      "answer": 3,
      "explanation": "eGFR <30 (CKD G4–G5) should be referred.",
-     "id": "ckd-3"
+     "id": "ckd-3",
+     "section": "Referral to nephrology",
+     "why": [
+      "eGFR 60–89 without other markers is not CKD.",
+      "This is not a referral threshold.",
+      "eGFR 30–59 is usually managed in primary care unless there are other concerns.",
+      "",
+      "Waiting until eGFR <10 is far too late to plan dialysis or transplant."
+     ]
     }
    ]
   },
@@ -2178,7 +2850,15 @@
      ],
      "answer": 1,
      "explanation": "Jaundice within 24 hours is always pathological (haemolysis, G6PD deficiency, ABO/Rh incompatibility, sepsis).",
-     "id": "nnj-1"
+     "id": "nnj-1",
+     "section": "Key points",
+     "why": [
+      "Physiological jaundice appears after 24 hours.",
+      "",
+      "Breast milk jaundice appears later and is prolonged.",
+      "Jaundice under 24 hours is never normal.",
+      "Prolonged jaundice lasts beyond 14 days."
+     ]
     },
     {
      "stem": "A 3-week-old term baby is still jaundiced and has pale stools. What is the most important next investigation?",
@@ -2191,7 +2871,15 @@
      ],
      "answer": 1,
      "explanation": "Conjugated hyperbilirubinaemia with pale stools suggests biliary atresia, which needs early surgery.",
-     "id": "nnj-2"
+     "id": "nnj-2",
+     "section": "Prolonged jaundice",
+     "why": [
+      "Total bilirubin alone misses conjugated hyperbilirubinaemia.",
+      "",
+      "G6PD causes unconjugated jaundice and doesn't explain pale stools.",
+      "A blood culture doesn't address the cholestatic picture.",
+      "Coombs test is for haemolytic disease."
+     ]
     },
     {
      "stem": "When is jaundice considered prolonged in a term baby?",
@@ -2204,7 +2892,15 @@
      ],
      "answer": 2,
      "explanation": "Beyond 14 days in term and 21 days in preterm babies.",
-     "id": "nnj-3"
+     "id": "nnj-3",
+     "section": "Prolonged jaundice",
+     "why": [
+      "Three days is the peak of physiological jaundice.",
+      "Seven days is still within the expected range.",
+      "",
+      "21 days is the threshold for preterm babies.",
+      "28 days is too late."
+     ]
     }
    ]
   },
@@ -2240,7 +2936,15 @@
      ],
      "answer": 1,
      "explanation": "Using actual weight in obese children risks fluid overload.",
-     "id": "dengue_paeds-1"
+     "id": "dengue_paeds-1",
+     "section": "Key points",
+     "why": [
+      "Actual weight overestimates fluid needs and causes overload.",
+      "",
+      "Body surface area alone is not the recommended method.",
+      "Age alone ignores body size.",
+      "This would cause dangerous fluid overload."
+     ]
     },
     {
      "stem": "Which antipyretic is recommended in a child with dengue?",
@@ -2253,7 +2957,15 @@
      ],
      "answer": 3,
      "explanation": "NSAIDs and aspirin increase bleeding risk.",
-     "id": "dengue_paeds-2"
+     "id": "dengue_paeds-2",
+     "section": "Key points",
+     "why": [
+      "Aspirin increases bleeding and causes Reye syndrome in children.",
+      "Ibuprofen increases bleeding risk.",
+      "Mefenamic acid is an NSAID.",
+      "",
+      "Diclofenac is an NSAID."
+     ]
     }
    ]
   },
@@ -2289,7 +3001,15 @@
      ],
      "answer": 1,
      "explanation": "Parent training is first-line in pre-school children.",
-     "id": "adhd-1"
+     "id": "adhd-1",
+     "section": "Key points",
+     "why": [
+      "Stimulants are not first-line in pre-school children.",
+      "",
+      "Atomoxetine is not first-line in pre-schoolers.",
+      "Risperidone is not an ADHD treatment.",
+      "Untreated ADHD affects development and family life."
+     ]
     },
     {
      "stem": "What should be monitored in a child on methylphenidate?",
@@ -2302,7 +3022,15 @@
      ],
      "answer": 1,
      "explanation": "Stimulants can suppress appetite and growth and raise heart rate and BP.",
-     "id": "adhd-2"
+     "id": "adhd-2",
+     "section": "Key points",
+     "why": [
+      "Vision is not routinely affected.",
+      "",
+      "Potassium is not affected.",
+      "Thyroid function is not routinely affected.",
+      "Bone density is not routinely monitored."
+     ]
     }
    ]
   },
@@ -2343,7 +3071,15 @@
      ],
      "answer": 1,
      "explanation": "Triple assessment gives high diagnostic accuracy.",
-     "id": "breast-1"
+     "id": "breast-1",
+     "section": "Referral",
+     "why": [
+      "Blood tests are not part of triple assessment.",
+      "",
+      "MRI and PET are not routine.",
+      "Tumour markers and CT are not used for diagnosis.",
+      "Ultrasound alone is not enough without examination and biopsy."
+     ]
     },
     {
      "stem": "A 45-year-old woman whose mother had breast cancer at 48 asks about screening. What is most appropriate?",
@@ -2356,7 +3092,15 @@
      ],
      "answer": 1,
      "explanation": "Women aged 40–49 with risk factors are offered mammography.",
-     "id": "breast-2"
+     "id": "breast-2",
+     "section": "Screening and early detection",
+     "why": [
+      "Women aged 40–49 with risk factors are offered screening.",
+      "",
+      "Tumour markers are not screening tests.",
+      "CT is not used for breast screening.",
+      "Self-examination alone is not adequate with a family history."
+     ]
     }
    ]
   },
@@ -2397,7 +3141,15 @@
      ],
      "answer": 2,
      "explanation": "A clinically suspicious cervix needs referral regardless of previous smear results.",
-     "id": "cervix-1"
+     "id": "cervix-1",
+     "section": "Symptoms needing referral",
+     "why": [
+      "A normal smear does not exclude cancer in a symptomatic woman.",
+      "A symptomatic, abnormal-looking cervix needs urgent referral.",
+      "",
+      "Delaying 6 months is unsafe.",
+      "The pill doesn't address possible malignancy."
+     ]
     },
     {
      "stem": "Which virus is the main cause of cervical cancer?",
@@ -2410,7 +3162,15 @@
      ],
      "answer": 1,
      "explanation": "HPV 16 and 18 cause about 70% of cervical cancers.",
-     "id": "cervix-2"
+     "id": "cervix-2",
+     "section": "Prevention and screening",
+     "why": [
+      "HSV-2 causes genital herpes.",
+      "",
+      "EBV is linked to nasopharyngeal carcinoma and lymphoma.",
+      "CMV is not a cause of cervical cancer.",
+      "HIV increases risk through immunosuppression but is not the cause."
+     ]
     }
    ]
   },
@@ -2449,7 +3209,15 @@
      ],
      "answer": 1,
      "explanation": "iFOBT is the recommended population screening test; positives need colonoscopy.",
-     "id": "crc-1"
+     "id": "crc-1",
+     "section": "Screening",
+     "why": [
+      "CEA is for monitoring known cancer, not screening.",
+      "",
+      "CT is not a population screening test.",
+      "Barium enema is outdated.",
+      "Stool culture detects infection."
+     ]
     },
     {
      "stem": "A 60-year-old man has iron-deficiency anaemia without an obvious cause. What is the most important investigation?",
@@ -2462,7 +3230,15 @@
      ],
      "answer": 1,
      "explanation": "Unexplained iron-deficiency anaemia in an older adult needs GI investigation to exclude malignancy.",
-     "id": "crc-2"
+     "id": "crc-2",
+     "section": "Red flags for referral",
+     "why": [
+      "Bone marrow biopsy is not the first step.",
+      "",
+      "Waiting may delay a cancer diagnosis.",
+      "Iron alone treats the result but not the cause.",
+      "Abdominal X-ray does not detect mucosal lesions."
+     ]
     }
    ]
   },
@@ -2498,7 +3274,15 @@
      ],
      "answer": 2,
      "explanation": "Total daily dose is 120 mg. One-sixth is 20 mg.",
-     "id": "cancerpain-1"
+     "id": "cancerpain-1",
+     "section": "Key points",
+     "why": [
+      "5 mg is too small (about 1/24 of the daily dose).",
+      "10 mg is 1/12 of the daily dose, too low.",
+      "",
+      "40 mg is a third of the daily dose, too high.",
+      "60 mg is half the daily dose, dangerously high."
+     ]
     },
     {
      "stem": "Which drug should be co-prescribed with regular opioids?",
@@ -2511,7 +3295,15 @@
      ],
      "answer": 1,
      "explanation": "Opioid-induced constipation is almost universal and does not improve with tolerance.",
-     "id": "cancerpain-2"
+     "id": "cancerpain-2",
+     "section": "Key points",
+     "why": [
+      "Antibiotics are not needed.",
+      "",
+      "Antihistamines are not routinely needed.",
+      "Diuretics are not needed.",
+      "Benzodiazepines add sedation and respiratory depression."
+     ]
     }
    ]
   },
@@ -2996,7 +3788,15 @@
      ],
      "answer": 0,
      "explanation": "An ECG within 10 minutes of first medical contact identifies STEMI and other high-risk changes early.",
-     "id": "nsteacs-1"
+     "id": "nsteacs-1",
+     "section": "Initial assessment",
+     "why": [
+      "",
+      "30 minutes delays identifying STEMI.",
+      "1 hour is far too long.",
+      "2 hours is far too long.",
+      "The ECG is needed immediately."
+     ]
     },
     {
      "stem": "A patient with NSTEMI develops recurrent chest pain despite treatment and becomes hypotensive. What is the appropriate timing for coronary angiography?",
@@ -3009,7 +3809,15 @@
      ],
      "answer": 0,
      "explanation": "Haemodynamic instability and refractory pain are very high-risk features needing an immediate invasive strategy.",
-     "id": "nsteacs-2"
+     "id": "nsteacs-2",
+     "section": "Invasive strategy",
+     "why": [
+      "",
+      "24 hours is for high-risk but stable patients.",
+      "72 hours is for intermediate risk.",
+      "An unstable patient cannot wait.",
+      "Instability is enough; don't wait for more troponin."
+     ]
     },
     {
      "stem": "What is the usual duration of dual antiplatelet therapy after NSTE-ACS?",
@@ -3022,7 +3830,15 @@
      ],
      "answer": 2,
      "explanation": "DAPT is usually continued for 12 months unless bleeding risk is high.",
-     "id": "nsteacs-3"
+     "id": "nsteacs-3",
+     "section": "Secondary prevention",
+     "why": [
+      "1 month is too short unless bleeding risk is very high.",
+      "3–6 months is for high bleeding risk only.",
+      "",
+      "5 years of DAPT is not standard.",
+      "Lifelong single antiplatelet continues, not DAPT."
+     ]
     }
    ]
   },
@@ -3071,7 +3887,15 @@
      ],
      "answer": 1,
      "explanation": "CPAP is the most effective treatment and improves sleepiness and BP.",
-     "id": "osa-1"
+     "id": "osa-1",
+     "section": "Treatment",
+     "why": [
+      "Mandibular devices are for mild-moderate OSA or CPAP intolerance.",
+      "",
+      "Surgery is for selected patients only.",
+      "Modafinil treats residual sleepiness, not OSA itself.",
+      "Sedatives worsen OSA."
+     ]
     },
     {
      "stem": "An AHI of 22 events per hour indicates:",
@@ -3084,7 +3908,15 @@
      ],
      "answer": 2,
      "explanation": "Mild 5–14, moderate 15–29, severe ≥30.",
-     "id": "osa-2"
+     "id": "osa-2",
+     "section": "Diagnosis",
+     "why": [
+      "Normal is AHI <5.",
+      "Mild is 5–14.",
+      "",
+      "Severe is ≥30.",
+      "Central apnoea is a different diagnosis."
+     ]
     },
     {
      "stem": "Which questionnaire is used to screen for OSA?",
@@ -3097,7 +3929,15 @@
      ],
      "answer": 1,
      "explanation": "STOP-BANG combines symptoms, BP, BMI, age, neck size and sex. The Epworth scale measures sleepiness.",
-     "id": "osa-3"
+     "id": "osa-3",
+     "section": "Screening and assessment",
+     "why": [
+      "PHQ-9 screens for depression.",
+      "",
+      "AUDIT screens for alcohol use.",
+      "CAT assesses COPD symptoms.",
+      "MMSE assesses cognition."
+     ]
     }
    ]
   }
