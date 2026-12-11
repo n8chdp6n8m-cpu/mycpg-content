@@ -1,0 +1,2970 @@
+{
+ "contentVersion": 2026121100,
+ "version": "1.0",
+ "generated": "2026-12-11",
+ "specialties": [
+  {
+   "id": "cardio",
+   "name": "Cardiovascular",
+   "icon": "heart.fill"
+  },
+  {
+   "id": "endo",
+   "name": "Endocrine & Metabolic",
+   "icon": "drop.fill"
+  },
+  {
+   "id": "resp",
+   "name": "Respiratory",
+   "icon": "lungs.fill"
+  },
+  {
+   "id": "infect",
+   "name": "Infectious Diseases",
+   "icon": "cross.case.fill"
+  },
+  {
+   "id": "psych",
+   "name": "Psychiatry & Mental Health",
+   "icon": "brain.head.profile"
+  },
+  {
+   "id": "neuro",
+   "name": "Neurology",
+   "icon": "brain"
+  },
+  {
+   "id": "renal",
+   "name": "Nephrology",
+   "icon": "flask.fill"
+  },
+  {
+   "id": "rheum",
+   "name": "Rheumatology & Musculoskeletal",
+   "icon": "figure.walk"
+  },
+  {
+   "id": "womens",
+   "name": "Women's Health & Pregnancy",
+   "icon": "person.2.fill"
+  },
+  {
+   "id": "paeds",
+   "name": "Paediatrics & Child Health",
+   "icon": "figure.and.child.holdinghands"
+  },
+  {
+   "id": "cancer",
+   "name": "Cancer",
+   "icon": "staroflife.fill"
+  },
+  {
+   "id": "lifestyle",
+   "name": "Lifestyle & Prevention",
+   "icon": "leaf.fill"
+  },
+  {
+   "id": "haem",
+   "name": "Haematology",
+   "icon": "drop.circle.fill"
+  },
+  {
+   "id": "eye",
+   "name": "Ophthalmology",
+   "icon": "eye.fill"
+  },
+  {
+   "id": "dental",
+   "name": "Dental & Oral Health",
+   "icon": "mouth.fill"
+  }
+ ],
+ "cpgs": [
+  {
+   "id": "htn",
+   "title": "Management of Hypertension",
+   "edition": "5th Edition",
+   "year": 2018,
+   "specialty": "cardio",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Diagnose hypertension when clinic BP is ≥140/90 mmHg on at least 2 separate visits (unless BP is very high or there is target organ damage).",
+      "Home BP ≥135/85 mmHg or daytime ambulatory BP ≥135/85 mmHg (24-hour average ≥130/80) also confirms hypertension.",
+      "Use home or ambulatory BP to pick up white-coat and masked hypertension."
+     ]
+    },
+    {
+     "heading": "Staging",
+     "points": [
+      "Stage 1: SBP 140–159 and/or DBP 90–99 mmHg.",
+      "Stage 2: SBP 160–179 and/or DBP 100–109 mmHg.",
+      "Stage 3: SBP ≥180 and/or DBP ≥110 mmHg.",
+      "Decide on treatment using both the BP level and the global cardiovascular risk (risk factors, target organ damage, diabetes, CKD, established CVD)."
+     ]
+    },
+    {
+     "heading": "Baseline work-up",
+     "points": [
+      "Urine dipstick for protein and blood, serum creatinine/eGFR, electrolytes, fasting glucose or HbA1c, fasting lipids and a 12-lead ECG.",
+      "Look for target organ damage: LVH, retinopathy, albuminuria, reduced eGFR.",
+      "Suspect secondary hypertension in the young (<30 years), resistant hypertension, hypokalaemia or sudden-onset severe hypertension."
+     ]
+    },
+    {
+     "heading": "Lifestyle",
+     "points": [
+      "Salt intake below 5 g/day (about 1 teaspoon), weight reduction, regular aerobic exercise, limit alcohol and stop smoking.",
+      "Low-risk stage 1 patients may try lifestyle measures alone for a few months before starting drugs."
+     ]
+    },
+    {
+     "heading": "Drug treatment",
+     "points": [
+      "First-line classes for uncomplicated hypertension: ACE inhibitors, ARBs, calcium channel blockers and diuretics. Beta-blockers are not first-line unless there is a compelling indication.",
+      "Many patients need 2 or more drugs; single-pill combinations improve adherence.",
+      "Do not combine an ACE inhibitor with an ARB.",
+      "ACEi/ARB are preferred in diabetes with albuminuria and in CKD with proteinuria. ACEi/ARB are contraindicated in pregnancy.",
+      "Resistant hypertension: BP above target despite 3 drugs including a diuretic at optimal doses. Check adherence and white-coat effect first; spironolactone is a common add-on."
+     ]
+    },
+    {
+     "heading": "Targets",
+     "points": [
+      "General target: <140/90 mmHg.",
+      "Diabetes and CKD with proteinuria: lower target of about <130/80 mmHg.",
+      "Elderly (≥80 years): a systolic target around 150 mmHg is acceptable, avoiding postural hypotension."
+     ]
+    },
+    {
+     "heading": "Hypertensive crisis",
+     "points": [
+      "Hypertensive urgency: severe BP elevation without acute target organ damage. Lower BP gradually over 24–48 hours with oral agents.",
+      "Hypertensive emergency: severe BP with acute organ damage (encephalopathy, ACS, acute pulmonary oedema, aortic dissection, eclampsia). Admit for controlled IV therapy.",
+      "Avoid rapid falls in BP (for example sublingual nifedipine) because of the risk of stroke and MI."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A 45-year-old man has clinic BP 148/94 and 150/92 mmHg on two visits. Home BP readings average 128/78 mmHg. What is the most likely diagnosis?",
+     "options": [
+      "Stage 1 hypertension",
+      "White-coat hypertension",
+      "Masked hypertension",
+      "Isolated systolic hypertension",
+      "Stage 2 hypertension"
+     ],
+     "answer": 1,
+     "explanation": "Clinic BP is raised but home BP is below 135/85 mmHg, which is white-coat hypertension. Masked hypertension is the opposite: normal clinic BP with raised out-of-clinic BP.",
+     "id": "htn-1"
+    },
+    {
+     "stem": "Which drug class is NOT recommended as first-line treatment for uncomplicated hypertension in the Malaysian CPG?",
+     "options": [
+      "ACE inhibitor",
+      "Angiotensin receptor blocker",
+      "Dihydropyridine calcium channel blocker",
+      "Thiazide-like diuretic",
+      "Beta-blocker"
+     ],
+     "answer": 4,
+     "explanation": "Beta-blockers are reserved for compelling indications such as angina, post-MI, heart failure or tachyarrhythmia.",
+     "id": "htn-2"
+    },
+    {
+     "stem": "A 58-year-old woman with type 2 diabetes and urine ACR of 12 mg/mmol has BP 142/88 mmHg. Which agent is most appropriate to start?",
+     "options": [
+      "Amlodipine",
+      "Perindopril",
+      "Atenolol",
+      "Hydrochlorothiazide",
+      "Prazosin"
+     ],
+     "answer": 1,
+     "explanation": "ACE inhibitors (or ARBs) are preferred in diabetes with albuminuria because they reduce proteinuria and slow progression of kidney disease.",
+     "id": "htn-3"
+    },
+    {
+     "stem": "A patient's BP is 190/120 mmHg. He is asymptomatic with a normal examination, ECG and urine dipstick. What is the best management?",
+     "options": [
+      "Sublingual nifedipine immediately",
+      "IV labetalol infusion in ICU",
+      "Oral antihypertensive agents with gradual BP reduction over 24–48 hours and early review",
+      "Reassure and recheck in 3 months",
+      "Admit for IV glyceryl trinitrate"
+     ],
+     "answer": 2,
+     "explanation": "This is hypertensive urgency (no acute target organ damage). BP should be lowered gradually with oral agents. Rapid reduction, such as with sublingual nifedipine, is dangerous.",
+     "id": "htn-4"
+    },
+    {
+     "stem": "Resistant hypertension is defined as BP above target despite:",
+     "options": [
+      "2 drugs at any dose",
+      "3 drugs at optimal doses, one of which is a diuretic",
+      "3 drugs, one of which is a beta-blocker",
+      "4 drugs including spironolactone",
+      "Lifestyle changes for 6 months"
+     ],
+     "answer": 1,
+     "explanation": "Before labelling resistance, confirm adherence, correct technique and exclude white-coat effect. Spironolactone is a common fourth-line add-on.",
+     "id": "htn-5"
+    },
+    {
+     "stem": "Which combination should be avoided?",
+     "options": [
+      "ACE inhibitor + calcium channel blocker",
+      "ACE inhibitor + thiazide",
+      "ACE inhibitor + ARB",
+      "ARB + calcium channel blocker",
+      "Calcium channel blocker + thiazide"
+     ],
+     "answer": 2,
+     "explanation": "Dual RAS blockade (ACEi + ARB) increases hyperkalaemia, hypotension and acute kidney injury without cardiovascular benefit.",
+     "id": "htn-6"
+    }
+   ]
+  },
+  {
+   "id": "cvdprev",
+   "title": "Primary & Secondary Prevention of Cardiovascular Disease",
+   "edition": "2017",
+   "year": 2017,
+   "specialty": "cardio",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Risk assessment",
+     "points": [
+      "Estimate 10-year global CVD risk in adults without established CVD using the Framingham General CVD Risk Score, recommended for the Malaysian population.",
+      "Low risk <10%, intermediate 10–20%, high risk >20% over 10 years.",
+      "Patients with established CVD, diabetes with target organ damage, or CKD are already high or very high risk and do not need a score."
+     ]
+    },
+    {
+     "heading": "Lifestyle",
+     "points": [
+      "Stop smoking, take at least 150 minutes/week of moderate-intensity exercise, eat a healthy diet low in salt and saturated fat, and keep a healthy weight and waist circumference."
+     ]
+    },
+    {
+     "heading": "Drug therapy",
+     "points": [
+      "Statins for high-risk primary prevention and for all patients with established atherosclerotic CVD.",
+      "Low-dose aspirin is recommended for secondary prevention. It is not routinely recommended for primary prevention because the bleeding risk may outweigh the benefit.",
+      "Control BP, glucose and lipids to individual targets."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which risk calculator is recommended by the Malaysian CPG for estimating 10-year CVD risk in primary prevention?",
+     "options": [
+      "QRISK3",
+      "SCORE2",
+      "Framingham General CVD Risk Score",
+      "Pooled Cohort Equations",
+      "WHO/ISH chart only"
+     ],
+     "answer": 2,
+     "explanation": "The Framingham General CVD Risk Score has been validated and recommended for Malaysians.",
+     "id": "cvdprev-1"
+    },
+    {
+     "stem": "A 50-year-old man with no CVD has a 10-year Framingham risk of 8%. He asks about daily aspirin. What is the best advice?",
+     "options": [
+      "Start aspirin 75 mg daily",
+      "Start aspirin 300 mg daily",
+      "Aspirin is not routinely recommended for primary prevention at this risk level",
+      "Start clopidogrel",
+      "Start aspirin only if LDL >4 mmol/L"
+     ],
+     "answer": 2,
+     "explanation": "For primary prevention, the bleeding risk of aspirin often outweighs the benefit, especially at low risk.",
+     "id": "cvdprev-2"
+    },
+    {
+     "stem": "A 10-year Framingham CVD risk of 15% places a patient in which category?",
+     "options": [
+      "Low",
+      "Intermediate",
+      "High",
+      "Very high",
+      "Cannot be classified"
+     ],
+     "answer": 1,
+     "explanation": "Low <10%, intermediate 10–20%, high >20%.",
+     "id": "cvdprev-3"
+    }
+   ]
+  },
+  {
+   "id": "lipid",
+   "title": "Management of Dyslipidaemia",
+   "edition": "5th Edition",
+   "year": 2017,
+   "specialty": "cardio",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Who to screen",
+     "points": [
+      "Screen fasting or non-fasting lipids in adults from age 30 (earlier with risk factors such as diabetes, hypertension, obesity, smoking or a family history of premature CVD or familial hypercholesterolaemia)."
+     ]
+    },
+    {
+     "heading": "Risk categories and LDL-C targets",
+     "points": [
+      "Very high risk (established CVD, diabetes with target organ damage, severe CKD): LDL-C ≤1.8 mmol/L and at least 50% reduction from baseline.",
+      "High risk (diabetes without target organ damage, CKD stage 3, familial hypercholesterolaemia, 10-year risk >20%): LDL-C ≤2.6 mmol/L.",
+      "Intermediate (10–20%) and low risk (<10%): LDL-C ≤3.0 mmol/L."
+     ]
+    },
+    {
+     "heading": "Treatment",
+     "points": [
+      "Therapeutic lifestyle changes for everyone.",
+      "Statins are first-line drug therapy. Use high-intensity statins in very high-risk patients.",
+      "Add ezetimibe if the LDL-C target is not reached on the maximum tolerated statin. PCSK9 inhibitors are an option for very high-risk patients not at target.",
+      "Check lipids and liver enzymes 4–12 weeks after starting or changing treatment. Check CK only if muscle symptoms occur."
+     ]
+    },
+    {
+     "heading": "Triglycerides",
+     "points": [
+      "Severe hypertriglyceridaemia (TG >10 mmol/L) increases the risk of acute pancreatitis. Start a fibrate along with strict dietary fat restriction and alcohol avoidance.",
+      "Exclude secondary causes: uncontrolled diabetes, hypothyroidism, alcohol, nephrotic syndrome and drugs."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A 62-year-old man had an MI two years ago. His LDL-C on atorvastatin 20 mg is 2.4 mmol/L. What is the most appropriate next step?",
+     "options": [
+      "No change; he is at target",
+      "Increase to high-intensity statin to achieve LDL-C ≤1.8 mmol/L",
+      "Switch to fenofibrate",
+      "Add omega-3",
+      "Stop statin and start ezetimibe"
+     ],
+     "answer": 1,
+     "explanation": "Established CVD is very high risk. The target is LDL-C ≤1.8 mmol/L with at least 50% reduction, usually with a high-intensity statin.",
+     "id": "lipid-1"
+    },
+    {
+     "stem": "What is the LDL-C target for a patient with type 2 diabetes without target organ damage?",
+     "options": [
+      "≤1.4 mmol/L",
+      "≤1.8 mmol/L",
+      "≤2.6 mmol/L",
+      "≤3.4 mmol/L",
+      "≤4.1 mmol/L"
+     ],
+     "answer": 2,
+     "explanation": "Diabetes without target organ damage is classed as high risk, with an LDL-C target of ≤2.6 mmol/L.",
+     "id": "lipid-2"
+    },
+    {
+     "stem": "Which secondary cause of dyslipidaemia should be excluded before starting a statin in a patient with fatigue and weight gain?",
+     "options": [
+      "Hyperthyroidism",
+      "Hypothyroidism",
+      "Addison's disease",
+      "Iron deficiency",
+      "Vitamin D deficiency"
+     ],
+     "answer": 1,
+     "explanation": "Hypothyroidism raises LDL-C and increases the risk of statin myopathy. Check TSH.",
+     "id": "lipid-3"
+    },
+    {
+     "stem": "A patient on a statin develops muscle aches. What is the most appropriate investigation?",
+     "options": [
+      "Routine CK at every visit",
+      "CK level now",
+      "Muscle biopsy",
+      "Liver biopsy",
+      "No investigation; stop all lipid therapy permanently"
+     ],
+     "answer": 1,
+     "explanation": "CK is not checked routinely but should be checked when muscle symptoms appear.",
+     "id": "lipid-4"
+    }
+   ]
+  },
+  {
+   "id": "hf",
+   "title": "Management of Heart Failure",
+   "edition": "4th Edition",
+   "year": 2019,
+   "specialty": "cardio",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Classification",
+     "points": [
+      "HF with reduced EF (HFrEF): LVEF <40%. HF with mid-range EF: 40–49%. HF with preserved EF (HFpEF): ≥50%.",
+      "Use NYHA class to grade symptoms."
+     ]
+    },
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Symptoms and signs plus objective evidence of cardiac dysfunction on echocardiography.",
+      "Natriuretic peptides (BNP/NT-proBNP) help rule out HF when normal.",
+      "Baseline tests: ECG, chest X-ray, FBC, renal profile, electrolytes, glucose, lipids, TFT, LFT."
+     ]
+    },
+    {
+     "heading": "HFrEF treatment",
+     "points": [
+      "Prognostic drugs: ACE inhibitor (or ARB if intolerant) or ARNI (sacubitril/valsartan), an evidence-based beta-blocker (bisoprolol, carvedilol, metoprolol succinate or nebivolol) and a mineralocorticoid receptor antagonist (spironolactone).",
+      "Start low and titrate to target or maximum tolerated doses.",
+      "Loop diuretics relieve congestion but do not improve survival.",
+      "Newer evidence supports SGLT2 inhibitors in HFrEF; check the latest guidance."
+     ]
+    },
+    {
+     "heading": "Drugs to avoid",
+     "points": [
+      "NSAIDs, non-dihydropyridine calcium channel blockers (verapamil, diltiazem) in HFrEF, thiazolidinediones and class I antiarrhythmics."
+     ]
+    },
+    {
+     "heading": "Self-care",
+     "points": [
+      "Daily weight monitoring: report a gain of more than 2 kg in 3 days.",
+      "Salt and fluid restriction when congested, influenza and pneumococcal vaccination, and cardiac rehabilitation."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which of the following has NOT been shown to improve survival in HFrEF?",
+     "options": [
+      "Bisoprolol",
+      "Spironolactone",
+      "Enalapril",
+      "Furosemide",
+      "Sacubitril/valsartan"
+     ],
+     "answer": 3,
+     "explanation": "Loop diuretics relieve congestion but do not reduce mortality.",
+     "id": "hf-1"
+    },
+    {
+     "stem": "A patient with HFrEF (EF 30%) has new-onset hypertension and atrial fibrillation with fast ventricular response. Which drug should be avoided?",
+     "options": [
+      "Bisoprolol",
+      "Verapamil",
+      "Digoxin",
+      "Amlodipine",
+      "Perindopril"
+     ],
+     "answer": 1,
+     "explanation": "Non-dihydropyridine calcium channel blockers have negative inotropic effects and should be avoided in HFrEF.",
+     "id": "hf-2"
+    },
+    {
+     "stem": "A patient with heart failure should seek medical advice if their weight increases by more than:",
+     "options": [
+      "0.5 kg in a week",
+      "2 kg in 3 days",
+      "5 kg in a month",
+      "10% in a year",
+      "Any weight increase"
+     ],
+     "answer": 1,
+     "explanation": "Rapid weight gain suggests fluid retention and early decompensation.",
+     "id": "hf-3"
+    },
+    {
+     "stem": "An LVEF of 45% with symptoms of heart failure is classified as:",
+     "options": [
+      "HFrEF",
+      "HF with mid-range EF",
+      "HFpEF",
+      "Normal function",
+      "Restrictive cardiomyopathy"
+     ],
+     "answer": 1,
+     "explanation": "HFrEF <40%, mid-range 40–49%, HFpEF ≥50%.",
+     "id": "hf-4"
+    }
+   ]
+  },
+  {
+   "id": "scad",
+   "title": "Stable Coronary Artery Disease",
+   "edition": "2nd Edition",
+   "year": 2018,
+   "specialty": "cardio",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Typical angina: constricting chest discomfort, brought on by exertion, relieved by rest or GTN within minutes.",
+      "Assess pre-test probability. Use stress testing (exercise ECG, stress echo, myocardial perfusion) or CT coronary angiography as appropriate."
+     ]
+    },
+    {
+     "heading": "Management",
+     "points": [
+      "All patients: aspirin (clopidogrel if intolerant), statin, risk factor control and lifestyle changes.",
+      "Sublingual GTN for acute relief. Teach patients to call for help if pain does not settle after 3 doses 5 minutes apart.",
+      "Anti-anginal first line: beta-blocker or calcium channel blocker. Second line: long-acting nitrates, ivabradine, nicorandil or trimetazidine.",
+      "Refer for coronary angiography and revascularisation if symptoms persist despite optimal medical therapy or there are high-risk features."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A patient with stable angina should take sublingual GTN for chest pain and call an ambulance if the pain persists after:",
+     "options": [
+      "1 dose",
+      "3 doses taken 5 minutes apart",
+      "6 doses within an hour",
+      "30 minutes of rest only",
+      "Chest pain never requires an ambulance"
+     ],
+     "answer": 1,
+     "explanation": "Persisting pain despite GTN suggests acute coronary syndrome.",
+     "id": "scad-1"
+    },
+    {
+     "stem": "Which of the following is a first-line anti-anginal drug in stable CAD?",
+     "options": [
+      "Ivabradine",
+      "Nicorandil",
+      "Bisoprolol",
+      "Ranolazine",
+      "Isosorbide mononitrate"
+     ],
+     "answer": 2,
+     "explanation": "Beta-blockers or calcium channel blockers are first-line anti-anginal agents.",
+     "id": "scad-2"
+    }
+   ]
+  },
+  {
+   "id": "stroke",
+   "title": "Management of Ischaemic Stroke",
+   "edition": "3rd Edition",
+   "year": 2020,
+   "specialty": "neuro",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Recognition",
+     "points": [
+      "Use FAST (Face, Arm, Speech, Time) for public and pre-hospital recognition.",
+      "Stroke is an emergency. Transfer quickly to a stroke-ready hospital for urgent CT brain."
+     ]
+    },
+    {
+     "heading": "Acute treatment",
+     "points": [
+      "IV thrombolysis (alteplase) for eligible patients within 4.5 hours of symptom onset.",
+      "Mechanical thrombectomy for large vessel occlusion in selected patients.",
+      "Aspirin within 48 hours once haemorrhage is excluded (and 24 hours after thrombolysis).",
+      "Do not routinely lower BP in the acute phase unless it is very high or the patient is a thrombolysis candidate."
+     ]
+    },
+    {
+     "heading": "TIA and minor stroke",
+     "points": [
+      "Assess urgently. ABCD2 helps stratify risk.",
+      "Dual antiplatelet therapy (aspirin + clopidogrel) for about 21 days, then a single agent, for minor stroke or high-risk TIA."
+     ]
+    },
+    {
+     "heading": "Secondary prevention",
+     "points": [
+      "Antiplatelet for non-cardioembolic stroke. Anticoagulation for atrial fibrillation.",
+      "High-intensity statin, BP control, diabetes control and smoking cessation.",
+      "Carotid imaging. Carotid endarterectomy for symptomatic 70–99% stenosis."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "What is the time window for IV thrombolysis in acute ischaemic stroke?",
+     "options": [
+      "1.5 hours",
+      "3 hours only",
+      "4.5 hours",
+      "12 hours",
+      "24 hours"
+     ],
+     "answer": 2,
+     "explanation": "Eligible patients can receive IV alteplase within 4.5 hours of symptom onset.",
+     "id": "stroke-1"
+    },
+    {
+     "stem": "A patient has a TIA with an ABCD2 score of 5. CT brain is normal and ECG shows sinus rhythm. What is the best antiplatelet regimen?",
+     "options": [
+      "No antiplatelet",
+      "Aspirin + clopidogrel for about 21 days, then single antiplatelet",
+      "Warfarin",
+      "Aspirin + clopidogrel for life",
+      "Ticagrelor + aspirin for 12 months"
+     ],
+     "answer": 1,
+     "explanation": "Short-term dual antiplatelet therapy reduces early recurrence after minor stroke or high-risk TIA.",
+     "id": "stroke-2"
+    },
+    {
+     "stem": "A patient with ischaemic stroke has atrial fibrillation. What is the best long-term secondary prevention?",
+     "options": [
+      "Aspirin",
+      "Clopidogrel",
+      "Oral anticoagulation",
+      "Dual antiplatelet therapy",
+      "No antithrombotic"
+     ],
+     "answer": 2,
+     "explanation": "Cardioembolic stroke from AF needs anticoagulation.",
+     "id": "stroke-3"
+    }
+   ]
+  },
+  {
+   "id": "af",
+   "title": "Management of Atrial Fibrillation",
+   "edition": "2012",
+   "year": 2012,
+   "specialty": "cardio",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Stroke prevention",
+     "points": [
+      "Assess stroke risk with CHA2DS2-VASc and bleeding risk with HAS-BLED.",
+      "Anticoagulate if CHA2DS2-VASc ≥2 in men (≥3 in women). Consider it at a score of 1.",
+      "Warfarin INR target 2.0–3.0. NOACs are alternatives in non-valvular AF.",
+      "A high HAS-BLED score is a reason to correct modifiable bleeding risks, not by itself a reason to withhold anticoagulation."
+     ]
+    },
+    {
+     "heading": "Rate vs rhythm",
+     "points": [
+      "Rate control with a beta-blocker, non-dihydropyridine CCB or digoxin. Lenient resting target below 110 bpm.",
+      "Rhythm control for symptomatic patients, younger patients or new-onset AF.",
+      "Look for causes: thyroid disease, hypertension, valvular disease, alcohol."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A 70-year-old woman with hypertension has non-valvular AF. What is her CHA2DS2-VASc score?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "Age 65–74 (1) + female sex (1) + hypertension (1) = 3, so she should be anticoagulated.",
+     "id": "af-1"
+    },
+    {
+     "stem": "What is the target INR for warfarin in non-valvular AF?",
+     "options": [
+      "1.5–2.0",
+      "2.0–3.0",
+      "2.5–3.5",
+      "3.0–4.0",
+      "Above 4.0"
+     ],
+     "answer": 1,
+     "explanation": "INR 2.0–3.0 balances stroke prevention and bleeding.",
+     "id": "af-2"
+    },
+    {
+     "stem": "A patient with new AF has a HAS-BLED score of 3 and a CHA2DS2-VASc score of 4. What is the best approach?",
+     "options": [
+      "Withhold anticoagulation",
+      "Give aspirin instead",
+      "Anticoagulate and address modifiable bleeding risk factors",
+      "Give clopidogrel",
+      "Wait until the HAS-BLED score falls"
+     ],
+     "answer": 2,
+     "explanation": "A high bleeding score calls for closer monitoring and fixing reversible factors, not withholding anticoagulation.",
+     "id": "af-3"
+    }
+   ]
+  },
+  {
+   "id": "t2dm",
+   "title": "Management of Type 2 Diabetes Mellitus",
+   "edition": "6th Edition",
+   "year": 2020,
+   "specialty": "endo",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Screening",
+     "points": [
+      "Screen adults aged 30 and above, and earlier in those with risk factors (overweight/obesity, first-degree relative with diabetes, history of GDM, hypertension, dyslipidaemia, CVD, PCOS).",
+      "If screening is normal, repeat yearly in high-risk individuals and every 3 years in others."
+     ]
+    },
+    {
+     "heading": "Diagnostic criteria (venous plasma)",
+     "points": [
+      "Fasting plasma glucose ≥7.0 mmol/L.",
+      "2-hour plasma glucose ≥11.1 mmol/L after a 75 g OGTT.",
+      "HbA1c ≥6.3% (45 mmol/mol). Note the Malaysian cut-off is 6.3%, not 6.5%.",
+      "Random plasma glucose ≥11.1 mmol/L with classic symptoms.",
+      "In an asymptomatic person, confirm with a repeat test on another day.",
+      "Prediabetes: IFG 6.1–6.9 mmol/L, IGT 2-hour 7.8–11.0 mmol/L, or HbA1c 5.7–6.2%."
+     ]
+    },
+    {
+     "heading": "Targets",
+     "points": [
+      "HbA1c is individualised: ≤6.5% for young, newly diagnosed patients without CVD or hypoglycaemia risk; 6.6–7.0% for most; 7.1–8.0% for those with comorbidities, hypoglycaemia risk or short life expectancy.",
+      "Fasting/pre-meal glucose 4.4–7.0 mmol/L, post-meal 4.4–8.5 mmol/L.",
+      "BP target around 130–135/80 mmHg, individualised (check the CPG target table). LDL-C ≤2.6 mmol/L, or ≤1.8 mmol/L with CVD."
+     ]
+    },
+    {
+     "heading": "Pharmacotherapy",
+     "points": [
+      "Metformin is first-line unless contraindicated. Reduce the dose if eGFR is 30–45 and stop below 30 mL/min/1.73m².",
+      "Starting point depends on HbA1c: lifestyle or monotherapy if near target; dual therapy if HbA1c is well above target (around 8–10%); consider insulin if HbA1c >10% or FPG >13 mmol/L, or if there are symptoms or catabolism.",
+      "Choose add-on agents by comorbidity: SGLT2 inhibitors or GLP-1 receptor agonists with proven benefit for ASCVD; SGLT2 inhibitors for heart failure and CKD.",
+      "Sulphonylureas: cheap and effective but cause hypoglycaemia and weight gain. Avoid glibenclamide in the elderly and in CKD.",
+      "Basal insulin is usually started at about 10 units or 0.1–0.2 units/kg at bedtime and titrated by fasting glucose."
+     ]
+    },
+    {
+     "heading": "Complication screening",
+     "points": [
+      "At diagnosis and then yearly: retinal examination, foot examination (monofilament, pulses), urine albumin-to-creatinine ratio, eGFR and lipids.",
+      "Albuminuria: ACR ≥2.5 mg/mmol in men or ≥3.5 mg/mmol in women."
+     ]
+    },
+    {
+     "heading": "Hypoglycaemia and Ramadan",
+     "points": [
+      "Hypoglycaemia is glucose <3.9 mmol/L. Treat with 15–20 g fast-acting glucose and recheck after 15 minutes (rule of 15).",
+      "Do a pre-Ramadan assessment: risk-stratify, educate, and adjust drug timing. Shift doses to iftar and reduce sulphonylurea or insulin doses as needed."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which HbA1c value is diagnostic of diabetes according to the Malaysian T2DM CPG (6th edition)?",
+     "options": [
+      "≥5.7%",
+      "≥6.0%",
+      "≥6.3%",
+      "≥6.5%",
+      "≥7.0%"
+     ],
+     "answer": 2,
+     "explanation": "Malaysia uses an HbA1c cut-off of 6.3% (45 mmol/mol), based on local data.",
+     "id": "t2dm-1"
+    },
+    {
+     "stem": "A 42-year-old asymptomatic woman has a fasting plasma glucose of 6.5 mmol/L. What is her status?",
+     "options": [
+      "Normal",
+      "Impaired fasting glucose",
+      "Impaired glucose tolerance",
+      "Diabetes",
+      "Gestational diabetes"
+     ],
+     "answer": 1,
+     "explanation": "IFG is defined as FPG 6.1–6.9 mmol/L. An OGTT is helpful to look for IGT or diabetes.",
+     "id": "t2dm-2"
+    },
+    {
+     "stem": "A newly diagnosed 50-year-old with T2DM has HbA1c 11.5% and FPG 15 mmol/L, with weight loss and polyuria. What is the most appropriate initial treatment?",
+     "options": [
+      "Diet alone for 3 months",
+      "Metformin monotherapy",
+      "Consider starting insulin",
+      "Acarbose",
+      "Repeat HbA1c in 6 months"
+     ],
+     "answer": 2,
+     "explanation": "HbA1c >10% or FPG >13 mmol/L with symptoms suggests significant insulin deficiency; consider insulin, which can be stepped down later.",
+     "id": "t2dm-3"
+    },
+    {
+     "stem": "At what eGFR should metformin be stopped?",
+     "options": [
+      "<60",
+      "<45",
+      "<30",
+      "<15",
+      "It never needs to be stopped"
+     ],
+     "answer": 2,
+     "explanation": "Reduce the dose at eGFR 30–45 and stop below 30 mL/min/1.73m² because of the risk of lactic acidosis.",
+     "id": "t2dm-4"
+    },
+    {
+     "stem": "A 60-year-old with T2DM and heart failure with reduced EF needs an additional glucose-lowering drug. Which class is preferred?",
+     "options": [
+      "Thiazolidinedione",
+      "SGLT2 inhibitor",
+      "Sulphonylurea",
+      "DPP-4 inhibitor (saxagliptin)",
+      "Alpha-glucosidase inhibitor"
+     ],
+     "answer": 1,
+     "explanation": "SGLT2 inhibitors reduce heart failure hospitalisation. Thiazolidinediones and saxagliptin worsen heart failure.",
+     "id": "t2dm-5"
+    },
+    {
+     "stem": "How often should a patient with T2DM have a retinal examination if the previous one was normal?",
+     "options": [
+      "Every month",
+      "Every 6 months",
+      "Yearly",
+      "Every 5 years",
+      "Only if vision is reduced"
+     ],
+     "answer": 2,
+     "explanation": "Retinal screening is done at diagnosis and then annually.",
+     "id": "t2dm-6"
+    },
+    {
+     "stem": "A patient with T2DM on gliclazide is found sweaty and confused, with a capillary glucose of 2.8 mmol/L. He can swallow. What is the first step?",
+     "options": [
+      "IM glucagon",
+      "Give 15–20 g of fast-acting carbohydrate and recheck in 15 minutes",
+      "IV 50% dextrose 50 mL",
+      "Give a complex carbohydrate meal only",
+      "Stop gliclazide and send home"
+     ],
+     "answer": 1,
+     "explanation": "Conscious patients who can swallow should get oral fast-acting glucose first, followed by a longer-acting carbohydrate once recovered.",
+     "id": "t2dm-7"
+    }
+   ]
+  },
+  {
+   "id": "dip",
+   "title": "Management of Diabetes in Pregnancy",
+   "edition": "2017",
+   "year": 2017,
+   "specialty": "womens",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Screening for GDM",
+     "points": [
+      "Use risk-factor-based screening. Women with risk factors (BMI >27, previous GDM, previous macrosomic baby ≥4 kg, first-degree relative with diabetes, glycosuria ≥2+ on two occasions, previous poor obstetric outcome, age ≥25, PCOS, hypertension) should have a 75 g OGTT.",
+      "Do the OGTT at booking if risk factors are present, and repeat at 24–28 weeks if normal."
+     ]
+    },
+    {
+     "heading": "Diagnostic criteria (75 g OGTT)",
+     "points": [
+      "Fasting plasma glucose ≥5.1 mmol/L, or",
+      "2-hour plasma glucose ≥7.8 mmol/L."
+     ]
+    },
+    {
+     "heading": "Glycaemic targets in pregnancy",
+     "points": [
+      "Pre-meal ≤5.3 mmol/L, 1-hour post-meal ≤7.8 mmol/L, 2-hour post-meal ≤6.7 mmol/L."
+     ]
+    },
+    {
+     "heading": "Management",
+     "points": [
+      "Medical nutrition therapy and exercise first. Self-monitoring of blood glucose.",
+      "Start insulin if targets are not met (usually within 1–2 weeks). Metformin is an alternative or add-on.",
+      "Pre-existing diabetes: plan conception with HbA1c as near normal as safely possible, folic acid 5 mg daily before conception and in the first trimester, and stop teratogenic drugs (ACEi/ARB, statins)."
+     ]
+    },
+    {
+     "heading": "Postpartum",
+     "points": [
+      "Stop treatment for GDM after delivery. Monitor the baby for hypoglycaemia and encourage early breastfeeding.",
+      "Do a 75 g OGTT at 6–12 weeks postpartum, and screen yearly afterwards because of the high future risk of T2DM."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which 75 g OGTT result diagnoses GDM under the Malaysian CPG (2017)?",
+     "options": [
+      "FPG 4.9 mmol/L, 2-hour 7.5 mmol/L",
+      "FPG 5.2 mmol/L, 2-hour 6.8 mmol/L",
+      "FPG 4.5 mmol/L, 2-hour 7.0 mmol/L",
+      "FPG 5.0 mmol/L, 2-hour 7.6 mmol/L",
+      "FPG 4.8 mmol/L, 2-hour 7.7 mmol/L"
+     ],
+     "answer": 1,
+     "explanation": "FPG ≥5.1 or 2-hour ≥7.8 mmol/L diagnoses GDM. Only option B meets a criterion (FPG 5.2).",
+     "id": "dip-1"
+    },
+    {
+     "stem": "A woman had GDM treated with diet. When should she have a postnatal OGTT?",
+     "options": [
+      "Before discharge from the ward",
+      "At 6–12 weeks postpartum",
+      "At 6 months postpartum",
+      "Only in the next pregnancy",
+      "Not needed if diet-controlled"
+     ],
+     "answer": 1,
+     "explanation": "All women with GDM need a postnatal OGTT at 6–12 weeks, then yearly screening.",
+     "id": "dip-2"
+    },
+    {
+     "stem": "A woman with T2DM on metformin and perindopril plans pregnancy. Which advice is correct?",
+     "options": [
+      "Continue perindopril and start folic acid 0.4 mg",
+      "Stop perindopril and start folic acid 5 mg daily",
+      "Stop metformin immediately",
+      "Start a statin",
+      "Conceive now and optimise later"
+     ],
+     "answer": 1,
+     "explanation": "ACE inhibitors are teratogenic. Women with diabetes need higher-dose folic acid (5 mg).",
+     "id": "dip-3"
+    },
+    {
+     "stem": "What is the 1-hour post-meal glucose target in pregnancy?",
+     "options": [
+      "≤6.7 mmol/L",
+      "≤7.8 mmol/L",
+      "≤8.5 mmol/L",
+      "≤10.0 mmol/L",
+      "≤11.1 mmol/L"
+     ],
+     "answer": 1,
+     "explanation": "Targets: pre-meal ≤5.3, 1-hour ≤7.8, 2-hour ≤6.7 mmol/L.",
+     "id": "dip-4"
+    }
+   ]
+  },
+  {
+   "id": "obesity",
+   "title": "Management of Obesity",
+   "edition": "2nd Edition",
+   "year": 2023,
+   "specialty": "endo",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Definitions (Asian cut-offs)",
+     "points": [
+      "BMI 18.5–22.9 normal; 23.0–27.4 overweight; ≥27.5 obese.",
+      "Central obesity: waist circumference ≥90 cm in men and ≥80 cm in women."
+     ]
+    },
+    {
+     "heading": "Assessment",
+     "points": [
+      "Measure BMI and waist circumference. Screen for comorbidities: diabetes, hypertension, dyslipidaemia, OSA, fatty liver, osteoarthritis, PCOS.",
+      "Look for secondary causes (hypothyroidism, Cushing's syndrome, drugs such as steroids and antipsychotics)."
+     ]
+    },
+    {
+     "heading": "Management",
+     "points": [
+      "Aim for 5–10% weight loss over about 6 months; this improves cardiometabolic risk.",
+      "Use a calorie deficit of about 500–1000 kcal/day, at least 150 minutes/week of physical activity, and behavioural therapy.",
+      "Consider pharmacotherapy as an adjunct for BMI ≥27.5, or a lower BMI with weight-related comorbidities. Options include orlistat and GLP-1 receptor agonists (liraglutide, semaglutide). Phentermine is for short-term use only.",
+      "Consider bariatric surgery for BMI ≥37.5, or ≥32.5 with comorbidities, when other measures fail."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Using Asian cut-offs, a BMI of 28 kg/m² is classified as:",
+     "options": [
+      "Normal",
+      "Overweight",
+      "Obese",
+      "Morbidly obese",
+      "Pre-obese"
+     ],
+     "answer": 2,
+     "explanation": "Malaysian (Asian) cut-off for obesity is BMI ≥27.5.",
+     "id": "obesity-1"
+    },
+    {
+     "stem": "What waist circumference indicates central obesity in a Malaysian woman?",
+     "options": [
+      "≥70 cm",
+      "≥80 cm",
+      "≥88 cm",
+      "≥94 cm",
+      "≥102 cm"
+     ],
+     "answer": 1,
+     "explanation": "Central obesity: ≥90 cm in men and ≥80 cm in women.",
+     "id": "obesity-2"
+    },
+    {
+     "stem": "What is a realistic initial weight loss target for an obese adult?",
+     "options": [
+      "1–2% over a year",
+      "5–10% over 6 months",
+      "20% over 3 months",
+      "Reach normal BMI in 3 months",
+      "30% over a year"
+     ],
+     "answer": 1,
+     "explanation": "Modest weight loss of 5–10% gives meaningful improvements in BP, glucose and lipids.",
+     "id": "obesity-3"
+    }
+   ]
+  },
+  {
+   "id": "thyroid",
+   "title": "Management of Thyroid Disorders",
+   "edition": "2019",
+   "year": 2019,
+   "specialty": "endo",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Testing",
+     "points": [
+      "TSH is the first-line test. Add free T4 (and free T3 when TSH is suppressed)."
+     ]
+    },
+    {
+     "heading": "Hypothyroidism",
+     "points": [
+      "Treat overt hypothyroidism with levothyroxine. Start at a low dose in the elderly and those with heart disease.",
+      "Check TSH 6–8 weeks after starting or changing the dose.",
+      "Subclinical hypothyroidism: consider treatment when TSH >10 mIU/L, in pregnancy, or in those planning pregnancy.",
+      "In pregnancy, levothyroxine requirements rise. Increase the dose early and monitor TSH."
+     ]
+    },
+    {
+     "heading": "Hyperthyroidism",
+     "points": [
+      "Graves' disease is the commonest cause. Treat with antithyroid drugs (carbimazole), radioactive iodine or surgery.",
+      "Use beta-blockers for symptom control.",
+      "Propylthiouracil is preferred in the first trimester of pregnancy. Carbimazole is preferred otherwise.",
+      "Warn patients about agranulocytosis: stop the drug and get an urgent FBC if sore throat, fever or mouth ulcers develop."
+     ]
+    },
+    {
+     "heading": "Thyroid nodules",
+     "points": [
+      "Assess with TSH and ultrasound. FNAC for suspicious nodules.",
+      "Red flags: rapid growth, hoarseness, hard fixed nodule, cervical lymphadenopathy, history of neck irradiation."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A patient on carbimazole develops a sore throat and fever. What is the immediate step?",
+     "options": [
+      "Continue carbimazole and give antibiotics",
+      "Stop carbimazole and check FBC urgently",
+      "Double the carbimazole dose",
+      "Check TSH only",
+      "Switch to levothyroxine"
+     ],
+     "answer": 1,
+     "explanation": "This may be agranulocytosis, a rare but serious side effect.",
+     "id": "thyroid-1"
+    },
+    {
+     "stem": "Which antithyroid drug is preferred in the first trimester of pregnancy?",
+     "options": [
+      "Carbimazole",
+      "Methimazole",
+      "Propylthiouracil",
+      "Radioactive iodine",
+      "Lugol's iodine"
+     ],
+     "answer": 2,
+     "explanation": "Carbimazole/methimazole carry a risk of embryopathy in the first trimester.",
+     "id": "thyroid-2"
+    },
+    {
+     "stem": "A 50-year-old woman has TSH 6.2 mIU/L with normal free T4 and no symptoms. She is not planning pregnancy. What is the best management?",
+     "options": [
+      "Start levothyroxine 100 mcg",
+      "Repeat TFT in a few months",
+      "Start carbimazole",
+      "Thyroid ultrasound and FNAC",
+      "Radioactive iodine"
+     ],
+     "answer": 1,
+     "explanation": "Mild subclinical hypothyroidism (TSH <10) in a non-pregnant patient is usually monitored.",
+     "id": "thyroid-3"
+    },
+    {
+     "stem": "How soon after a levothyroxine dose change should TSH be rechecked?",
+     "options": [
+      "1 week",
+      "2 weeks",
+      "6–8 weeks",
+      "6 months",
+      "12 months"
+     ],
+     "answer": 2,
+     "explanation": "TSH takes about 6–8 weeks to reach a new steady state.",
+     "id": "thyroid-4"
+    }
+   ]
+  },
+  {
+   "id": "asthma",
+   "title": "Management of Asthma in Adults",
+   "edition": "2nd Edition",
+   "year": 2024,
+   "specialty": "resp",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Typical symptoms (wheeze, breathlessness, chest tightness, cough) that vary over time and in intensity, plus evidence of variable airflow limitation.",
+      "Spirometry: reduced FEV1/FVC with a positive bronchodilator response (FEV1 increase >12% and >200 mL).",
+      "Peak flow variability, or a response to a trial of ICS, supports the diagnosis when spirometry is unavailable."
+     ]
+    },
+    {
+     "heading": "Assessing control (past 4 weeks)",
+     "points": [
+      "Daytime symptoms more than twice a week, any night waking due to asthma, reliever needed more than twice a week, any activity limitation.",
+      "None of these = well controlled; 1–2 = partly controlled; 3–4 = uncontrolled.",
+      "Also assess future risk: exacerbations, inhaler technique, adherence and comorbidities."
+     ]
+    },
+    {
+     "heading": "Treatment principles",
+     "points": [
+      "SABA-only treatment is no longer recommended in adults because it increases the risk of severe exacerbations and death.",
+      "Every adult with asthma should receive an ICS-containing controller.",
+      "Preferred approach: as-needed low-dose ICS-formoterol for mild asthma, and ICS-formoterol maintenance and reliever therapy (MART) for higher steps.",
+      "Step up if not controlled after checking technique, adherence and triggers. Step down after about 3 months of good control.",
+      "Every patient should have a written asthma action plan."
+     ]
+    },
+    {
+     "heading": "Acute exacerbation",
+     "points": [
+      "Severity signs: talks in words, agitation, RR >30, HR >120, SpO2 <90%, PEF ≤50% predicted. Life-threatening: drowsiness, silent chest, cyanosis.",
+      "Give oxygen to target SpO2 93–95%, repeated SABA (with ipratropium in severe attacks) and early systemic corticosteroids (for example prednisolone 40–50 mg for 5–7 days).",
+      "Review within a week after an exacerbation and optimise controller therapy."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A 30-year-old woman uses salbutamol 3–4 times per week and wakes at night once a week with cough. She is on no controller. Which treatment is preferred?",
+     "options": [
+      "Continue salbutamol as needed only",
+      "Low-dose ICS-formoterol (as needed or as maintenance and reliever)",
+      "Oral montelukast alone",
+      "LABA alone",
+      "Oral theophylline"
+     ],
+     "answer": 1,
+     "explanation": "SABA-only treatment is not recommended. An ICS-containing regimen, preferably ICS-formoterol, reduces severe exacerbations.",
+     "id": "asthma-1"
+    },
+    {
+     "stem": "Which spirometry finding supports a diagnosis of asthma?",
+     "options": [
+      "FEV1/FVC 0.85 with no change after bronchodilator",
+      "Post-bronchodilator FEV1 increase of 15% and 250 mL",
+      "Reduced FVC with normal FEV1/FVC",
+      "Reduced DLCO",
+      "FEV1 increase of 5% after bronchodilator"
+     ],
+     "answer": 1,
+     "explanation": "A bronchodilator response of >12% and >200 mL in FEV1 shows reversible airflow limitation.",
+     "id": "asthma-2"
+    },
+    {
+     "stem": "Which finding indicates a life-threatening asthma attack?",
+     "options": [
+      "RR 26/min",
+      "Able to speak in sentences",
+      "Silent chest",
+      "PEF 70% predicted",
+      "HR 105/min"
+     ],
+     "answer": 2,
+     "explanation": "Silent chest, cyanosis, exhaustion, confusion or poor respiratory effort indicate life-threatening asthma.",
+     "id": "asthma-3"
+    },
+    {
+     "stem": "A patient's asthma has been well controlled on medium-dose ICS-LABA for 3 months. What is the next step?",
+     "options": [
+      "Stop all treatment",
+      "Consider stepping down treatment",
+      "Add montelukast",
+      "Increase to high-dose ICS",
+      "Add oral steroids"
+     ],
+     "answer": 1,
+     "explanation": "After about 3 months of good control, step down to the lowest effective dose. Do not stop ICS completely.",
+     "id": "asthma-4"
+    }
+   ]
+  },
+  {
+   "id": "copd",
+   "title": "Management of Chronic Obstructive Pulmonary Disease",
+   "edition": "2nd Edition",
+   "year": 2009,
+   "specialty": "resp",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Suspect COPD in anyone over 40 with risk exposure (mainly smoking; also biomass fuel or occupational dust) and chronic cough, sputum or breathlessness.",
+      "Confirm with spirometry: post-bronchodilator FEV1/FVC <0.70.",
+      "Grade severity by FEV1 % predicted, and assess symptoms (mMRC, CAT) and exacerbation history."
+     ]
+    },
+    {
+     "heading": "Management",
+     "points": [
+      "Smoking cessation is the most effective intervention to slow disease progression.",
+      "Influenza and pneumococcal vaccination. Pulmonary rehabilitation for breathless patients.",
+      "Short-acting bronchodilators as needed. Long-acting bronchodilators (LAMA and/or LABA) for persistent symptoms.",
+      "ICS is added for frequent exacerbations (especially with high eosinophils). It is not used as monotherapy.",
+      "Long-term oxygen therapy for chronic hypoxaemia (PaO2 ≤7.3 kPa, or ≤8.0 kPa with cor pulmonale or polycythaemia) improves survival."
+     ]
+    },
+    {
+     "heading": "Exacerbations",
+     "points": [
+      "Increase bronchodilators. Give oral prednisolone (about 30–40 mg for 5 days) and antibiotics if sputum becomes purulent.",
+      "Use controlled oxygen with a target SpO2 of 88–92% to avoid hypercapnia."
+     ]
+    },
+    {
+     "heading": "Note",
+     "points": [
+      "This edition is old. Check MaHTAS for a newer COPD CPG and cross-check with current GOLD recommendations."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which spirometry result confirms COPD?",
+     "options": [
+      "Pre-bronchodilator FEV1/FVC 0.75",
+      "Post-bronchodilator FEV1/FVC <0.70",
+      "FEV1 >80% predicted",
+      "Reduced FVC with FEV1/FVC 0.85",
+      "PEF variability >20%"
+     ],
+     "answer": 1,
+     "explanation": "Persistent airflow limitation is shown by a post-bronchodilator FEV1/FVC below 0.70.",
+     "id": "copd-1"
+    },
+    {
+     "stem": "Which intervention most effectively slows the decline in lung function in COPD?",
+     "options": [
+      "Inhaled corticosteroids",
+      "Long-acting bronchodilators",
+      "Smoking cessation",
+      "Long-term antibiotics",
+      "Mucolytics"
+     ],
+     "answer": 2,
+     "explanation": "Stopping smoking is the only intervention proven to slow FEV1 decline (along with LTOT improving survival in hypoxaemia).",
+     "id": "copd-2"
+    },
+    {
+     "stem": "What is the target oxygen saturation in an acute exacerbation of COPD?",
+     "options": [
+      "94–98%",
+      "88–92%",
+      "80–85%",
+      "100%",
+      "Above 95%"
+     ],
+     "answer": 1,
+     "explanation": "Controlled oxygen avoids worsening hypercapnic respiratory failure.",
+     "id": "copd-3"
+    }
+   ]
+  },
+  {
+   "id": "tb",
+   "title": "Management of Tuberculosis",
+   "edition": "4th Edition",
+   "year": 2021,
+   "specialty": "infect",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Suspect TB with cough ≥2 weeks, haemoptysis, fever, night sweats or weight loss.",
+      "Send 2 sputum specimens for AFB smear, plus rapid molecular testing (Xpert MTB/RIF), culture and drug-susceptibility testing.",
+      "Chest X-ray. Screen all TB patients for HIV and diabetes.",
+      "TB is a notifiable disease: notify within 1 week of diagnosis."
+     ]
+    },
+    {
+     "heading": "Treatment of drug-susceptible TB",
+     "points": [
+      "Intensive phase: 2 months of isoniazid, rifampicin, pyrazinamide and ethambutol (2EHRZ), followed by a continuation phase of 4 months of isoniazid and rifampicin (4HR).",
+      "Use fixed-dose combinations and directly observed therapy (DOT).",
+      "Give pyridoxine with isoniazid to prevent peripheral neuropathy.",
+      "Repeat sputum smear at the end of the intensive phase (2 months).",
+      "Longer treatment for TB meningitis and bone/joint TB."
+     ]
+    },
+    {
+     "heading": "Adverse effects",
+     "points": [
+      "Hepatotoxicity (H, R, Z): check baseline LFT. Stop drugs if ALT >3× ULN with symptoms or >5× ULN without symptoms, then reintroduce sequentially.",
+      "Ethambutol: optic neuritis (check visual acuity and colour vision).",
+      "Rifampicin: orange body fluids and many drug interactions (reduces efficacy of hormonal contraception, warfarin, some ARVs).",
+      "Pyrazinamide: arthralgia and hyperuricaemia."
+     ]
+    },
+    {
+     "heading": "Contacts and latent TB",
+     "points": [
+      "Screen close contacts by symptoms, chest X-ray and TST/IGRA.",
+      "Treat latent TB infection in high-risk groups (household child contacts, people with HIV, those starting biologics or on dialysis). Regimens include 6 months of isoniazid, 3 months of weekly isoniazid-rifapentine (3HP), 4 months of rifampicin or 3 months of isoniazid-rifampicin."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "What is the standard regimen for a new patient with drug-susceptible pulmonary TB?",
+     "options": [
+      "2HRZE/4HR",
+      "6HRZE",
+      "2HR/4HRZE",
+      "9HR",
+      "2SHRZ/6HE"
+     ],
+     "answer": 0,
+     "explanation": "2 months of HRZE followed by 4 months of HR.",
+     "id": "tb-1"
+    },
+    {
+     "stem": "A TB patient on treatment complains of blurred vision and difficulty distinguishing red from green. Which drug is responsible?",
+     "options": [
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide",
+      "Ethambutol",
+      "Streptomycin"
+     ],
+     "answer": 3,
+     "explanation": "Ethambutol causes optic neuritis. Stop it and refer to an ophthalmologist.",
+     "id": "tb-2"
+    },
+    {
+     "stem": "A woman on the combined oral contraceptive pill starts TB treatment. What advice is most important?",
+     "options": [
+      "No interaction exists",
+      "Rifampicin reduces the effectiveness of the pill; use another contraceptive method",
+      "Isoniazid increases oestrogen levels",
+      "Stop TB treatment during menstruation",
+      "Double the TB drug doses"
+     ],
+     "answer": 1,
+     "explanation": "Rifampicin is a potent liver enzyme inducer.",
+     "id": "tb-3"
+    },
+    {
+     "stem": "Why is pyridoxine given with isoniazid?",
+     "options": [
+      "To prevent hepatitis",
+      "To prevent peripheral neuropathy",
+      "To prevent optic neuritis",
+      "To prevent gout",
+      "To improve absorption"
+     ],
+     "answer": 1,
+     "explanation": "Isoniazid causes pyridoxine deficiency and neuropathy, especially in diabetes, alcohol use, HIV, pregnancy and malnutrition.",
+     "id": "tb-4"
+    },
+    {
+     "stem": "When should sputum smear be repeated in a patient with smear-positive pulmonary TB?",
+     "options": [
+      "After 1 week",
+      "At the end of the 2-month intensive phase",
+      "Only at the end of treatment",
+      "Never",
+      "At 12 months"
+     ],
+     "answer": 1,
+     "explanation": "Persistent smear positivity at 2 months needs evaluation for adherence or drug resistance (send culture and DST).",
+     "id": "tb-5"
+    }
+   ]
+  },
+  {
+   "id": "dengue",
+   "title": "Management of Dengue Infection in Adults",
+   "edition": "3rd Edition",
+   "year": 2015,
+   "specialty": "infect",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Phases",
+     "points": [
+      "Febrile phase (day 1–3): high fever, myalgia, headache, retro-orbital pain, rash.",
+      "Critical phase (around day 3–7, often at defervescence): plasma leakage leading to rising haematocrit, falling platelets and risk of shock.",
+      "Recovery phase: reabsorption of fluid. Watch for fluid overload."
+     ]
+    },
+    {
+     "heading": "Warning signs (need admission)",
+     "points": [
+      "Abdominal pain or tenderness, persistent vomiting, clinical fluid accumulation (pleural effusion, ascites), mucosal bleeding, lethargy or restlessness, liver enlargement >2 cm, and a rising haematocrit with a rapid fall in platelets."
+     ]
+    },
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "NS1 antigen is useful in the first 5 days of illness. Dengue IgM becomes positive from about day 5.",
+      "Monitor FBC with haematocrit serially.",
+      "Notify all suspected cases to the nearest health office within 24 hours."
+     ]
+    },
+    {
+     "heading": "Outpatient care",
+     "points": [
+      "Give paracetamol for fever, encourage oral fluids, and avoid NSAIDs, aspirin and IM injections.",
+      "Review daily with FBC/HCT from day 3. Use the dengue home monitoring card.",
+      "Tell patients to return immediately with warning signs."
+     ]
+    },
+    {
+     "heading": "Shock",
+     "points": [
+      "Compensated shock: tachycardia, cold peripheries, prolonged capillary refill, narrow pulse pressure (≤20 mmHg) with normal systolic BP.",
+      "Treat with crystalloid boluses guided by HCT and clinical response. Consider occult bleeding if HCT falls but the patient is unstable."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which drug should be avoided in a patient with suspected dengue?",
+     "options": [
+      "Paracetamol",
+      "Oral rehydration salts",
+      "Ibuprofen",
+      "Domperidone",
+      "Oral fluids"
+     ],
+     "answer": 2,
+     "explanation": "NSAIDs and aspirin increase bleeding risk and can cause gastritis.",
+     "id": "dengue-1"
+    },
+    {
+     "stem": "A patient with dengue on day 2 of fever has an NS1 antigen test. Which statement is correct?",
+     "options": [
+      "NS1 is only positive after day 7",
+      "NS1 is useful in the first 5 days of illness",
+      "IgM is better on day 2",
+      "NS1 confirms severe dengue",
+      "A negative NS1 excludes dengue"
+     ],
+     "answer": 1,
+     "explanation": "NS1 is detectable early. IgM is detectable from around day 5. A negative NS1 does not exclude dengue.",
+     "id": "dengue-2"
+    },
+    {
+     "stem": "Which of the following is a warning sign in dengue?",
+     "options": [
+      "Fever of 39°C on day 1",
+      "Maculopapular rash",
+      "Persistent vomiting",
+      "Myalgia",
+      "Retro-orbital pain"
+     ],
+     "answer": 2,
+     "explanation": "Persistent vomiting is a warning sign that requires admission.",
+     "id": "dengue-3"
+    },
+    {
+     "stem": "A dengue patient on day 5 has BP 100/90 mmHg, pulse 120/min and cold peripheries. What is the diagnosis?",
+     "options": [
+      "Normal recovery",
+      "Compensated shock",
+      "Hypotensive shock",
+      "Fluid overload",
+      "Expected febrile phase"
+     ],
+     "answer": 1,
+     "explanation": "A narrow pulse pressure (≤20 mmHg) with tachycardia and normal systolic BP indicates compensated shock.",
+     "id": "dengue-4"
+    },
+    {
+     "stem": "Within what time must a suspected dengue case be notified?",
+     "options": [
+      "1 hour",
+      "24 hours",
+      "3 days",
+      "1 week",
+      "1 month"
+     ],
+     "answer": 1,
+     "explanation": "Dengue is notifiable within 24 hours under the Prevention and Control of Infectious Diseases Act 1988.",
+     "id": "dengue-5"
+    }
+   ]
+  },
+  {
+   "id": "tobacco",
+   "title": "Treatment of Tobacco Use Disorder",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "lifestyle",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Approach",
+     "points": [
+      "Ask every patient about tobacco use at every visit and document it.",
+      "Use the 5As (Ask, Advise, Assess, Assist, Arrange) for those ready to quit and the 5Rs (Relevance, Risks, Rewards, Roadblocks, Repetition) for those not yet ready.",
+      "Assess nicotine dependence with the Fagerström Test."
+     ]
+    },
+    {
+     "heading": "Treatment",
+     "points": [
+      "Combining behavioural support with pharmacotherapy gives the best quit rates.",
+      "First-line drugs: nicotine replacement therapy (patch, gum, lozenge, inhaler), varenicline and bupropion.",
+      "Combination NRT (long-acting patch plus a short-acting form) is more effective than a single form.",
+      "Varenicline is the most effective single agent.",
+      "Bupropion is contraindicated in patients with seizures or eating disorders.",
+      "Refer to quit services (such as mQuit clinics) and arrange follow-up."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A smoker says he is not ready to quit. Which approach is recommended?",
+     "options": [
+      "5As",
+      "5Rs motivational intervention",
+      "Prescribe varenicline anyway",
+      "Refer to psychiatry",
+      "No intervention"
+     ],
+     "answer": 1,
+     "explanation": "The 5Rs build motivation in smokers who are not yet ready to quit.",
+     "id": "tobacco-1"
+    },
+    {
+     "stem": "Which pharmacotherapy is contraindicated in a smoker with epilepsy?",
+     "options": [
+      "Nicotine patch",
+      "Nicotine gum",
+      "Varenicline",
+      "Bupropion",
+      "Nicotine lozenge"
+     ],
+     "answer": 3,
+     "explanation": "Bupropion lowers the seizure threshold.",
+     "id": "tobacco-2"
+    },
+    {
+     "stem": "Which instrument assesses nicotine dependence?",
+     "options": [
+      "AUDIT",
+      "Fagerström Test",
+      "PHQ-9",
+      "CAGE",
+      "MMSE"
+     ],
+     "answer": 1,
+     "explanation": "The Fagerström Test for Nicotine Dependence guides the intensity of therapy.",
+     "id": "tobacco-3"
+    }
+   ]
+  },
+  {
+   "id": "mdd",
+   "title": "Management of Major Depressive Disorder",
+   "edition": "2nd Edition",
+   "year": 2019,
+   "specialty": "psych",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Screening and diagnosis",
+     "points": [
+      "Screen high-risk groups (chronic illness, postnatal women, the elderly, unexplained physical symptoms) using the two-question screen or PHQ-9.",
+      "Diagnose using DSM-5 criteria: at least 5 symptoms for at least 2 weeks, including depressed mood or loss of interest.",
+      "Always assess suicide risk."
+     ]
+    },
+    {
+     "heading": "Treatment by severity",
+     "points": [
+      "Mild: psychoeducation, active monitoring and psychological interventions such as CBT or problem-solving therapy.",
+      "Moderate to severe: an antidepressant (SSRIs are first-line) combined with psychological therapy.",
+      "Severe with psychotic features or high suicide risk: refer urgently to psychiatry."
+     ]
+    },
+    {
+     "heading": "Antidepressant use",
+     "points": [
+      "Review within 1–2 weeks of starting (earlier in young people because of a possible increase in suicidal thoughts).",
+      "Allow 4–6 weeks at an adequate dose before judging response.",
+      "Continue for at least 6 months after remission for a first episode, and longer (often 2 years or more) for recurrent episodes.",
+      "Taper gradually when stopping to avoid discontinuation symptoms."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which drug class is first-line for moderate major depressive disorder in primary care?",
+     "options": [
+      "Tricyclic antidepressants",
+      "SSRIs",
+      "MAO inhibitors",
+      "Benzodiazepines",
+      "Antipsychotics"
+     ],
+     "answer": 1,
+     "explanation": "SSRIs are effective and better tolerated, and are safer in overdose than TCAs.",
+     "id": "mdd-1"
+    },
+    {
+     "stem": "After a first depressive episode responds to an SSRI, how long should treatment continue after remission?",
+     "options": [
+      "2 weeks",
+      "6 weeks",
+      "At least 6 months",
+      "Lifelong",
+      "Stop as soon as mood improves"
+     ],
+     "answer": 2,
+     "explanation": "Continuing for at least 6 months reduces the risk of relapse.",
+     "id": "mdd-2"
+    },
+    {
+     "stem": "A 35-year-old with mild depression asks about treatment. What is the most appropriate first approach?",
+     "options": [
+      "Start fluoxetine 40 mg",
+      "Psychoeducation and a psychological intervention such as CBT",
+      "Refer for ECT",
+      "Start diazepam",
+      "Admit to hospital"
+     ],
+     "answer": 1,
+     "explanation": "Psychological interventions are first-line for mild depression.",
+     "id": "mdd-3"
+    },
+    {
+     "stem": "When should a patient be reviewed after starting an antidepressant?",
+     "options": [
+      "After 3 months",
+      "Within 1–2 weeks",
+      "After 6 months",
+      "Only if side effects occur",
+      "After 1 year"
+     ],
+     "answer": 1,
+     "explanation": "Early review checks for side effects, adherence and suicidal thoughts.",
+     "id": "mdd-4"
+    }
+   ]
+  },
+  {
+   "id": "dementia",
+   "title": "Management of Dementia",
+   "edition": "3rd Edition",
+   "year": 2021,
+   "specialty": "psych",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Assess with history from the patient and an informant, plus a cognitive screening tool (for example MMSE or MoCA).",
+      "Exclude delirium and depression.",
+      "Look for reversible causes: FBC, renal profile, LFT, calcium, glucose, TFT, vitamin B12, folate and syphilis serology. Neuroimaging (CT/MRI) is recommended."
+     ]
+    },
+    {
+     "heading": "Treatment",
+     "points": [
+      "Acetylcholinesterase inhibitors (donepezil, rivastigmine, galantamine) for mild to moderate Alzheimer's disease.",
+      "Memantine for moderate to severe Alzheimer's disease.",
+      "Non-pharmacological approaches first for behavioural and psychological symptoms (BPSD).",
+      "Use antipsychotics only for severe BPSD with risk of harm, at the lowest dose and for the shortest time, because they increase stroke risk and mortality."
+     ]
+    },
+    {
+     "heading": "Care",
+     "points": [
+      "Support carers, plan advance care early while the patient still has capacity, and address driving and financial issues."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which blood test is part of the screen for reversible causes of dementia?",
+     "options": [
+      "Serum amylase",
+      "Vitamin B12",
+      "Troponin",
+      "CA-125",
+      "D-dimer"
+     ],
+     "answer": 1,
+     "explanation": "B12, folate, TFT, calcium, glucose, renal and liver function, FBC and syphilis serology are recommended.",
+     "id": "dementia-1"
+    },
+    {
+     "stem": "Which drug is indicated for mild to moderate Alzheimer's dementia?",
+     "options": [
+      "Memantine",
+      "Donepezil",
+      "Haloperidol",
+      "Diazepam",
+      "Levodopa"
+     ],
+     "answer": 1,
+     "explanation": "Acetylcholinesterase inhibitors are used for mild to moderate disease; memantine for moderate to severe.",
+     "id": "dementia-2"
+    },
+    {
+     "stem": "A patient with dementia is agitated in the evenings. What is the first approach?",
+     "options": [
+      "Start haloperidol",
+      "Non-pharmacological interventions after looking for causes such as pain, infection or constipation",
+      "Start diazepam",
+      "Physical restraint",
+      "Admit to a psychiatric ward"
+     ],
+     "answer": 1,
+     "explanation": "Address triggers and use non-drug measures before considering medications.",
+     "id": "dementia-3"
+    }
+   ]
+  },
+  {
+   "id": "gout",
+   "title": "Management of Gout",
+   "edition": "2nd Edition",
+   "year": 2021,
+   "specialty": "rheum",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Acute flare",
+     "points": [
+      "Treat early with low-dose colchicine, an NSAID or a corticosteroid (oral, or intra-articular for a single joint). Choose based on comorbidities.",
+      "Do not stop urate-lowering therapy (ULT) during a flare.",
+      "Serum urate may be normal during an acute attack. Joint aspiration showing negatively birefringent crystals is diagnostic."
+     ]
+    },
+    {
+     "heading": "Indications for urate-lowering therapy",
+     "points": [
+      "Two or more flares a year, tophi, urate arthropathy or erosions, urolithiasis, or CKD stage 3 or worse."
+     ]
+    },
+    {
+     "heading": "Urate-lowering therapy",
+     "points": [
+      "Allopurinol is first-line. Start low (50–100 mg daily, lower in CKD) and titrate every 2–4 weeks to target.",
+      "Target serum urate <360 µmol/L (6 mg/dL), or <300 µmol/L (5 mg/dL) with tophi.",
+      "Consider HLA-B*58:01 screening before allopurinol in high-risk patients to reduce the risk of severe cutaneous reactions (SJS/TEN).",
+      "Febuxostat is an alternative.",
+      "Give flare prophylaxis (low-dose colchicine) for 3–6 months when starting ULT."
+     ]
+    },
+    {
+     "heading": "Lifestyle",
+     "points": [
+      "Lose weight, reduce alcohol (especially beer), sugary drinks and high-purine foods (organ meats, shellfish).",
+      "Review drugs that raise urate, such as thiazide and loop diuretics."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A man on allopurinol 300 mg develops an acute gout flare. What should be done with the allopurinol?",
+     "options": [
+      "Stop it until the flare settles",
+      "Continue it and treat the flare",
+      "Double the dose",
+      "Switch to febuxostat",
+      "Halve the dose"
+     ],
+     "answer": 1,
+     "explanation": "Stopping ULT causes urate fluctuations and prolongs flares.",
+     "id": "gout-1"
+    },
+    {
+     "stem": "What is the target serum urate in a patient with tophaceous gout?",
+     "options": [
+      "<420 µmol/L",
+      "<360 µmol/L",
+      "<300 µmol/L",
+      "<200 µmol/L",
+      "Any level"
+     ],
+     "answer": 2,
+     "explanation": "<360 µmol/L generally and <300 µmol/L with tophi.",
+     "id": "gout-2"
+    },
+    {
+     "stem": "Which test reduces the risk of allopurinol-induced severe cutaneous reactions in high-risk patients?",
+     "options": [
+      "HLA-B27",
+      "HLA-B*58:01",
+      "HLA-B*57:01",
+      "TPMT",
+      "G6PD"
+     ],
+     "answer": 1,
+     "explanation": "HLA-B*58:01 is associated with allopurinol SJS/TEN.",
+     "id": "gout-3"
+    },
+    {
+     "stem": "Which is an indication to start urate-lowering therapy?",
+     "options": [
+      "First flare in a young man with no other features",
+      "Two or more flares per year",
+      "Asymptomatic hyperuricaemia of 450 µmol/L",
+      "Pseudogout",
+      "Serum urate 350 µmol/L"
+     ],
+     "answer": 1,
+     "explanation": "Recurrent flares, tophi, erosions, stones or CKD are indications.",
+     "id": "gout-4"
+    }
+   ]
+  },
+  {
+   "id": "osteoporosis",
+   "title": "Management of Osteoporosis",
+   "edition": "3rd Edition",
+   "year": 2022,
+   "specialty": "rheum",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Osteoporosis: BMD T-score ≤ -2.5 at the spine or hip on DXA, or a fragility fracture (hip or vertebra) regardless of BMD.",
+      "Osteopenia: T-score between -1.0 and -2.5.",
+      "Use FRAX to estimate 10-year fracture risk.",
+      "Look for secondary causes: steroids, hyperthyroidism, hyperparathyroidism, hypogonadism, vitamin D deficiency, malabsorption."
+     ]
+    },
+    {
+     "heading": "Treatment",
+     "points": [
+      "Calcium about 1000–1200 mg/day (diet first) and vitamin D 800–1000 IU/day. Weight-bearing exercise and falls prevention.",
+      "Oral bisphosphonates (alendronate, risedronate) are first-line. Take on an empty stomach with a full glass of water and stay upright for 30 minutes.",
+      "Alternatives: IV zoledronic acid, denosumab, raloxifene, and teriparatide for very high risk.",
+      "Consider a drug holiday after 5 years of oral (or 3 years of IV) bisphosphonate in patients no longer at high risk.",
+      "Denosumab must not be stopped without follow-on therapy because of rebound vertebral fractures."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A 68-year-old woman has a DXA T-score of -2.7 at the hip. What is the diagnosis?",
+     "options": [
+      "Normal",
+      "Osteopenia",
+      "Osteoporosis",
+      "Severe osteoporosis",
+      "Osteomalacia"
+     ],
+     "answer": 2,
+     "explanation": "T-score ≤ -2.5 is osteoporosis. Severe osteoporosis means that plus a fragility fracture.",
+     "id": "osteoporosis-1"
+    },
+    {
+     "stem": "How should alendronate be taken?",
+     "options": [
+      "With food at night",
+      "On an empty stomach with water, staying upright for 30 minutes",
+      "With milk to protect the stomach",
+      "Lying down after a meal",
+      "Together with calcium tablets"
+     ],
+     "answer": 1,
+     "explanation": "This maximises absorption and reduces oesophagitis.",
+     "id": "osteoporosis-2"
+    },
+    {
+     "stem": "Which therapy should not be stopped abruptly without follow-on treatment?",
+     "options": [
+      "Alendronate",
+      "Risedronate",
+      "Denosumab",
+      "Calcium",
+      "Vitamin D"
+     ],
+     "answer": 2,
+     "explanation": "Stopping denosumab causes rapid bone loss and multiple vertebral fractures.",
+     "id": "osteoporosis-3"
+    }
+   ]
+  },
+  {
+   "id": "oa",
+   "title": "Management of Osteoarthritis",
+   "edition": "2nd Edition",
+   "year": 2013,
+   "specialty": "rheum",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Diagnosis",
+     "points": [
+      "Clinical diagnosis in adults over 45 with activity-related joint pain and morning stiffness lasting less than 30 minutes.",
+      "X-rays are not needed routinely for typical presentations."
+     ]
+    },
+    {
+     "heading": "Management",
+     "points": [
+      "Core: education, exercise (strengthening and aerobic) and weight loss if overweight.",
+      "Paracetamol or topical NSAIDs first. Oral NSAIDs (with a PPI) at the lowest dose for the shortest time.",
+      "Intra-articular corticosteroids for flares.",
+      "Refer for joint replacement when symptoms severely affect quality of life despite conservative treatment."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which is a core treatment for every patient with knee osteoarthritis?",
+     "options": [
+      "Intra-articular steroids",
+      "Exercise and weight loss if overweight",
+      "Oral opioids",
+      "Arthroscopic washout",
+      "Glucosamine"
+     ],
+     "answer": 1,
+     "explanation": "Education, exercise and weight loss are core treatments.",
+     "id": "oa-1"
+    },
+    {
+     "stem": "Morning stiffness in osteoarthritis typically lasts:",
+     "options": [
+      "Less than 30 minutes",
+      "More than 1 hour",
+      "All day",
+      "Only at night",
+      "Several days"
+     ],
+     "answer": 0,
+     "explanation": "Prolonged morning stiffness (over 1 hour) suggests inflammatory arthritis.",
+     "id": "oa-2"
+    }
+   ]
+  },
+  {
+   "id": "ra",
+   "title": "Management of Rheumatoid Arthritis",
+   "edition": "2021",
+   "year": 2021,
+   "specialty": "rheum",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Early recognition",
+     "points": [
+      "Suspect RA with persistent synovitis of more than one joint, especially small joints of hands and feet, morning stiffness over 30 minutes and a positive MCP/MTP squeeze test.",
+      "Refer early to a rheumatologist. Do not wait for RF or anti-CCP results."
+     ]
+    },
+    {
+     "heading": "Treatment",
+     "points": [
+      "Start conventional DMARDs early. Methotrexate is the anchor drug (with folic acid).",
+      "Treat to target: remission or low disease activity.",
+      "Short-term low-dose corticosteroids as a bridge.",
+      "Biologics or targeted DMARDs if targets are not met.",
+      "Monitor FBC, LFT and renal function on methotrexate. It is teratogenic and needs effective contraception."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "What is the anchor DMARD in rheumatoid arthritis?",
+     "options": [
+      "Hydroxychloroquine",
+      "Methotrexate",
+      "Sulfasalazine",
+      "Prednisolone",
+      "Leflunomide"
+     ],
+     "answer": 1,
+     "explanation": "Methotrexate is first-line, given weekly with folic acid.",
+     "id": "ra-1"
+    },
+    {
+     "stem": "A 40-year-old woman has 8 weeks of swollen MCP joints and morning stiffness of 2 hours. RF is pending. What is the best action?",
+     "options": [
+      "Wait for RF result before referral",
+      "Refer early to a rheumatologist",
+      "Give NSAIDs for 6 months and review",
+      "Order hand X-ray only",
+      "Reassure"
+     ],
+     "answer": 1,
+     "explanation": "Early DMARD therapy within the window of opportunity improves outcomes.",
+     "id": "ra-2"
+    }
+   ]
+  },
+  {
+   "id": "ckd",
+   "title": "Management of Chronic Kidney Disease in Adults",
+   "edition": "2nd Edition",
+   "year": 2018,
+   "specialty": "renal",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Definition",
+     "points": [
+      "Kidney damage (such as albuminuria ACR ≥3 mg/mmol) or eGFR <60 mL/min/1.73m² for more than 3 months.",
+      "Stage by eGFR (G1–G5) and albuminuria (A1–A3)."
+     ]
+    },
+    {
+     "heading": "Screening",
+     "points": [
+      "Screen at-risk groups at least yearly with eGFR and urine albumin: diabetes, hypertension, CVD, family history of kidney disease, obesity, gout, long-term nephrotoxic drug use."
+     ]
+    },
+    {
+     "heading": "Management",
+     "points": [
+      "ACE inhibitor or ARB for patients with albuminuria (especially with diabetes). Monitor creatinine and potassium after starting.",
+      "BP target <140/90 mmHg, and lower (around <130/80 mmHg) with albuminuria.",
+      "Statin for adults with CKD who are not on dialysis.",
+      "Avoid nephrotoxic drugs such as NSAIDs. Adjust drug doses for eGFR.",
+      "SGLT2 inhibitors slow progression in diabetic and non-diabetic CKD (newer evidence)."
+     ]
+    },
+    {
+     "heading": "Referral to nephrology",
+     "points": [
+      "eGFR <30, ACR ≥70 mg/mmol, rapid eGFR decline, haematuria with proteinuria, resistant hypertension, suspected genetic or rare causes."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "How is chronic kidney disease defined?",
+     "options": [
+      "eGFR <90 on a single test",
+      "eGFR <60 or kidney damage for more than 3 months",
+      "Creatinine above the reference range once",
+      "Any proteinuria on dipstick",
+      "eGFR <30 for 1 month"
+     ],
+     "answer": 1,
+     "explanation": "Abnormality must persist for more than 3 months.",
+     "id": "ckd-1"
+    },
+    {
+     "stem": "A patient with diabetes has ACR 40 mg/mmol and eGFR 55. Which drug is most appropriate?",
+     "options": [
+      "Amlodipine",
+      "Losartan",
+      "Atenolol",
+      "Ibuprofen",
+      "Hydralazine"
+     ],
+     "answer": 1,
+     "explanation": "ACEi/ARB reduce albuminuria and slow CKD progression.",
+     "id": "ckd-2"
+    },
+    {
+     "stem": "Which eGFR threshold warrants referral to a nephrologist?",
+     "options": [
+      "<90",
+      "<75",
+      "<60",
+      "<30",
+      "<10 only"
+     ],
+     "answer": 3,
+     "explanation": "eGFR <30 (CKD G4–G5) should be referred.",
+     "id": "ckd-3"
+    }
+   ]
+  },
+  {
+   "id": "nnj",
+   "title": "Management of Neonatal Jaundice",
+   "edition": "2nd Edition",
+   "year": 2014,
+   "specialty": "paeds",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Key points",
+     "points": [
+      "Jaundice appearing within the first 24 hours of life is pathological and needs urgent assessment.",
+      "Visual assessment is unreliable, especially in darker-skinned babies. Measure transcutaneous or serum bilirubin.",
+      "Screen for G6PD deficiency (cord blood screening is routine in Malaysia). G6PD-deficient babies are at risk of severe hyperbilirubinaemia.",
+      "Use hour-specific charts to decide on phototherapy and exchange transfusion according to gestation and risk factors.",
+      "Encourage frequent breastfeeding (8–12 times a day). Do not routinely give water or dextrose.",
+      "Advise parents of G6PD-deficient babies to avoid naphthalene (mothballs) and certain traditional herbal remedies that can trigger haemolysis."
+     ]
+    },
+    {
+     "heading": "Prolonged jaundice",
+     "points": [
+      "Jaundice beyond 14 days in term babies (21 days in preterm babies).",
+      "Check total and conjugated bilirubin, stool and urine colour, and thyroid function.",
+      "Pale stools or dark urine suggest cholestasis such as biliary atresia and need urgent referral."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A baby develops jaundice at 18 hours of life. What is the best interpretation?",
+     "options": [
+      "Physiological jaundice",
+      "Pathological jaundice requiring urgent assessment",
+      "Breast milk jaundice",
+      "Normal finding",
+      "Prolonged jaundice"
+     ],
+     "answer": 1,
+     "explanation": "Jaundice within 24 hours is always pathological (haemolysis, G6PD deficiency, ABO/Rh incompatibility, sepsis).",
+     "id": "nnj-1"
+    },
+    {
+     "stem": "A 3-week-old term baby is still jaundiced and has pale stools. What is the most important next investigation?",
+     "options": [
+      "Repeat total bilirubin only",
+      "Conjugated (direct) bilirubin",
+      "G6PD screening",
+      "Blood culture",
+      "Coombs test"
+     ],
+     "answer": 1,
+     "explanation": "Conjugated hyperbilirubinaemia with pale stools suggests biliary atresia, which needs early surgery.",
+     "id": "nnj-2"
+    },
+    {
+     "stem": "When is jaundice considered prolonged in a term baby?",
+     "options": [
+      "After 3 days",
+      "After 7 days",
+      "After 14 days",
+      "After 21 days",
+      "After 28 days"
+     ],
+     "answer": 2,
+     "explanation": "Beyond 14 days in term and 21 days in preterm babies.",
+     "id": "nnj-3"
+    }
+   ]
+  },
+  {
+   "id": "dengue_paeds",
+   "title": "Management of Dengue in Children",
+   "edition": "2nd Edition",
+   "year": 2020,
+   "specialty": "paeds",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Key points",
+     "points": [
+      "Same phases as adults: febrile, critical and recovery. Children develop shock more readily.",
+      "Warning signs mean admission: abdominal pain, persistent vomiting, mucosal bleeding, lethargy or irritability, fluid accumulation, hepatomegaly, rising HCT with falling platelets.",
+      "Give paracetamol at the correct weight-based dose. Avoid NSAIDs and aspirin.",
+      "Calculate fluids using ideal body weight in overweight children to avoid fluid overload.",
+      "Advise parents on danger signs and the importance of urine output (passing urine at least every 4–6 hours)."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "In an obese child with dengue, IV fluid should be calculated using:",
+     "options": [
+      "Actual body weight",
+      "Ideal body weight",
+      "Body surface area only",
+      "Age alone",
+      "Twice the actual weight"
+     ],
+     "answer": 1,
+     "explanation": "Using actual weight in obese children risks fluid overload.",
+     "id": "dengue_paeds-1"
+    },
+    {
+     "stem": "Which antipyretic is recommended in a child with dengue?",
+     "options": [
+      "Aspirin",
+      "Ibuprofen",
+      "Mefenamic acid",
+      "Paracetamol",
+      "Diclofenac suppository"
+     ],
+     "answer": 3,
+     "explanation": "NSAIDs and aspirin increase bleeding risk.",
+     "id": "dengue_paeds-2"
+    }
+   ]
+  },
+  {
+   "id": "adhd",
+   "title": "Management of ADHD in Children & Adolescents",
+   "edition": "2nd Edition",
+   "year": 2020,
+   "specialty": "psych",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Key points",
+     "points": [
+      "Diagnose using DSM-5: symptoms of inattention and/or hyperactivity-impulsivity before age 12, present in two or more settings, and causing impairment.",
+      "Get information from parents and teachers.",
+      "Pre-school children: parent training is first-line.",
+      "School-age children: combine behavioural interventions with medication (methylphenidate is first-line) for moderate to severe ADHD.",
+      "Monitor height, weight, BP and heart rate on stimulants."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "What is first-line treatment for a 4-year-old with ADHD?",
+     "options": [
+      "Methylphenidate",
+      "Parent training programme",
+      "Atomoxetine",
+      "Risperidone",
+      "No intervention"
+     ],
+     "answer": 1,
+     "explanation": "Parent training is first-line in pre-school children.",
+     "id": "adhd-1"
+    },
+    {
+     "stem": "What should be monitored in a child on methylphenidate?",
+     "options": [
+      "Visual acuity only",
+      "Height, weight, BP and heart rate",
+      "Serum potassium only",
+      "Thyroid function",
+      "Bone density"
+     ],
+     "answer": 1,
+     "explanation": "Stimulants can suppress appetite and growth and raise heart rate and BP.",
+     "id": "adhd-2"
+    }
+   ]
+  },
+  {
+   "id": "breast",
+   "title": "Management of Breast Cancer",
+   "edition": "3rd Edition",
+   "year": 2019,
+   "specialty": "cancer",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Screening and early detection",
+     "points": [
+      "Promote breast awareness and clinical breast examination.",
+      "Mammography screening is recommended for women aged 50–74 every 2 years, and for women aged 40–49 with risk factors (such as a family history of breast cancer).",
+      "Women at very high risk (BRCA carriers, strong family history) need specialist referral and earlier surveillance."
+     ]
+    },
+    {
+     "heading": "Referral",
+     "points": [
+      "Refer urgently with a breast lump, nipple discharge (bloody), skin changes (peau d'orange, dimpling), nipple retraction or axillary lump.",
+      "Triple assessment: clinical examination, imaging (mammogram/ultrasound) and biopsy."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "What are the components of triple assessment for a breast lump?",
+     "options": [
+      "History, examination and blood tests",
+      "Clinical examination, imaging and tissue biopsy",
+      "Mammogram, MRI and PET",
+      "Tumour markers, CT and examination",
+      "Ultrasound alone repeated three times"
+     ],
+     "answer": 1,
+     "explanation": "Triple assessment gives high diagnostic accuracy.",
+     "id": "breast-1"
+    },
+    {
+     "stem": "A 45-year-old woman whose mother had breast cancer at 48 asks about screening. What is most appropriate?",
+     "options": [
+      "No screening until 50",
+      "Offer mammography screening",
+      "Annual tumour markers",
+      "CT chest",
+      "Breast self-examination only"
+     ],
+     "answer": 1,
+     "explanation": "Women aged 40–49 with risk factors are offered mammography.",
+     "id": "breast-2"
+    }
+   ]
+  },
+  {
+   "id": "cervix",
+   "title": "Management of Cervical Cancer",
+   "edition": "2nd Edition",
+   "year": 2015,
+   "specialty": "cancer",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Prevention and screening",
+     "points": [
+      "HPV vaccination is given to girls (around age 13) under the national immunisation programme.",
+      "Screen sexually active women: Pap smear from 20 years, with HPV DNA testing increasingly used as the primary screening test in women aged 30–65.",
+      "Abnormal results are referred for colposcopy."
+     ]
+    },
+    {
+     "heading": "Symptoms needing referral",
+     "points": [
+      "Post-coital bleeding, intermenstrual bleeding, post-menopausal bleeding and abnormal vaginal discharge.",
+      "A visible abnormal cervix needs referral even if a recent smear was normal."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A 40-year-old woman has post-coital bleeding and a friable cervix on speculum examination. Her Pap smear a year ago was normal. What is the next step?",
+     "options": [
+      "Reassure because the last smear was normal",
+      "Repeat Pap smear in 3 years",
+      "Refer for colposcopy and assessment",
+      "Give antibiotics and review in 6 months",
+      "Start the combined pill"
+     ],
+     "answer": 2,
+     "explanation": "A clinically suspicious cervix needs referral regardless of previous smear results.",
+     "id": "cervix-1"
+    },
+    {
+     "stem": "Which virus is the main cause of cervical cancer?",
+     "options": [
+      "HSV-2",
+      "HPV (high-risk types 16 and 18)",
+      "EBV",
+      "CMV",
+      "HIV"
+     ],
+     "answer": 1,
+     "explanation": "HPV 16 and 18 cause about 70% of cervical cancers.",
+     "id": "cervix-2"
+    }
+   ]
+  },
+  {
+   "id": "crc",
+   "title": "Management of Colorectal Carcinoma",
+   "edition": "2017",
+   "year": 2017,
+   "specialty": "cancer",
+   "fmCore": true,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Screening",
+     "points": [
+      "Average-risk adults aged 50–75: screen with immunochemical faecal occult blood test (iFOBT). A positive test needs colonoscopy.",
+      "People with a family history (first-degree relative diagnosed young) need earlier colonoscopic surveillance."
+     ]
+    },
+    {
+     "heading": "Red flags for referral",
+     "points": [
+      "Rectal bleeding with change in bowel habit, iron-deficiency anaemia without an obvious cause, unexplained weight loss, an abdominal or rectal mass, especially over age 40–50."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "Which screening test is recommended for average-risk adults aged 50–75?",
+     "options": [
+      "CEA level",
+      "Immunochemical faecal occult blood test",
+      "CT abdomen",
+      "Barium enema",
+      "Stool culture"
+     ],
+     "answer": 1,
+     "explanation": "iFOBT is the recommended population screening test; positives need colonoscopy.",
+     "id": "crc-1"
+    },
+    {
+     "stem": "A 60-year-old man has iron-deficiency anaemia without an obvious cause. What is the most important investigation?",
+     "options": [
+      "Bone marrow biopsy",
+      "Colonoscopy (and upper GI endoscopy)",
+      "Repeat FBC in 6 months",
+      "Iron supplements only",
+      "Abdominal X-ray"
+     ],
+     "answer": 1,
+     "explanation": "Unexplained iron-deficiency anaemia in an older adult needs GI investigation to exclude malignancy.",
+     "id": "crc-2"
+    }
+   ]
+  },
+  {
+   "id": "cancerpain",
+   "title": "Management of Cancer Pain",
+   "edition": "2nd Edition",
+   "year": 2023,
+   "specialty": "cancer",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [
+    {
+     "heading": "Key points",
+     "points": [
+      "Assess pain regularly with a validated scale (for example a numerical rating scale).",
+      "Use the analgesic ladder approach by the clock, by mouth and for the individual.",
+      "Oral morphine is the strong opioid of choice for moderate to severe cancer pain.",
+      "Prescribe breakthrough doses (about 1/6 of the total daily dose) and a regular laxative with every opioid. Treat nausea when starting.",
+      "Use adjuvants for neuropathic pain (gabapentinoids, antidepressants) and bone pain (radiotherapy, NSAIDs, bisphosphonates)."
+     ]
+    }
+   ],
+   "mcqs": [
+    {
+     "stem": "A patient takes 60 mg of slow-release oral morphine twice daily. What is the appropriate breakthrough dose of immediate-release morphine?",
+     "options": [
+      "5 mg",
+      "10 mg",
+      "20 mg",
+      "40 mg",
+      "60 mg"
+     ],
+     "answer": 2,
+     "explanation": "Total daily dose is 120 mg. One-sixth is 20 mg.",
+     "id": "cancerpain-1"
+    },
+    {
+     "stem": "Which drug should be co-prescribed with regular opioids?",
+     "options": [
+      "An antibiotic",
+      "A laxative",
+      "An antihistamine",
+      "A diuretic",
+      "A benzodiazepine"
+     ],
+     "answer": 1,
+     "explanation": "Opioid-induced constipation is almost universal and does not improve with tolerance.",
+     "id": "cancerpain-2"
+    }
+   ]
+  },
+  {
+   "id": "nsteacs",
+   "title": "Management of Non-ST Elevation Myocardial Infarction (NSTE-ACS)",
+   "edition": "3rd Edition",
+   "year": 2021,
+   "specialty": "cardio",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "stemi",
+   "title": "Management of Acute ST Segment Elevation Myocardial Infarction (STEMI)",
+   "edition": "4th Edition",
+   "year": 2019,
+   "specialty": "cardio",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "ie",
+   "title": "Prevention, Diagnosis & Management of Infective Endocarditis",
+   "edition": "2017",
+   "year": 2017,
+   "specialty": "cardio",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "cvdwomen",
+   "title": "Prevention of Cardiovascular Disease in Women",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "cardio",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "hdp",
+   "title": "Heart Disease in Pregnancy",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "womens",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "pah",
+   "title": "Management of Pulmonary Arterial Hypertension",
+   "edition": "2011",
+   "year": 2011,
+   "specialty": "cardio",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "pci",
+   "title": "Percutaneous Coronary Intervention",
+   "edition": "2009",
+   "year": 2009,
+   "specialty": "cardio",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "t1dm",
+   "title": "Management of Type 1 Diabetes Mellitus in Children and Adolescents",
+   "edition": "2017",
+   "year": 2017,
+   "specialty": "endo",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "gh",
+   "title": "Use of Growth Hormone in Children and Adults",
+   "edition": "2010",
+   "year": 2010,
+   "specialty": "endo",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "haemophilia",
+   "title": "Management of Haemophilia",
+   "edition": "2018",
+   "year": 2018,
+   "specialty": "haem",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "vte",
+   "title": "Prevention and Treatment of Venous Thromboembolism",
+   "edition": "2013",
+   "year": 2013,
+   "specialty": "haem",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "thal",
+   "title": "Management of Transfusion Dependent Thalassaemia",
+   "edition": "2009",
+   "year": 2009,
+   "specialty": "haem",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "itp",
+   "title": "Management of Immune Thrombocytopenic Purpura",
+   "edition": "2006",
+   "year": 2006,
+   "specialty": "haem",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "mpd",
+   "title": "Diagnosis and Management of Chronic Myeloproliferative Disorders",
+   "edition": "2004",
+   "year": 2004,
+   "specialty": "haem",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "schizo",
+   "title": "Management of Schizophrenia",
+   "edition": "2nd Edition",
+   "year": 2021,
+   "specialty": "psych",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "asd",
+   "title": "Management of Autism Spectrum Disorder in Children and Adolescents",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "psych",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "bipolar",
+   "title": "Management of Bipolar Disorder in Adults",
+   "edition": "2014",
+   "year": 2014,
+   "specialty": "psych",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "third_molar",
+   "title": "Management of Unerupted and Impacted Third Molar Teeth",
+   "edition": "2nd Edition",
+   "year": 2021,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "avulsed",
+   "title": "Management of Avulsed Permanent Anterior Teeth in Children",
+   "edition": "3rd Edition",
+   "year": 2019,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "condyle",
+   "title": "Management of Mandibular Condyle Fractures",
+   "edition": "2019",
+   "year": 2019,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "perio_abscess",
+   "title": "Treatment of Periodontal Abscess",
+   "edition": "2nd Edition",
+   "year": 2016,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "orofacial",
+   "title": "Management of Acute Orofacial Infection of Odontogenic Origin in Children",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "ectopic_canine",
+   "title": "Management of the Palatally Ectopic Canine",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "abx_oral",
+   "title": "Antibiotic Prophylaxis in Oral Surgery for Prevention of Surgical Site Infection",
+   "edition": "2nd Edition",
+   "year": 2015,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "ameloblastoma",
+   "title": "Management of Ameloblastoma",
+   "edition": "2015",
+   "year": 2015,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "crossbite",
+   "title": "Management of Anterior Crossbite in the Mixed Dentition",
+   "edition": "2nd Edition",
+   "year": 2013,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "missing_incisors",
+   "title": "Orthodontic Management of Developmentally Missing Incisors",
+   "edition": "2012",
+   "year": 2012,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "chronic_perio",
+   "title": "Management of Chronic Periodontitis",
+   "edition": "2nd Edition",
+   "year": 2012,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "ecc",
+   "title": "Management of Severe Early Childhood Caries",
+   "edition": "2nd Edition",
+   "year": 2012,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "max_incisor",
+   "title": "Management of Unerupted Maxillary Incisor",
+   "edition": "2nd Edition",
+   "year": 2015,
+   "specialty": "dental",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "lifesupport",
+   "title": "Withholding and Withdrawing of Life Support in Children",
+   "edition": "2005",
+   "year": 2005,
+   "specialty": "paeds",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "abx_paeds",
+   "title": "Rational Antibiotic Utilisation in Selected Paediatric Conditions",
+   "edition": "2004",
+   "year": 2004,
+   "specialty": "paeds",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "immunisation",
+   "title": "Childhood Immunisation",
+   "edition": "2004",
+   "year": 2004,
+   "specialty": "paeds",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "postnatal_steroids",
+   "title": "Postnatal Corticosteroids for Prevention of Chronic Lung Disease in Preterm Infants",
+   "edition": "2003",
+   "year": 2003,
+   "specialty": "paeds",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "osa",
+   "title": "Management of Obstructive Sleep Apnoea",
+   "edition": "2022",
+   "year": 2022,
+   "specialty": "resp",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "evali",
+   "title": "Management of E-cigarette or Vaping Product Use-Associated Lung Injury (EVALI)",
+   "edition": "2021",
+   "year": 2021,
+   "specialty": "resp",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "drtb",
+   "title": "Management of Drug Resistant TB",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "infect",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "sle",
+   "title": "Management of Systemic Lupus Erythematosus",
+   "edition": "2023",
+   "year": 2023,
+   "specialty": "rheum",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "npc",
+   "title": "Management of Nasopharyngeal Carcinoma",
+   "edition": "2016",
+   "year": 2016,
+   "specialty": "cancer",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "rop",
+   "title": "Management of Retinopathy of Prematurity",
+   "edition": "2nd Edition",
+   "year": 2023,
+   "specialty": "eye",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  },
+  {
+   "id": "glaucoma",
+   "title": "Management of Glaucoma",
+   "edition": "2nd Edition",
+   "year": 2017,
+   "specialty": "eye",
+   "fmCore": false,
+   "sourceURL": "https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list",
+   "sections": [],
+   "mcqs": []
+  }
+ ]
+}
