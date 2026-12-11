@@ -170,7 +170,7 @@ private fun HomeHeader(style: HomeStyle, lib: Library, startQuiz: () -> Unit) {
     val correct = lib.results.count { it.value }
     when (style) {
         HomeStyle.Tiles -> Column(Modifier.padding(top = 20.dp, bottom = 4.dp)) {
-            Text("MINTFM revision", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+            Text("Family medicine revision", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
             Text("Malaysian CPGs", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
             Text("${lib.cpgs.size} guidelines · ${lib.cpgs.count { it.hasSummary }} summarised · $total MCQs",
                 color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -181,7 +181,7 @@ private fun HomeHeader(style: HomeStyle, lib: Library, startQuiz: () -> Unit) {
                 .padding(20.dp)
         ) {
             Column {
-                Text("MINTFM revision", color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.labelLarge)
+                Text("Family medicine revision", color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.labelLarge)
                 Text("Malaysian CPGs", color = Color.White, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(14.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {

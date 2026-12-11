@@ -46,7 +46,7 @@ fun StyledQuizHome(push: (Screen) -> Unit) {
                     .padding(20.dp)
             ) {
                 Column {
-                    Text("MINTFM revision", color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.labelLarge)
+                    Text("Family medicine revision", color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.labelLarge)
                     Text("MCQ Practice", color = Color.White, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(14.dp))
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -57,7 +57,7 @@ fun StyledQuizHome(push: (Screen) -> Unit) {
                         Spacer(Modifier.width(16.dp))
                         Column(Modifier.weight(1f)) {
                             Text("$answered of $total MCQs tried", color = Color.White, fontWeight = FontWeight.SemiBold)
-                            Text(if (missed > 0) "$missed to review" else "Single best answer, MINTFM style",
+                            Text(if (missed > 0) "$missed to review" else "Single best answer questions",
                                 color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall)
                         }
                     }

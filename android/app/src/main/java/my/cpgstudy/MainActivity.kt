@@ -412,7 +412,7 @@ fun AboutScreen() {
                 }
             }
             Text("Important", fontWeight = FontWeight.SemiBold)
-            Text("Summaries and MCQs were written as revision aids for the MINTFM entrance test, based on the Malaysian Clinical Practice Guidelines published by MOH Malaysia, the Academy of Medicine of Malaysia and MaHTAS. They are not a substitute for the official guidelines. Check the latest edition before applying anything clinically.")
+            Text("Summaries and MCQs were written as revision aids for family medicine exam preparation, based on the Malaysian Clinical Practice Guidelines published by MOH Malaysia, the Academy of Medicine of Malaysia and MaHTAS. They are not a substitute for the official guidelines. Check the latest edition before applying anything clinically.")
             Text("Guideline texts are not copied into this app. Use the links to read the full official documents.")
             Text("Official sources", fontWeight = FontWeight.SemiBold)
             TextButton(onClick = { open("https://mymahtas.moh.gov.my/index.php/docman-list/publications/cpg-list") }) { Text("MaHTAS CPG list") }
