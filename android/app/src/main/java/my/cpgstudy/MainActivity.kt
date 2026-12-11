@@ -162,7 +162,7 @@ private fun ScreenBody(screen: Screen, push: (Screen) -> Unit, pop: () -> Unit, 
             Tab.Guidelines -> StyledHome(lib.homeStyle.value, push, selectedId) {
                 push(Screen.Quiz("Quick quiz", lib.makeQuiz(QuizScope.All, 10)))
             }
-            Tab.Quiz -> QuizHomeScreen(push)
+            Tab.Quiz -> StyledQuizHome(push)
             Tab.Saved -> SavedScreen(push, selectedId)
             Tab.About -> AboutScreen()
         }
@@ -546,7 +546,9 @@ fun QuizScreen(title: String, initialItems: List<QuizItem>, pop: () -> Unit) {
                         Spacer(Modifier.weight(1f))
                         Text("Score $score", fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
-                    LinearProgressIndicator(progress = { index.toFloat() / items.size }, modifier = Modifier.fillMaxWidth())
+                    LinearProgressIndicator(progress = { index.toFloat() / items.size }, modifier = Modifier.fillMaxWidth(),
+                        color = specialtyColor(item.cpg.specialty))
+                    QuestionSpecialtyChip(item.cpg)
                     Text(item.mcq.stem, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.SemiBold)
                     item.options.forEachIndexed { i, opt ->
                         val state = when {
