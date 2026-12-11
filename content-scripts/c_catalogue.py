@@ -1,7 +1,6 @@
-from common import stub
+from common import stub, cpg, q
 # Titles from the MaHTAS CPG list. No summary yet; the app links to the official source.
 CPGS = [
-stub("nsteacs","Management of Non-ST Elevation Myocardial Infarction (NSTE-ACS)","3rd Edition",2021,"cardio"),
 stub("stemi","Management of Acute ST Segment Elevation Myocardial Infarction (STEMI)","4th Edition",2019,"cardio"),
 stub("ie","Prevention, Diagnosis & Management of Infective Endocarditis","2017",2017,"cardio"),
 stub("cvdwomen","Prevention of Cardiovascular Disease in Women","2016",2016,"cardio"),
@@ -35,11 +34,65 @@ stub("lifesupport","Withholding and Withdrawing of Life Support in Children","20
 stub("abx_paeds","Rational Antibiotic Utilisation in Selected Paediatric Conditions","2004",2004,"paeds"),
 stub("immunisation","Childhood Immunisation","2004",2004,"paeds"),
 stub("postnatal_steroids","Postnatal Corticosteroids for Prevention of Chronic Lung Disease in Preterm Infants","2003",2003,"paeds"),
-stub("osa","Management of Obstructive Sleep Apnoea","2022",2022,"resp"),
 stub("evali","Management of E-cigarette or Vaping Product Use-Associated Lung Injury (EVALI)","2021",2021,"resp"),
 stub("drtb","Management of Drug Resistant TB","2016",2016,"infect"),
 stub("sle","Management of Systemic Lupus Erythematosus","2023",2023,"rheum"),
 stub("npc","Management of Nasopharyngeal Carcinoma","2016",2016,"cancer"),
 stub("rop","Management of Retinopathy of Prematurity","2nd Edition",2023,"eye"),
 stub("glaucoma","Management of Glaucoma","2nd Edition",2017,"eye"),
+
+cpg("nsteacs", "Management of Non-ST Elevation Acute Coronary Syndrome (NSTE-ACS)", "3rd Edition", 2021, "cardio", True,
+ [("Initial assessment", [
+   "Record and read a 12-lead ECG within 10 minutes of first medical contact.",
+   "Use high-sensitivity troponin with a rapid rule-in/rule-out algorithm (for example 0 and 1–2 hours).",
+   "Risk-stratify with a validated score such as GRACE.",
+  ]),
+  ("Immediate treatment", [
+   "Aspirin loading dose (300 mg) for all without contraindications, plus a P2Y12 inhibitor (ticagrelor preferred, clopidogrel as an alternative).",
+   "Parenteral anticoagulation (fondaparinux or enoxaparin).",
+   "Oxygen only if SpO2 is below 90%. Nitrates and analgesia for ongoing pain.",
+  ]),
+  ("Invasive strategy", [
+   "Immediate angiography (within about 2 hours) for very high risk: haemodynamic instability, refractory chest pain, life-threatening arrhythmia, acute heart failure or mechanical complications.",
+   "Early angiography (within about 24 hours) for high risk: confirmed NSTEMI, dynamic ST/T changes or GRACE score >140.",
+  ]),
+  ("Secondary prevention", [
+   "Dual antiplatelet therapy, usually for 12 months, then single antiplatelet long term.",
+   "High-intensity statin, beta-blocker, ACE inhibitor (or ARB), smoking cessation and cardiac rehabilitation.",
+  ])],
+ [q("Within what time should a 12-lead ECG be recorded in a patient with suspected ACS?",
+   ["10 minutes", "30 minutes", "1 hour", "2 hours", "Before discharge"], "A",
+   "An ECG within 10 minutes of first medical contact identifies STEMI and other high-risk changes early."),
+  q("A patient with NSTEMI develops recurrent chest pain despite treatment and becomes hypotensive. What is the appropriate timing for coronary angiography?",
+   ["Immediate (within about 2 hours)", "Within 24 hours", "Within 72 hours", "Elective after discharge", "Only if troponin rises further"], "A",
+   "Haemodynamic instability and refractory pain are very high-risk features needing an immediate invasive strategy."),
+  q("What is the usual duration of dual antiplatelet therapy after NSTE-ACS?",
+   ["1 month", "3 months", "12 months", "5 years", "Lifelong"], "C",
+   "DAPT is usually continued for 12 months unless bleeding risk is high."),
+ ]),
+cpg("osa", "Management of Obstructive Sleep Apnoea", "2022", 2022, "resp", True,
+ [("Screening and assessment", [
+   "Suspect OSA with snoring, witnessed apnoeas, unrefreshing sleep and daytime sleepiness, especially with obesity, a large neck, resistant hypertension or AF.",
+   "Screen with a questionnaire such as STOP-BANG. Assess sleepiness with the Epworth Sleepiness Scale.",
+  ]),
+  ("Diagnosis", [
+   "Confirm with polysomnography, or a home sleep apnoea test in uncomplicated adults with high pre-test probability.",
+   "Severity by apnoea-hypopnoea index (AHI): mild 5–14, moderate 15–29, severe ≥30 events per hour.",
+  ]),
+  ("Treatment", [
+   "Weight loss, avoiding alcohol and sedatives before sleep, and positional therapy where relevant.",
+   "CPAP is first-line for moderate to severe OSA and for symptomatic mild OSA.",
+   "Mandibular advancement devices are an option for mild to moderate OSA or CPAP intolerance.",
+   "Advise on driving safety: sleepy drivers should not drive until treated.",
+  ])],
+ [q("What is first-line treatment for moderate to severe obstructive sleep apnoea?",
+   ["Mandibular advancement device", "CPAP", "Uvulopalatopharyngoplasty", "Modafinil", "Benzodiazepines at night"], "B",
+   "CPAP is the most effective treatment and improves sleepiness and BP."),
+  q("An AHI of 22 events per hour indicates:",
+   ["Normal study", "Mild OSA", "Moderate OSA", "Severe OSA", "Central sleep apnoea"], "C",
+   "Mild 5–14, moderate 15–29, severe ≥30."),
+  q("Which questionnaire is used to screen for OSA?",
+   ["PHQ-9", "STOP-BANG", "AUDIT", "CAT", "MMSE"], "B",
+   "STOP-BANG combines symptoms, BP, BMI, age, neck size and sex. The Epworth scale measures sleepiness."),
+ ]),
 ]
