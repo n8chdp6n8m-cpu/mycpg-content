@@ -258,19 +258,16 @@ def main():
     urgent=[x for x in existing_rows if x["needs_summary"] and x["pdf_url"]]
     stable=[x for x in existing_rows if not x["needs_summary"] and x["pdf_url"]]
     missing_pdf=[x for x in existing_rows if x["needs_summary"] and not x["pdf_url"]]
-    urgent_start=int(state.get("urgent_cursor",0))
+    week=dt.date.fromisoformat(date).isocalendar().week
+    urgent_start=(week*MAX_FINGERPRINTS)%max(1,len(urgent))
     urgent_scan=rotate(urgent,urgent_start,MAX_FINGERPRINTS)
-    if urgent:
-        state["urgent_cursor"]=(urgent_start+len(urgent_scan))%len(urgent)
     budget=max(0,MAX_FINGERPRINTS-len(urgent_scan))
-    stable_start=int(state.get("stable_cursor",0))
+    stable_start=(week*max(1,budget))%max(1,len(stable))
     stable_scan=rotate(stable,stable_start,budget)
-    if stable:
-        state["stable_cursor"]=(stable_start+len(stable_scan))%len(stable)
     scan=urgent_scan+stable_scan
 
     DRAFT_DIR.mkdir(parents=True,exist_ok=True)
-    report=["# MaHTAS CPG monitor — "+date,"",
+    report=["# MaHTAS CPG monitor report","",
       "> Review-only output. This workflow does not change cpgs.json or app source files.","",
       "- MOH CPG rows: **"+str(len(official))+"**",
       "- MaHTAS PDF records parsed: **"+str(len(mahtas))+"**",
