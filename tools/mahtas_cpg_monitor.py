@@ -66,11 +66,11 @@ def fetch(url, limit=12*1024*1024):
 def parse_cpg_rows(body):
     p=Parser(); p.feed(body.decode("utf-8","replace")); out=[]
     for row in p.rows:
-        cells=[re.sub(r"\\s+"," ",html.unescape(c.get("value",""))).strip() for c in row]
-        if len(cells)<3 or not re.fullmatch(r"\\d+\\.?\\s*",cells[0]): continue
+        cells=[re.sub(r"\s+"," ",html.unescape(c.get("value",""))).strip() for c in row]
+        if len(cells)<3 or not re.fullmatch(r"\d+\.?\s*",cells[0]): continue
         title=cells[1]
         if len(title)<5 or title.lower()=="guideline title": continue
-        ym=re.search(r"\\b(?:19|20)\\d{2}\\b"," ".join(cells))
+        ym=re.search(r"\b(?:19|20)\d{2}\b"," ".join(cells))
         out.append({"title":title,"year":int(ym.group()) if ym else None,
                     "row_text":" | ".join(cells),
                     "links":[x for c in row for x in c.get("links",[])],
@@ -78,10 +78,35 @@ def parse_cpg_rows(body):
     if not out: raise ValueError("No CPG rows parsed; catalogue layout may have changed")
     return out
 
+
+def parse_mahtas_rows(body):
+    p=Parser(); p.feed(body.decode("utf-8","replace")); out=[]; seen=set()
+    for row in p.rows:
+        cells=[re.sub(r"\s+"," ",html.unescape(c.get("value",""))).strip() for c in row]
+        links=[x for c in row for x in c.get("links",[])]
+        usable=[x for x in links if pdf_url(x.get("href",""),MAHTAS_URL)]
+        if not usable: continue
+        labels=[x.get("text","").strip() for x in usable if len(x.get("text","").strip())>12]
+        candidates=labels+[x for x in cells if len(x)>18]
+        title=max(candidates,key=len,default="")
+        key=(title,usable[0].get("href",""))
+        if not title or key in seen: continue
+        seen.add(key)
+        ym=re.search(r"\b(?:19|20)\d{2}\b"," ".join(cells+[title]))
+        out.append({"title":title,"year":int(ym.group()) if ym else None,
+                    "row_text":" | ".join(cells),"links":links,"images":[]})
+    if not out:
+        for link in p.links:
+            u=pdf_url(link.get("href",""),MAHTAS_URL)
+            title=link.get("text","").strip()
+            if u and len(title)>12:
+                out.append({"title":title,"year":None,"row_text":title,"links":[link],"images":[]})
+    return out
+
 def norm(title):
     s=html.unescape(title).lower()
-    s=re.sub(r"\\b(?:19|20)\\d{2}\\b"," ",s)
-    s=re.sub(r"\\b\\d+(?:st|nd|rd|th)?\\s*edition\\b"," ",s)
+    s=re.sub(r"\b(?:19|20)\d{2}\b"," ",s)
+    s=re.sub(r"\b\d+(?:st|nd|rd|th)?\s*edition\b"," ",s)
     s=re.sub(r"[^a-z0-9]+"," ",s)
     return " ".join(x for x in s.split() if x not in STOP and not x.isdigit())
 
@@ -204,7 +229,7 @@ def main():
     except Exception as e:raise RuntimeError("MOH catalogue failed: "+str(e))
     warning=""
     try:
-        body,_=fetch(MAHTAS_URL); mahtas=parse_cpg_rows(body)
+        body,_=fetch(MAHTAS_URL); mahtas=parse_mahtas_rows(body)
     except Exception as e:
         mahtas=[]; warning="MaHTAS catalogue unavailable/changed: "+str(e)
     existing=existing_entries()
