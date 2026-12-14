@@ -303,7 +303,8 @@ def main():
             state["sources"][item["key"]]={"title":item["title"],"year":item.get("year"),
                 "pdf_url":item["pdf_url"],"sha256":sha,"baseline_at":date}
             continue
-        should_draft=item["needs_summary"] or source_changed
+        pending=bool(old.get("pending_summary"))
+        should_draft=item["needs_summary"] or source_changed or pending
         if not should_draft:
             if old.get("pdf_url")!=item["pdf_url"]:
                 state["sources"][item["key"]].update({"pdf_url":item["pdf_url"],"sha256":sha,"checked_at":date})
