@@ -222,83 +222,133 @@ def render_draft(item,sha,d):
       "- Apply approved text manually to content scripts and run the normal build.",""]
     return chr(10).join(lines)
 
+def rotate(items, start, limit):
+    if not items or limit <= 0: return []
+    start = start % len(items)
+    ordered = items[start:] + items[:start]
+    return ordered[:limit]
+
 def main():
     date=dt.datetime.now(dt.timezone.utc).date().isoformat()
     try:
         body,_=fetch(MOH_URL); official=parse_cpg_rows(body)
-    except Exception as e:raise RuntimeError("MOH catalogue failed: "+str(e))
+    except Exception as e:
+        raise RuntimeError("MOH catalogue failed: "+str(e))
     warning=""
     try:
         body,_=fetch(MAHTAS_URL); mahtas=parse_mahtas_rows(body)
     except Exception as e:
         mahtas=[]; warning="MaHTAS catalogue unavailable/changed: "+str(e)
     existing=existing_entries()
-    try:state=json.loads(STATE_PATH.read_text(encoding="utf-8"))
-    except (OSError,json.JSONDecodeError):state={"schemaVersion":1,"sources":{}}
-    candidates=[]
+    try:
+        state=json.loads(STATE_PATH.read_text(encoding="utf-8"))
+    except (OSError,json.JSONDecodeError):
+        state={"schemaVersion":1,"sources":{}}
+    existing_rows=[]
     for row in official:
         match=max(existing,key=lambda c:score(row["title"],c.get("title","")),default=None)
-        if match and score(row["title"],match.get("title",""))<0.70:match=None
+        if match and score(row["title"],match.get("title",""))<0.70: match=None
         missing=match is None or not match.get("sections")
         newer=bool(match and row.get("year") and match.get("year") and row["year"]>match["year"])
-        if not (missing or newer):continue
         key=re.sub(r"[^a-z0-9]+","-",norm(row["title"])).strip("-") or "cpg"
-        candidates.append({**row,"key":key,"match":match.get("title") if match else None,
-          "reason":"new CPG" if match is None else ("summary missing" if missing else "newer edition listed"),
+        existing_rows.append({**row,"key":key,"match":match.get("title") if match else None,
+          "needs_summary":bool(missing or newer),
+          "reason":"new CPG" if match is None else ("summary missing" if missing else ("newer edition listed" if newer else "")),
           "pdf_url":resolve_pdf(row,mahtas)})
+    urgent=[x for x in existing_rows if x["needs_summary"] and x["pdf_url"]]
+    stable=[x for x in existing_rows if not x["needs_summary"] and x["pdf_url"]]
+    missing_pdf=[x for x in existing_rows if x["needs_summary"] and not x["pdf_url"]]
+    urgent_start=int(state.get("urgent_cursor",0))
+    urgent_scan=rotate(urgent,urgent_start,MAX_FINGERPRINTS)
+    if urgent:
+        state["urgent_cursor"]=(urgent_start+len(urgent_scan))%len(urgent)
+    budget=max(0,MAX_FINGERPRINTS-len(urgent_scan))
+    stable_start=int(state.get("stable_cursor",0))
+    stable_scan=rotate(stable,stable_start,budget)
+    if stable:
+        state["stable_cursor"]=(stable_start+len(stable_scan))%len(stable)
+    scan=urgent_scan+stable_scan
+
     DRAFT_DIR.mkdir(parents=True,exist_ok=True)
     report=["# MaHTAS CPG monitor — "+date,"",
       "> Review-only output. This workflow does not change cpgs.json or app source files.","",
       "- MOH CPG rows: **"+str(len(official))+"**",
-      "- MaHTAS CPG rows: **"+str(len(mahtas))+"**",
+      "- MaHTAS PDF records parsed: **"+str(len(mahtas))+"**",
       "- Existing app entries checked: **"+str(len(existing))+"**",
-      "- Candidates: **"+str(len(candidates))+"**",
+      "- Candidates with missing summaries/new editions: **"+str(len(urgent)+len(missing_pdf))+"**",
+      "- PDF fingerprints checked this run: **"+str(len(scan))+" of at most "+str(MAX_FINGERPRINTS)+"**",
       "- Model: **"+MODEL+"**",
-      "- API key configured: **"+("yes" if os.environ.get("OPENAI_API_KEY") else "no; summary generation is pending") +"**",""]
-    if warning:report += ["**Warning:** "+warning,""]
+      "- API key configured: **"+("yes" if os.environ.get("OPENAI_API_KEY") else "no; summary generation is pending")+"**",""]
+    if warning: report += ["**Warning:** "+warning,""]
     report += ["## Candidate records",""]
-    processed=0
-    for item in candidates:
+    for item in missing_pdf:
         report += ["### "+item["title"],"",
           "- Year: "+str(item.get("year") or "not listed"),
           "- Reason: "+item["reason"],
           "- Existing match: "+(item.get("match") or "none"),
-          "- PDF source: "+(item.get("pdf_url") or "not found"),
-          "- Status icon: "+(", ".join(x.get("src") or x.get("alt") or "status" for x in item["images"]) or "not parsed; reviewer must verify"),""]
-        if not item["pdf_url"]:
-            report += ["No summary generated: no direct official PDF link was resolved. Review the source mapping.",""]
-            continue
-        old=state.get("sources",{}).get(item["key"],{})
-        try:sha,size=fingerprint(item["pdf_url"])
+          "- PDF source: not found in parsed official listings",
+          "- Status icon: "+(", ".join(x.get("src") or x.get("alt") or "status" for x in item["images"]) or "not parsed; reviewer must verify"),
+          "- Action: add or repair an official source mapping; no summary was generated.",""]
+    processed=0
+    state.setdefault("sources",{})
+    for item in scan:
+        old=state["sources"].get(item["key"],{})
+        try:
+            sha,size=fingerprint(item["pdf_url"])
         except Exception as e:
-            report += ["Source check failed; no draft generated: "+str(e),""]
+            report += ["### "+item["title"],"","Source check failed; no draft generated: "+str(e),""]
             continue
-        if old.get("sha256")==sha and old.get("draft_path"):
-            report += ["Source PDF is unchanged; previous draft remains available.",""]
+        source_changed=bool(old.get("sha256") and old["sha256"]!=sha)
+        if not old.get("sha256") and not item["needs_summary"]:
+            state["sources"][item["key"]]={"title":item["title"],"year":item.get("year"),
+                "pdf_url":item["pdf_url"],"sha256":sha,"baseline_at":date}
             continue
+        should_draft=item["needs_summary"] or source_changed
+        if not should_draft:
+            if old.get("pdf_url")!=item["pdf_url"]:
+                state["sources"][item["key"]].update({"pdf_url":item["pdf_url"],"sha256":sha,"checked_at":date})
+            continue
+        reason="source PDF changed" if source_changed and not item["needs_summary"] else item["reason"]
+        report += ["### "+item["title"],"",
+          "- Year: "+str(item.get("year") or "not listed"),
+          "- Reason: "+reason,
+          "- Existing match: "+(item.get("match") or "none"),
+          "- PDF source: "+item["pdf_url"],
+          "- PDF SHA-256: "+sha,
+          "- Status icon: "+(", ".join(x.get("src") or x.get("alt") or "status" for x in item["images"]) or "not parsed; reviewer must verify"),""]
         if not os.environ.get("OPENAI_API_KEY"):
-            report += ["PDF fingerprint checked; API key is not configured, so no summary was generated.",""]
+            state["sources"][item["key"]]={"title":item["title"],"year":item.get("year"),
+                "pdf_url":item["pdf_url"],"sha256":sha,"pending_summary":True}
+            report += ["Fingerprint saved; API key is not configured, so no summary was generated.",""]
             continue
         if processed>=MAX_DRAFTS:
+            state["sources"][item["key"]]={"title":item["title"],"year":item.get("year"),
+                "pdf_url":item["pdf_url"],"sha256":sha,"pending_summary":True}
             report += ["Queued for a later run (per-run generation limit reached).",""]
             continue
         try:
-            d=call_model(item,sha)
+            draft=call_model(item,sha)
+            if not draft: raise RuntimeError("No structured draft returned")
             path=DRAFT_DIR/(item["key"]+"-"+sha[:8]+".md")
-            path.write_text(render_draft(item,sha,d),encoding="utf-8")
-            state.setdefault("sources",{})[item["key"]]={"title":item["title"],"year":item.get("year"),
-              "pdf_url":item["pdf_url"],"sha256":sha,"processed_at":date,
-              "draft_path":str(path.relative_to(ROOT))}
+            path.write_text(render_draft(item,sha,draft),encoding="utf-8")
+            state["sources"][item["key"]]={"title":item["title"],"year":item.get("year"),
+                "pdf_url":item["pdf_url"],"sha256":sha,"processed_at":date,
+                "draft_path":str(path.relative_to(ROOT))}
             processed+=1
             report += ["Draft created at "+str(path.relative_to(ROOT))+". Human clinical review required.",""]
-        except Exception as e:report += ["Draft call failed and remains pending: "+str(e),""]
-
-    report += ["## Publishing control","",
+        except Exception as e:
+            report += ["Draft call failed and remains pending: "+str(e),""]
+    report += ["## Scan coverage","",
+      "- PDF source links are checked in rotating batches so a first run does not download the entire catalogue at once.",
+      "- Same-edition PDF changes are detected by SHA-256 and produce a new review draft.",
+      "- Candidates without a resolved official PDF remain listed above and are not summarized.",
+      "- Status icons may require manual interpretation before any draft is accepted.","",
+      "## Publishing control","",
       "This job never merges its pull request and never writes generated summaries into app content. Reviewers verify source status, PDF hash, claims, and printed pages; approved wording is applied manually to source scripts.",""]
     (DRAFT_DIR/"monitor-report.md").write_text(chr(10).join(report),encoding="utf-8")
     STATE_PATH.parent.mkdir(parents=True,exist_ok=True)
     STATE_PATH.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("MOH rows:",len(official),"; candidates:",len(candidates),"; drafts:",processed)
+    print("MOH rows:",len(official),"; fingerprints:",len(scan),"; drafts:",processed)
 
 if __name__=="__main__":
     main()
