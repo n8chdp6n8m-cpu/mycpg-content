@@ -309,7 +309,8 @@ def main():
             if old.get("pdf_url")!=item["pdf_url"]:
                 state["sources"][item["key"]].update({"pdf_url":item["pdf_url"],"sha256":sha,"checked_at":date})
             continue
-        reason=("source PDF changed" if source_changed and not item["needs_summary"] else\n                ("summary pending" if pending and not item["needs_summary"] else item["reason"]))
+        reason=("source PDF changed" if source_changed and not item["needs_summary"] else
+                ("summary pending" if pending and not item["needs_summary"] else item["reason"]))
         report += ["### "+item["title"],"",
           "- Year: "+str(item.get("year") or "not listed"),
           "- Reason: "+reason,
