@@ -12,7 +12,7 @@ The catalogue check can run without an API key, but it cannot draft summaries. T
 2. Create repository secret `OPENAI_API_KEY`.
 3. Run **Actions → MaHTAS CPG monitor → Run workflow** to try it immediately.
 
-The workflow calls the OpenAI Responses API with model `gpt-6-luna` by default. Current listed standard rates are $0.10 per million input tokens and $0.50 per million output tokens; check the live pricing before use. API usage is billed separately from ChatGPT Plus. Do not paste an API key into chat, source files, workflow logs, or pull requests. Set a spending limit on the API account before enabling scheduled generation. The repository must also allow GitHub Actions to create pull requests under **Settings → Actions → General → Workflow permissions**.
+The workflow calls the OpenAI Responses API with model `gpt-6.1-terra` by default. Current listed standard rates are $1 per million input tokens and $5 per million output tokens; check the live pricing before use. API usage is billed separately from ChatGPT Plus. Do not paste an API key into chat, source files, workflow logs, or pull requests. Set a spending limit on the API account before enabling scheduled generation. The repository must also allow GitHub Actions to create pull requests under **Settings → Actions → General → Workflow permissions**.
 
 ## Guardrails and current limits
 
